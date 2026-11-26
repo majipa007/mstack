@@ -1,0 +1,50 @@
+---
+type: mstack-target
+name: mstack-wayfinder
+layer: L2
+status: draft
+invocation: user-only
+sources: ["[[mp-wayfinder]]"]
+cluster: "[[Cluster - Tickets]]"
+tags: [mstack, layer/L2, status/draft, phase/spec-planning]
+updated: 26/11/2026
+---
+
+# mstack-wayfinder
+
+> For an effort too big and foggy for one session: chart a map of decision tickets toward a named destination, resolve one per session, then hand off to [[mstack-spec]].
+
+## Purpose
+
+Plans decisions, not deliverables. "Plan, don't do ... The pull to just do the work is usually the signal you've reached the edge of the map" (`MP/skills/engineering/wayfinder/SKILL.md:13`). Optional; most work never needs it.
+
+## Typed as / offered when
+
+- Typed: `/mstack:wayfinder <loose idea>` (chart mode) or `/mstack:wayfinder <map>` (work mode).
+- Offered by [[mstack-start]] for XL / foggy features where you cannot yet state the destination.
+
+## Built from
+
+| Role | Source | What moves |
+|---|---|---|
+| Base | [[mp-wayfinder]] | Map issue (Destination / Notes / Decisions so far / Not yet specified / Out of scope); typed decision tickets (research, prototype, grilling, task); claim before work; fog-of-war test; one ticket per session |
+
+## Steps sketch
+
+1. Chart: grill to name the destination; grill breadth-first to map the frontier. No fog → no map needed, go to [[mstack-spec]].
+2. Create the map and decision tickets; wire blocking edges in a second pass.
+3. Fire research tickets as background subagents ([[mstack-source-check]]).
+4. Work: load the map, claim one frontier ticket, resolve it by type ([[mstack-grilling]], [[mstack-prototype]], research).
+5. Post the resolution, close it, add a line to Decisions so far; graduate fog into new tickets.
+6. "**never resolve more than one ticket per session**" except research.
+7. When the route is clear, hand off to [[mstack-spec]].
+
+## Open questions
+
+1. Tracker with blocking and sub-issues. Decided 26/11/2026: mstack is skills-only, no gotodo; default is local markdown, trackers are optional adapters. Blocking and parent links live in the `.scratch/` markdown (frontmatter or "Blocked by" lines).
+2. One ticket per session is slow solo. Relax for a single operator?
+3. Add an end-of-map checklist before handing off (Matt has none)?
+
+## Related
+
+[[Cluster - Tickets]] · [[Cluster - Spec]] · [[mstack-spec]] · [[mstack-tickets]] · [[mstack-figure-it-out]] · [[mstack-start]]

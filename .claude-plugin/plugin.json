@@ -1,0 +1,18 @@
+{
+  "name": "mstack",
+  "version": "0.1.0",
+  "description": "Skills that classify every task, build an approved step pipeline from a flow, and run it with evidence gates; converges Matt Pocock's skills, pstack and Addy Osmani's agent-skills.",
+  "author": {
+    "name": "majipa007"
+  },
+  "license": "MIT",
+  "keywords": [
+    "skills",
+    "workflow",
+    "pipeline",
+    "planning",
+    "tdd",
+    "debugging",
+    "code-review"
+  ]
+}
