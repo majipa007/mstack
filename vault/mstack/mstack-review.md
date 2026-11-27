@@ -4,11 +4,11 @@ name: mstack-review
 aliases: [review, review-diff, mstack-review-diff]
 formerly: mstack-review-diff
 layer: L1
-status: draft
+status: built
 invocation: model
 sources: ["[[mp-code-review]]", "[[ps-interrogate]]", "[[ps-blast-radius]]", "[[ao-code-review-and-quality]]", "[[ao-doubt-driven-development]]", "[[ao-command-review]]", "[[ao-constraint-driven-development]]"]
 cluster: "[[Cluster - Code Review]]"
-tags: [mstack, layer/L1, status/draft, phase/review]
+tags: [mstack, layer/L1, status/built, phase/review]
 updated: 27/11/2026
 ---
 
@@ -17,6 +17,9 @@ updated: 27/11/2026
 > Review a pinned diff along three separate axes in parallel fresh subagents: Standards, Spec and Correctness. Correctness findings must be proven by a run. Report side by side, no reranking.
 
 *Formerly `review-diff`. Origin: Matt Pocock's code-review, pstack's interrogate, pstack's blast-radius, Addy Osmani's code-review-and-quality and others.*
+
+> [!success] Built 27/11/2026
+> A close port of [[mp-code-review]], in `skills/review/`. Every change from upstream is listed in `UPSTREAM.md`. The wider merge this note describes is not in the built skill; it stays as a future option.
 
 ## Purpose
 

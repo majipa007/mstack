@@ -2,7 +2,7 @@
 
 The steps `start` builds pipelines from. It is a palette, not a template: pick the few this task needs, and write any step the task needs that is not listed here (bisect, migration, mitigate, rollback plan, load test), in plain words with a gate.
 
-Each row: what the step does, when it earns a place, and the gate that proves it done.
+Each row: what the step does, when it earns a place, and the gate that proves it done. A step with its own folder next to `start` is a built skill; the rest run from their row here.
 
 ## Understand and decide
 
@@ -38,7 +38,7 @@ Each row: what the step does, when it earns a place, and the gate that proves it
 |---|---|---|---|
 | `verify` | Runs the real thing: the tests, the command, the page | every change to code, config or infra | output shown |
 | `impact-check` | Finds what else the change could break: callers, config, stored data, other services | the change touches shared code, a constant, a schema, an API or config | each affected place listed with a verdict |
-| `review` | Reviews the diff for standards, spec and correctness | a diff of more than a few lines, or one the user will merge | no open findings, or each one answered |
+| `review` | Reviews the diff on two axes, standards and spec, in parallel subagents | a diff of more than a few lines, or one the user will merge | no open findings, or each one answered |
 | `stress-test` | Tries to break the change and keeps only problems a run proves | high-risk change: money, auth, data loss, concurrency | each finding proven by a run, or none found |
 | `simplify` | Built-in. Cleans up the changed code | the diff grew while building | built-in finished; tests still pass |
 | `security-review` | Built-in. Security review of the pending changes | auth, input handling, secrets, permissions or network exposure | built-in finished; each finding answered |

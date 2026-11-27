@@ -4,11 +4,11 @@ name: mstack-test-first
 aliases: [test-first, tdd, mstack-tdd]
 formerly: mstack-tdd
 layer: L1
-status: draft
+status: built
 invocation: model
 sources: ["[[mp-tdd]]", "[[ao-test-driven-development]]", "[[ao-command-test]]", "[[ps-tdd]]", "[[ps-principle-test-behavior-not-implementation]]", "[[ao-ref-testing-patterns]]"]
 cluster: "[[Cluster - TDD]]"
-tags: [mstack, layer/L1, status/draft, phase/testing-verification]
+tags: [mstack, layer/L1, status/built, phase/testing-verification]
 updated: 27/11/2026
 ---
 
@@ -17,6 +17,9 @@ updated: 27/11/2026
 > Red, then green, in vertical slices through public interfaces. The failing test is written first and must fail for the intended reason; the change comes second.
 
 *Formerly `tdd`. Origin: Matt Pocock's tdd, Addy Osmani's test-driven-development, Addy Osmani's command-test, pstack's tdd and others.*
+
+> [!success] Built 27/11/2026
+> A close port of [[mp-tdd]], in `skills/test-first/`. Every change from upstream is listed in `UPSTREAM.md`. The wider merge this note describes is not in the built skill; it stays as a future option.
 
 ## Purpose
 

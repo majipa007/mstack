@@ -4,11 +4,11 @@ name: mstack-root-cause-analysis
 aliases: [root-cause-analysis, diagnose, mstack-diagnose]
 formerly: mstack-diagnose
 layer: L1
-status: draft
+status: built
 invocation: model
 sources: ["[[mp-diagnosing-bugs]]", "[[ps-principle-attack-the-premise]]", "[[ps-principle-fix-root-causes]]", "[[ps-playbook-bug-fix]]", "[[ao-debugging-and-error-recovery]]", "[[ps-why]]", "[[ps-playbook-runtime-forensics]]", "[[ps-playbook-trace-forensics]]"]
 cluster: "[[Cluster - Debugging]]"
-tags: [mstack, layer/L1, status/draft, phase/debugging]
+tags: [mstack, layer/L1, status/built, phase/debugging]
 updated: 27/11/2026
 ---
 
@@ -17,6 +17,9 @@ updated: 27/11/2026
 > Build a red-capable feedback loop first, then minimise, rank falsifiable hypotheses, instrument, and fix the first wrong decision. Two failed fixes on one premise means test the premise.
 
 *Formerly `diagnose`. Origin: Matt Pocock's diagnosing-bugs, pstack's principle attack-the-premise, pstack's principle fix-root-causes, pstack's playbook bug-fix and others.*
+
+> [!success] Built 27/11/2026
+> A close port of [[mp-diagnosing-bugs]], in `skills/root-cause-analysis/`. Every change from upstream is listed in `UPSTREAM.md`. The wider merge this note describes is not in the built skill; it stays as a future option.
 
 ## Purpose
 

@@ -9,7 +9,7 @@ updated: 27/11/2026
 
 > One best-of-three agent-skill pack for Claude Code, built from Matt Pocock's `mattpocock/skills`, Lauren Tan's pstack and Addy Osmani's `agent-skills`. Every non-trivial task goes through one planner that builds a step pipeline for that task and lets you confirm or edit it with checkboxes.
 
-**Status: DRAFT.** Skill names were settled on 27/11/2026 as plain words (each note says where its name and idea came from). Only `start` is built so far.
+**Status: DRAFT.** Skill names were settled on 27/11/2026 as plain words (each note says where its name and idea came from). Built so far: `start`, `help`, `root-cause-analysis`, `test-first`, `review`, `commit`.
 
 ## Purpose
 
@@ -68,7 +68,9 @@ Each source note ends with a **Convergence** section (what goes where) and **Rel
 
 ## mstack (draft targets)
 
-**Planner**: [[mstack-start]] (built: `skills/start/`)
+**Planner**: [[mstack-start]] · **Help**: [[mstack-help]]
+
+**Built (27/11/2026)**: [[mstack-start]], [[mstack-help]], [[mstack-root-cause-analysis]], [[mstack-test-first]], [[mstack-review]], [[mstack-commit]]
 
 **L0 always-on**: [[mstack-always-on]]
 

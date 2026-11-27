@@ -4,11 +4,11 @@ name: mstack-commit
 aliases: [commit, commit-and-pr, mstack-commit-and-pr]
 formerly: mstack-commit-and-pr
 layer: L1
-status: draft
+status: built
 invocation: model
 sources: ["[[mp-pr]]", "[[ps-playbook-opening-a-pr]]", "[[ao-git-workflow-and-versioning]]"]
 cluster: "[[Cluster - PR and Commit]]"
-tags: [mstack, layer/L1, status/draft, phase/shipping-ops]
+tags: [mstack, layer/L1, status/built, phase/shipping-ops]
 updated: 27/11/2026
 ---
 
@@ -17,6 +17,9 @@ updated: 27/11/2026
 > Atomic commits that stage only touched files, a `type(scope): subject` title, and a PR body under 40 lines that opens with Why, carries evidence by tier, and says what was not touched.
 
 *Formerly `commit-and-pr`. Origin: Matt Pocock's pr, pstack's playbook opening-a-pr, Addy Osmani's git-workflow-and-versioning.*
+
+> [!success] Built 27/11/2026
+> A close port of [[ao-git-workflow-and-versioning]] (commits) and [[mp-pr]] (PR body), in `skills/commit/`. Every change from upstream is listed in `UPSTREAM.md`. The wider merge this note describes is not in the built skill; it stays as a future option.
 
 ## Purpose
 

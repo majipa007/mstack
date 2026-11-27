@@ -16,6 +16,7 @@ If your brief names an mstack plan file and a step, skip start: do that step to 
 
 Skip the pipeline only for:
 
+- a question about mstack's skills (what exists, which fit a task): use the `help` skill.
 - a plain question answerable from the pasted text or a quick read of named files: answer it. A question that needs tracing across the codebase, research, measurement or a prototype gets a pipeline.
 - a one-line edit the user fully specified, where a search shows nothing else references what the line changes: say `No pipeline: <reason>` in one line, run any locked step it triggers (see Locked steps), make the edit, then run the file's tests or a syntax check and show the output. If other lines reference it, it gets a pipeline.
 
@@ -88,6 +89,7 @@ Write `.mstack/plan.md`:
 ---
 task: <one-line restatement>
 kind: <kind> · size: <size> · risk: <risk>
+base: <git rev-parse --short HEAD>
 status: running
 started: <DD/MM/YYYY>
 ---
@@ -97,7 +99,7 @@ started: <DD/MM/YYYY>
 ## Log
 ```
 
-If `git check-ignore -q .mstack/plan.md` fails, append `.mstack/plan.md` and `.mstack/plans/` to `.git/info/exclude` (local, never committed); leave `.mstack/notes.md` for the user to commit or ignore. Mirror the steps into the session task list.
+If `.mstack/.gitignore` does not exist, write it with the three lines `plan.md`, `plans/` and `.gitignore`, so plans stay out of git without touching `.git/`; `.mstack/notes.md` stays visible for the user to commit or ignore. Mirror the steps into the session task list.
 
 If the user edited steps in step 4, append one line to `.mstack/notes.md`: `<DD/MM/YYYY> <kind>: +<added> -<dropped>`, plus their reason if they gave one. `<kind>` is a short plain label such as `bug`, `feature`, `config`, `perf`, `refactor`, `infra` or `docs`.
 

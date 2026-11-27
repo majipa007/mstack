@@ -1,6 +1,6 @@
 # mstack trigger evals
 
-These cases check one thing: does the `start` skill's **description alone** make the model invoke `start` when it should, and stay quiet when it should not? The eval sandbox loads only this plugin (no user `CLAUDE.md`, no other plugins), so nothing else nudges the model.
+These cases check one thing: do the skill **descriptions alone** make the model invoke `start` (or `help`) when it should, and stay quiet when it should not? The eval sandbox loads only this plugin (no user `CLAUDE.md`, no other plugins), so nothing else nudges the model.
 
 ## Run
 
@@ -38,6 +38,8 @@ Graders match the Skill call's input against `"skill"\s*:\s*"(?:[\w-]+:)?start"`
 | `fires-flaky-test` | fires | Intermittent CI failure with output pasted; tempts "add a sleep". |
 | `fires-new-task-midchat` | fires | "New task: upgrade axios to v2", phrased as a switch mid-conversation. |
 | `fires-infra-change` | fires | Bicep storage account with a private endpoint and DNS zone. |
+| `fires-help-list-skills` | help fires, start quiet | "What skills does mstack have?" |
+| `fires-help-skills-for-task` | help fires, start quiet | Which skills fit a flaky CI test, with "don't fix anything yet". |
 | `quiet-plain-question` | quiet | Conceptual question (list vs tuple in Python); `start`'s gate says answer it. |
 | `quiet-explain-code` | quiet | Pasted function with "what does this do?"; explaining changes nothing. |
 | `quiet-one-line-specified` | quiet | Fully specified one-line rename (file, line, old and new name); `start`'s gate says do it with a `No pipeline` note. |

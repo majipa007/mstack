@@ -35,12 +35,7 @@ When you edit a plan, `start` logs the change to `.mstack/notes.md` (`27/11/2026
 
 ## Plan file
 
-The live pipeline is recorded in `.mstack/plan.md`; finished plans move to `.mstack/plans/<DD-MM-YYYY>-<slug>.md`. When the plan files are not ignored, `start` adds them to `.git/info/exclude`. To share your defaults with the team, commit `.mstack/notes.md` and gitignore the plans:
-
-```gitignore
-.mstack/plan.md
-.mstack/plans/
-```
+The live pipeline is recorded in `.mstack/plan.md`; finished plans move to `.mstack/plans/<DD-MM-YYYY>-<slug>.md`. `start` writes `.mstack/.gitignore` (ignoring `plan.md`, `plans/` and itself), so plans never show up in `git status`. `.mstack/notes.md` stays visible: commit it to share your defaults with the team, or ignore it.
 
 ## Evals
 
@@ -50,9 +45,22 @@ claude plugin eval . --ablation none --runs 3 --no-publish --model claude-opus-5
 
 See [evals/README.md](evals/README.md).
 
+## Skills
+
+| Skill | Built | What it does | Origin |
+|---|---|---|---|
+| `start` | yes | Plans each task as a pipeline you approve, then runs it with evidence gates | new, after pstack poteto-mode and figure-it-out |
+| `help` | yes | Lists the skills and which ones fit a task (`/mstack:help [task]`) | new, after pstack poteto-help and Matt Pocock's ask-matt |
+| `root-cause-analysis` | yes | Red-capable repro loop, minimise, ranked hypotheses, instrument, fix with a regression test | Matt Pocock's diagnosing-bugs |
+| `test-first` | yes | Red then green in vertical slices at agreed seams | Matt Pocock's tdd |
+| `review` | yes | Standards and spec review in parallel subagents | Matt Pocock's code-review |
+| `commit` | yes | Atomic commits with a why, and a PR body with evidence and merge danger | Addy Osmani's git-workflow-and-versioning, Matt Pocock's pr |
+
+The other steps in [STEPS.md](skills/start/STEPS.md) are planned; until each one is built, `start` runs it from its menu row. Every change made to a ported skill is listed in [UPSTREAM.md](UPSTREAM.md).
+
 ## Status
 
-v0.2.0. Only `start` exists. The step menu names skills that are not built yet (`root-cause-analysis`, `test-first`, `review`, `commit` and others); until each one ships, `start` carries out that step from its menu row. Each skill's design note, with the origin of its name, is in [vault/mstack/](vault/mstack/).
+v0.3.0.
 
 ## License
 
