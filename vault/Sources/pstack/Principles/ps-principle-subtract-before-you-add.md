@@ -55,7 +55,7 @@ Never from its description (`disable-model-invocation: true`). Core group of the
 What goes where:
 - **Base + bullets** → [[mstack-principle-subtract-first]], bullet 2 "delete before build", with [[ps-principle-laziness-protocol]] (smallest diff) and [[ps-principle-migrate-callers-then-delete-legacy-apis]] (internal APIs in one wave).
 - **L0 line** → [[mstack-always-on]]: "Subtract before you add; smallest diff that solves it. Out-of-scope findings → 'Noticed, not touching'."
-- **Prompt half** → authoring rule in [[mstack-writing-for-agents]].
+- **Prompt half** → authoring rule in [[mstack-write-for-ai]].
 - Cleanup passes are [[Delegated to Built-ins]] (`/simplify`).
 
 ## Related
@@ -63,4 +63,4 @@ What goes where:
 - Same pack: [[ps-principle-laziness-protocol]] · [[ps-principle-migrate-callers-then-delete-legacy-apis]] · [[ps-principle-minimize-reader-load]] · [[ps-playbook-refactoring]] · [[ps-playbook-authoring-a-skill]] · [[_pstack]]
 - Cluster: [[Cluster - Simplification]]
 - Same job elsewhere: [[ao-code-simplification]] · [[ao-deprecation-and-migration]] · [[ao-incremental-implementation]]
-- mstack: [[mstack-principle-subtract-first]] · [[mstack-always-on]] · [[mstack-writing-for-agents]] · [[Delegated to Built-ins]]
+- mstack: [[mstack-principle-subtract-first]] · [[mstack-always-on]] · [[mstack-write-for-ai]] · [[Delegated to Built-ins]]

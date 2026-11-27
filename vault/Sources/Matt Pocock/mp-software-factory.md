@@ -10,7 +10,7 @@ phase: design
 invocation: user-only
 tier: drop
 cluster: "[[Cluster - Implementation]]"
-converges_into: ["[[Dropped]]", "[[mstack-flow-autonomous-run]]", "[[mstack-constraints]]", "[[mstack-start]]"]
+converges_into: ["[[Dropped]]", "[[mstack-flow-autonomous-run]]", "[[mstack-quality-bar]]", "[[mstack-start]]"]
 tags: [skill, pack/mattpocock, phase/design, tier/drop]
 updated: 26/11/2026
 ---
@@ -58,9 +58,9 @@ A glossary (with `_Avoid_` aliases) plus a design method for unattended agent pi
 | Part | Goes into |
 |---|---|
 | Brakes model, one throttled trigger at a time, cap every loop before a human, "fixes never chain" | [[mstack-flow-autonomous-run]] |
-| Ratchet task (take one file off the exception list per PR) | [[mstack-constraints]] (pairs with AO ratchets) |
+| Ratchet task (take one file off the exception list per PR) | [[mstack-quality-bar]] (pairs with AO ratchets) |
 | "Question every task" (trigger, reads/writes, next, human re-entry, dedupe) | [[mstack-start]]: a check each proposed pipeline step should pass (what starts it, what it produces, what follows, where the user re-enters) |
-| Dated-survey format for vendor references | mstack reference-writing convention ([[mstack-writing-for-agents]]) |
+| Dated-survey format for vendor references | mstack reference-writing convention ([[mstack-write-for-ai]]) |
 
 **InCorp_SG: needs human review before execution.** A factory design touches CI secrets and production credentials. IaC and Azure DevOps coverage is gap G2 in [[Gaps]].
 

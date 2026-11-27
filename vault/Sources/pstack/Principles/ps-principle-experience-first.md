@@ -10,7 +10,7 @@ phase: spec-planning
 invocation: by-reference
 tier: nice
 cluster: "[[Cluster - Spec]]"
-converges_into: ["[[mstack-spec]]", "[[mstack-prototype]]", "[[Dropped]]"]
+converges_into: ["[[mstack-requirements]]", "[[mstack-proof-of-concept]]", "[[Dropped]]"]
 tags: [skill, principle, pack/pstack, phase/spec-planning, tier/nice]
 updated: 26/11/2026
 ---
@@ -53,8 +53,8 @@ Never from its description (`disable-model-invocation: true`). Core group of the
 **Decision:** partial graft. No mstack principle file; not in the synthesis MUST or NICE lists. The standalone leaf goes to [[Dropped]] (advice-level, no checkable rule); two pieces survive.
 
 What goes where:
-- **"Every feature, control and option must be justified"; "ship less"** → [[mstack-spec]] scope section (pairs with Matt's Out of Scope and Osmani's "if you didn't have to justify this" probe).
-- **"Prototype before committing" for feel-dependent UX** → already covered by [[mstack-prototype]].
+- **"Every feature, control and option must be justified"; "ship less"** → [[mstack-requirements]] scope section (pairs with Matt's Out of Scope and Osmani's "if you didn't have to justify this" probe).
+- **"Prototype before committing" for feel-dependent UX** → already covered by [[mstack-proof-of-concept]].
 - **Widened "user" definition** → optional one-liner in [[mstack-principle-minimize-reader-load]] (the next maintainer is a user). Author's choice; not required.
 
 ## Related
@@ -62,4 +62,4 @@ What goes where:
 - Same pack: [[ps-principle-exhaust-the-design-space]] · [[ps-principle-foundational-thinking]] · [[ps-arena]] · [[ps-poteto-mode]] · [[_pstack]]
 - Cluster: [[Cluster - Spec]]
 - Same job elsewhere: [[ao-idea-refine]] · [[ao-frontend-ui-engineering]] · [[mp-prototype]] · [[mp-to-spec]]
-- mstack: [[mstack-spec]] · [[mstack-prototype]] · [[Dropped]]
+- mstack: [[mstack-requirements]] · [[mstack-proof-of-concept]] · [[Dropped]]

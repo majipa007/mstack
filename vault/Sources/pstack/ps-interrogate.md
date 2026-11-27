@@ -10,7 +10,7 @@ phase: review
 invocation: user-only
 tier: must
 cluster: "[[Cluster - Code Review]]"
-converges_into: ["[[mstack-interrogate]]", "[[mstack-review-diff]]"]
+converges_into: ["[[mstack-stress-test]]", "[[mstack-review]]"]
 tags: [skill, pack/pstack, phase/review, tier/must]
 updated: 26/11/2026
 ---
@@ -55,14 +55,14 @@ User-only: "interrogate", "adversarial review", "challenge this", "tear this apa
 
 ## Convergence
 
-**Decision: MUST. Two homes: user-only [[mstack-interrogate]] and the Correctness axis of [[mstack-review-diff]].**
+**Decision: MUST. Two homes: user-only [[mstack-stress-test]] and the Correctness axis of [[mstack-review]].**
 
 Why: `00-SYNTHESIS.md` §4.2 ("Kills speculative review noise") and §5 row 9 (review-diff = MP two axes + a third Correctness sub-agent from PS interrogate run-proof).
 
 What goes where:
 
-- Full adversarial fan-out, Dropped list, merge by root cause → [[mstack-interrogate]] (user-only, costly).
-- "Prove each finding with a run; leave out anything you did not run" → Correctness sub-agent brief in [[mstack-review-diff]] (alongside AO mutation probe and doubt claim-withholding).
+- Full adversarial fan-out, Dropped list, merge by root cause → [[mstack-stress-test]] (user-only, costly).
+- "Prove each finding with a run; leave out anything you did not run" → Correctness sub-agent brief in [[mstack-review]] (alongside AO mutation probe and doubt claim-withholding).
 - Intent restatement step → shared with [[mstack-always-on]] goal restatement.
 - Initiator: [[mstack-flow-feature]] and [[mstack-flow-bug-fix]] end with a review step; the checklist offers `review-diff` by default and `interrogate` as an opt-in heavier option.
 - Non-Claude adversaries are third-party sharing: PDPA / compliance review.

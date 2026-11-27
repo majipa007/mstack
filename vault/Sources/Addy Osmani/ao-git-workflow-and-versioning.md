@@ -10,7 +10,7 @@ phase: shipping-ops
 invocation: model
 tier: nice
 cluster: "[[Cluster - PR and Commit]]"
-converges_into: ["[[mstack-commit-and-pr]]", "[[mstack-ship]]", "[[mstack-implement]]", "[[mstack-flow-pause-safely]]", "[[mstack-ref-orchestration]]"]
+converges_into: ["[[mstack-commit]]", "[[mstack-release-check]]", "[[mstack-build]]", "[[mstack-flow-pause-safely]]", "[[mstack-ref-orchestration]]"]
 tags: [skill, pack/osmani, phase/shipping-ops, tier/nice]
 updated: 26/11/2026
 ---
@@ -58,16 +58,16 @@ Model-invoked. Description opens "Use when making any code change" (When to Use:
 
 ## Convergence
 
-**Decision:** split and graft. Commit / split / changelog parts feed [[mstack-commit-and-pr]] (base MP [[mp-pr]] + pstack [[ps-playbook-opening-a-pr]]); release parts go to [[mstack-ship]] (`analysis/06` §5.4, `00-SYNTHESIS.md` §5 row 18).
+**Decision:** split and graft. Commit / split / changelog parts feed [[mstack-commit]] (base MP [[mp-pr]] + pstack [[ps-playbook-opening-a-pr]]); release parts go to [[mstack-release-check]] (`analysis/06` §5.4, `00-SYNTHESIS.md` §5 row 18).
 
 What goes where:
-- **Atomic commits, why-messages, separate concerns, size targets, split-a-messy-tree** → [[mstack-commit-and-pr]] (L1). Its description reuses the "even when the diff is pasted inline" clause with a stays-quiet eval on "what broke".
-- **Filename-only secret scan** → [[mstack-commit-and-pr]] pre-commit step (extend the pattern for InCorp_SG: connection strings, Key Vault refs; never print values). Any hit touching production credentials or API keys is **flagged for human review**.
-- **Change summary (CHANGES MADE / DIDN'T TOUCH / POTENTIAL CONCERNS)** → end-of-slice reply of [[mstack-implement]] and the PR body section in [[mstack-commit-and-pr]].
-- **Changelog entry with the change** → [[mstack-commit-and-pr]] (one home; not duplicated in docs).
-- **SemVer, assume-breaking, tag as source of truth** → [[mstack-ship]].
+- **Atomic commits, why-messages, separate concerns, size targets, split-a-messy-tree** → [[mstack-commit]] (L1). Its description reuses the "even when the diff is pasted inline" clause with a stays-quiet eval on "what broke".
+- **Filename-only secret scan** → [[mstack-commit]] pre-commit step (extend the pattern for InCorp_SG: connection strings, Key Vault refs; never print values). Any hit touching production credentials or API keys is **flagged for human review**.
+- **Change summary (CHANGES MADE / DIDN'T TOUCH / POTENTIAL CONCERNS)** → end-of-slice reply of [[mstack-build]] and the PR body section in [[mstack-commit]].
+- **Changelog entry with the change** → [[mstack-commit]] (one home; not duplicated in docs).
+- **SemVer, assume-breaking, tag as source of truth** → [[mstack-release-check]].
 - **Save Point** → [[mstack-flow-pause-safely]], rewritten to `git stash` or a `wip:` commit; never `reset --hard` without explicit user confirmation (destructive; always-pause list in [[mstack-always-on]]).
-- **Worktrees for parallel agents** → [[mstack-ref-orchestration]] (used by [[mstack-swarm]] and whole-spec [[mstack-implement]]).
+- **Worktrees for parallel agents** → [[mstack-ref-orchestration]] (used by [[mstack-herd]] and whole-spec [[mstack-build]]).
 - **Rejected:** the "always" trigger, npm pre-commit block, anti-squash rationalization (merge style is a team preference, not a rule; nearest open question is Q15 PR defaults) → [[Dropped]].
 
 Pipeline role ([[mstack-start]]): every code-change pipeline ends with a checked `commit-and-pr` step; a "release" task adds `ship` (SemVer + tag + changelog review). Each step is ticked in the plan file as it completes.
@@ -77,4 +77,4 @@ Pipeline role ([[mstack-start]]): every code-change pipeline ends with a checked
 - Same pack: [[ao-incremental-implementation]] · [[ao-documentation-and-adrs]] · [[ao-shipping-and-launch]] · [[ao-ci-cd-and-automation]] · [[ao-command-ship]] · [[ao-api-and-interface-design]] · [[_Addy Osmani]]
 - Cluster: [[Cluster - PR and Commit]] · see also [[Cluster - Handoff and Resume]]
 - Same job elsewhere: [[mp-pr]] · [[mp-git-guardrails-claude-code]] · [[ps-playbook-opening-a-pr]] · [[ps-playbook-pause-safely]] · [[ps-playbook-worktree-cleanup]] · [[ps-playbook-shipping]]
-- mstack: [[mstack-commit-and-pr]] · [[mstack-ship]] · [[mstack-flow-pause-safely]] · [[mstack-ref-orchestration]]
+- mstack: [[mstack-commit]] · [[mstack-release-check]] · [[mstack-flow-pause-safely]] · [[mstack-ref-orchestration]]

@@ -10,7 +10,7 @@ phase: review
 invocation: by-reference
 tier: drop
 cluster: "[[Cluster - Simplification]]"
-converges_into: ["[[Dropped]]", "[[mstack-review-diff]]"]
+converges_into: ["[[Dropped]]", "[[mstack-review]]"]
 tags: [skill, agent, pack/pstack, phase/review, tier/drop]
 updated: 26/11/2026
 ---
@@ -79,9 +79,9 @@ What survives, and where:
 | Part | Goes to | Form |
 |---|---|---|
 | "Comment explains a surprise in our own code → reshape the code, not the comment" | [[mstack-principle-minimize-reader-load]] | One example line |
-| Five-item keep list | [[mstack-review-diff]] Standards axis | Optional review rule a repo can enable in its standards doc (closest target; a "review rule is enough") |
-| "Scent words need tracing before you trust them" | [[mstack-review-diff]] | Reviewer note, no persona |
-| Doc citations belong in the PR/commit, not code comments | [[mstack-commit-and-pr]] | Already in cluster 12 / 18 decisions |
+| Five-item keep list | [[mstack-review]] Standards axis | Optional review rule a repo can enable in its standards doc (closest target; a "review rule is enough") |
+| "Scent words need tracing before you trust them" | [[mstack-review]] | Reviewer note, no persona |
+| Doc citations belong in the PR/commit, not code comments | [[mstack-commit]] | Already in cluster 12 / 18 decisions |
 | Persona voice, `MUST KILL` vocabulary, default-delete on doubt | [[Dropped]] | Not adopted |
 
 ## Related
@@ -90,4 +90,4 @@ What survives, and where:
 - Clusters: [[Cluster - Simplification]], [[Cluster - Code Review]]
 - Osmani: [[ao-code-simplification]], [[ao-command-code-simplify]], [[ao-agent-code-reviewer]], [[ao-code-review-and-quality]]
 - Matt Pocock: [[mp-codebase-design]] (deletion test), [[mp-code-review]]
-- mstack: [[mstack-review-diff]], [[mstack-principle-minimize-reader-load]], [[Delegated to Built-ins]], [[Dropped]]
+- mstack: [[mstack-review]], [[mstack-principle-minimize-reader-load]], [[Delegated to Built-ins]], [[Dropped]]

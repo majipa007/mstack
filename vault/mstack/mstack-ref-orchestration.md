@@ -19,7 +19,7 @@ updated: 26/11/2026
 
 1. **The user or a slash command orchestrates.** "Personas do not invoke other personas." (`references/orchestration-patterns.md:5`)
 2. **Depth at most 1:** command → leaf agents; the merge happens in the main session. Claude Code enforces it: "Subagents cannot spawn other subagents" (`orchestration-patterns.md:145`).
-3. **Fan-out with merge** only when each leaf finds a different *kind* of thing (e.g. [[mstack-ship]]: code, security, test reviewers).
+3. **Fan-out with merge** only when each leaf finds a different *kind* of thing (e.g. [[mstack-release-check]]: code, security, test reviewers).
 4. **Fresh context, pointers not prose:** pass file paths and the spec path, not a paraphrase. Every brief starts with the [[mstack-ref-worker]] line.
 5. **Guard the context window:** route large reads, logs and transcripts to a subagent; keep the reduced result in the main thread.
 6. **Research isolation:** use the built-in `Explore` subagent rather than a custom research persona (`orchestration-patterns.md:113`).
@@ -50,7 +50,7 @@ Open design point for the initiator: a user-only skill cannot call another user-
 
 ## Used by
 
-[[mstack-start]] · [[mstack-implement]] · [[mstack-swarm]] · [[mstack-arena]] · [[mstack-review-diff]] · [[mstack-ship]] · [[mstack-flow-feature]] · [[mstack-flow-autonomous-run]].
+[[mstack-start]] · [[mstack-build]] · [[mstack-herd]] · [[mstack-compare-options]] · [[mstack-review]] · [[mstack-release-check]] · [[mstack-flow-feature]] · [[mstack-flow-autonomous-run]].
 
 ## Related
 

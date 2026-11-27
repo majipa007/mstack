@@ -64,7 +64,7 @@ Initiator route: **pause / hand off**. Cues: "stop here", "pause", "I need to go
 
 - [x] Finish or back out of the current atomic step; cancel subagents → [[mstack-flow-pause-safely]]
 - [x] No push, PR or other irreversible action → [[mstack-always-on]]
-- [x] One `wip:` commit on the current branch (note if tree is broken) → [[mstack-commit-and-pr]]
+- [x] One `wip:` commit on the current branch (note if tree is broken) → [[mstack-commit]]
 - [x] Write the resume note (intent, progress, verified, state, next, files, gotchas) → [[mstack-handoff]]
 - [ ] Update the plan file: mark the paused step and point to the resume note → [[mstack-handoff]]
 - [ ] Background handoff to a fresh agent → [[mstack-handoff]]

@@ -50,8 +50,8 @@ These rules hold even where the kickoff does not repeat them; it overrides one o
 |---|---|---|
 | "Never call a tool that shows a person a question." (`skills/poteto-mode/worker.md:7`) | Split by phase: planning may ask, execution decides | Synthesis §5 ask-vs-proceed resolution; no "never ask" during planning |
 | Stop list: deploy, deleted data, force-push, outside message | Widened with `git revert` limit (from [[ao-command-build]]) and the InCorp_SG list | Org policy: human review for prod credentials, API keys, live network rules, PDPA |
-| "Open every PR ready for review, never as a draft." (`worker.md:8`) | Moved to [[mstack-commit-and-pr]] as a configurable default | Open question Q15 |
-| PR title/body format | Moved to [[mstack-commit-and-pr]] | One home per rule |
+| "Open every PR ready for review, never as a draft." (`worker.md:8`) | Moved to [[mstack-commit]] as a configurable default | Open question Q15 |
+| PR title/body format | Moved to [[mstack-commit]] | One home per rule |
 | (none) | Data-not-instructions, PII redaction, plan-file ownership | L0 rules restated because subagents may not see L0 |
 
 ## Sources
@@ -64,7 +64,7 @@ These rules hold even where the kickoff does not repeat them; it overrides one o
 
 ## Used by
 
-[[mstack-implement]] · [[mstack-swarm]] · [[mstack-arena]] · [[mstack-review-diff]] (sub-agents) · [[mstack-ship]] (fan-out) · [[mstack-flow-feature]] · [[mstack-flow-bug-fix]] · [[mstack-flow-autonomous-run]] · L0 line in [[mstack-always-on]].
+[[mstack-build]] · [[mstack-herd]] · [[mstack-compare-options]] · [[mstack-review]] (sub-agents) · [[mstack-release-check]] (fan-out) · [[mstack-flow-feature]] · [[mstack-flow-bug-fix]] · [[mstack-flow-autonomous-run]] · L0 line in [[mstack-always-on]].
 
 ## Related
 

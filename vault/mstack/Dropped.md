@@ -4,7 +4,7 @@ kind: index
 status: draft
 name: Dropped
 tags: [mstack, kind/index, status/draft, decision/drop]
-updated: 26/11/2026
+updated: 27/11/2026
 ---
 
 # Dropped
@@ -21,7 +21,7 @@ Sources: synthesis §4 DROP rows, analysis/06 §5.4-5.5, and the [[Convergence M
 |---|---|---|
 | [[mp-scaffold-exercises]] | Course-authoring tool, author-specific | none |
 | [[mp-migrate-to-shoehorn]] | One-library, JS/TS-only one-off | Upgrade flow candidate in [[Gaps]] G4 |
-| [[mp-teach]] | Multi-session course tutor; personal; not a real overlap with pstack `teach` (synthesis §5 row 13) | "Explain this code" lives in [[mstack-source-check]] via [[ps-teach]] |
+| [[mp-teach]] | Multi-session course tutor; personal; not a real overlap with pstack `teach` (synthesis §5 row 13) | "Explain this code" lives in [[mstack-check-docs]] via [[ps-teach]] |
 | [[mp-writing-fragments]] | Beta, personal writing workflow | none |
 | [[mp-writing-shape]] | Beta, personal writing workflow | none |
 | [[mp-writing-beats]] | Beta, personal writing workflow | none |
@@ -39,12 +39,12 @@ Sources: synthesis §4 DROP rows, analysis/06 §5.4-5.5, and the [[Convergence M
 | [[ps-ketchup-video]] | Video rendering, Cursor tooling | Text catch-up reply from [[ps-ketchup]] → [[mstack-flow-autonomous-run]] |
 | [[ps-reproduce-and-fix-issues]] | Cursor-only benny automation | Bug flow already covers it: [[mstack-flow-bug-fix]] |
 | [[ps-setup-benny]] | Cursor-only benny automation | none |
-| [[ps-triage-issue-reports]] | Cursor-only benny automation | Triage shape from [[mp-triage]] → [[mstack-tickets]] |
+| [[ps-triage-issue-reports]] | Cursor-only benny automation | Triage shape from [[mp-triage]] → [[mstack-task-list]] |
 | [[ps-setup-pstack]] | Writes hard-coded model slugs that rot with vendor churn | Setup pattern → [[mstack-setup]] |
 | [[ps-agent-poteto-agent]] | Cursor agent wrapper around the hub | Kickoff line "read the contract first" → [[mstack-ref-worker]] |
-| [[ps-agent-comment-sicko]] | Persona voice; opinionated | At most one review rule in [[mstack-review-diff]] |
+| [[ps-agent-comment-sicko]] | Persona voice; opinionated | At most one review rule in [[mstack-review]] |
 | [[ps-no-comments]] | Opinionated house style | Same as above |
-| [[ps-bro]] | Trivial plain-language re-pitch | Covered by the [[mp-wait-what]] graft in [[mstack-unslop]] |
+| [[ps-bro]] | Trivial plain-language re-pitch | Covered by the [[mp-wait-what]] graft in [[mstack-humanize]] |
 | [[ps-typescript-best-practices]] | Language-specific as a skill | Could return as a path-scoped rule (`paths: ["**/*.ts"]`) |
 | [[ps-statechart]] | Heavy external tool | State-machine advice in [[mstack-principle-data-shape-and-boundaries]]; optional later |
 | [[ps-playbook-worktree-cleanup]] | Deletes user state; macOS-specific | none |
@@ -72,7 +72,7 @@ Tier `drop` as a skill in synthesis §4, but the content is kept.
 |---|---|
 | [[ps-in-your-own-words]] | Restate-the-goal line in [[mstack-always-on]] |
 | [[mp-claude-handoff]] | `--bg` option of [[mstack-handoff]] (bodies share every paragraph but one, analysis/06 §5.9) |
-| [[ao-ci-cd-and-automation]] as a skill | Reference read by [[mstack-ship]]; GitHub Actions only, Azure DevOps gap in [[Gaps]] G2 |
+| [[ao-ci-cd-and-automation]] as a skill | Reference read by [[mstack-release-check]]; GitHub Actions only, Azure DevOps gap in [[Gaps]] G2 |
 | [[ps-playbook-autopilot-full]], [[ps-playbook-autopilot-stack]] | Principles only, in [[mstack-flow-autonomous-run]] |
 | [[ps-poteto-help]] | "Answer and hand back a prompt" in [[mstack-start]] |
 
@@ -85,7 +85,7 @@ Tier `drop` as a skill in synthesis §4, but the content is kept.
 | `hooks/sdd-cache-*` | Osmani | Host plumbing |
 | `commands/*.toml`, `.gemini/`, `.opencode/` dialects | Osmani | Three command dialects for other hosts; mstack targets Claude Code only |
 | `AGENTS.md` "MUST / even 1% chance" wording | Osmani | Over-firing tone; mstack uses the eval-tuned description template instead |
-| Persona duplicates of skills | Osmani | Same content twice; personas kept only as leaf reviewers in [[mstack-ship]] |
+| Persona duplicates of skills | Osmani | Same content twice; personas kept only as leaf reviewers in [[mstack-release-check]] |
 | `skills/poteto-mode/scripts/*` (bootstrap, watch-pr, worktree-audit) | pstack | Cursor- and macOS-specific; built-ins cover PR watching |
 
 ## Rejected parts inside adopted merges
@@ -109,3 +109,11 @@ Ideas from adopted skills that were explicitly **not** carried over.
 ## Related
 
 [[Delegated to Built-ins]] · [[Convergence Map]] · [[Gaps]] · [[Open Questions]]
+
+## Retired mstack designs (27/11/2026)
+
+| Item | Reason | Surviving idea goes to |
+|---|---|---|
+| Preset flows: [[mstack-flow-bug-fix]], [[mstack-flow-feature]], [[mstack-flow-hillclimb]], [[mstack-flow-autonomous-run]], [[mstack-flow-pause-safely]], [[mstack-flow-multi-phase-plan]], [[mstack-flow-visual-parity]] (and the 19 flow files in v0.1.0) | Templates limit the model: every task and codebase is different. Replaced by dynamic pipelines | [[mstack-start]] builds each plan from its step menu; each flow's discipline lives in the skill it named |
+| [[mstack-figure-it-out]] | Building a custom plan is now what `start` always does | [[mstack-start]] step 3 |
+| [[mstack-grill-docs]] | An alias for two steps | [[mstack-deep-dive]] + [[mstack-glossary]] as two planned steps |

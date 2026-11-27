@@ -10,7 +10,7 @@ phase: writing
 invocation: model
 tier: nice
 cluster: "[[Cluster - Writing]]"
-converges_into: ["[[mstack-domain-model]]", "[[mstack-unslop]]", "[[mstack-writing-for-agents]]", "[[mstack-ship]]", "[[Gaps]]"]
+converges_into: ["[[mstack-glossary]]", "[[mstack-humanize]]", "[[mstack-write-for-ai]]", "[[mstack-release-check]]", "[[Gaps]]"]
 tags: [skill, pack/osmani, phase/writing, tier/nice]
 updated: 26/11/2026
 ---
@@ -58,12 +58,12 @@ Model-invoked. Fires on architecture decisions, public API changes, shipping fea
 **Decision:** split and graft (`00-SYNTHESIS.md` §5 row 11, `analysis/03` "ADRs exist" → domain-modeling with MP's gate).
 
 What goes where:
-- **ADR rules:** "match existing convention first", supersede-don't-delete, Alternatives with rejection reasons → [[mstack-domain-model]], gated by MP's three-part test (hard to reverse, surprising, real trade-off). A **lightweight-ADR variant** is new authoring → [[Gaps]].
-- **Prose review that preserves qualifiers + no invented examples** → [[mstack-unslop]] (human-facing prose; base pstack [[ps-unslop]] / [[ps-technical-writing]]).
-- **"Documentation for Agents" section** → [[mstack-writing-for-agents]] (base MP [[mp-writing-for-agents]]).
-- **Drift detector with "can't tell"** → [[mstack-ship]] pre-release docs check; a doc→code map and CI hook are new authoring → [[Gaps]].
-- **Why-not-what comments, gotchas inline** → already covered by the base model; one line in [[mstack-writing-for-agents]].
-- **Changelog** → single home in [[mstack-commit-and-pr]] (not here).
+- **ADR rules:** "match existing convention first", supersede-don't-delete, Alternatives with rejection reasons → [[mstack-glossary]], gated by MP's three-part test (hard to reverse, surprising, real trade-off). A **lightweight-ADR variant** is new authoring → [[Gaps]].
+- **Prose review that preserves qualifiers + no invented examples** → [[mstack-humanize]] (human-facing prose; base pstack [[ps-unslop]] / [[ps-technical-writing]]).
+- **"Documentation for Agents" section** → [[mstack-write-for-ai]] (base MP [[mp-writing-for-agents]]).
+- **Drift detector with "can't tell"** → [[mstack-release-check]] pre-release docs check; a doc→code map and CI hook are new authoring → [[Gaps]].
+- **Why-not-what comments, gotchas inline** → already covered by the base model; one line in [[mstack-write-for-ai]].
+- **Changelog** → single home in [[mstack-commit]] (not here).
 - **README / TSDoc / OpenAPI templates** → [[Dropped]] (model already does them).
 
 Pipeline role ([[mstack-start]]): an "architecture decision" step in [[mstack-flow-feature]] is offered (unchecked) when the grilling surfaces a hard-to-reverse choice; a "docs drift check" step is offered in release pipelines.
@@ -73,4 +73,4 @@ Pipeline role ([[mstack-start]]): an "architecture decision" step in [[mstack-fl
 - Same pack: [[ao-git-workflow-and-versioning]] · [[ao-api-and-interface-design]] · [[ao-context-engineering]] · [[ao-spec-driven-development]] · [[_Addy Osmani]]
 - Cluster: [[Cluster - Writing]] · see also [[Cluster - Architecture]]
 - Same job elsewhere: [[mp-domain-modeling]] · [[mp-writing-for-agents]] · [[ps-technical-writing]] · [[ps-unslop]] · [[ps-no-comments]]
-- mstack: [[mstack-domain-model]] · [[mstack-unslop]] · [[mstack-writing-for-agents]] · [[mstack-ship]] · [[Gaps]]
+- mstack: [[mstack-glossary]] · [[mstack-humanize]] · [[mstack-write-for-ai]] · [[mstack-release-check]] · [[Gaps]]

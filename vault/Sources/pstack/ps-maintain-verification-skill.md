@@ -10,7 +10,7 @@ phase: testing-verification
 invocation: user-only
 tier: nice
 cluster: "[[Cluster - Definition of Done]]"
-converges_into: ["[[mstack-setup]]", "[[mstack-ref-orchestration]]", "[[mstack-retro]]"]
+converges_into: ["[[mstack-setup]]", "[[mstack-ref-orchestration]]", "[[mstack-lessons]]"]
 tags: [skill, pack/pstack, phase/testing-verification, tier/nice]
 updated: 26/11/2026
 ---
@@ -58,7 +58,7 @@ The upkeep loop for a skill made by [[ps-create-verification-skill]]. Covers eve
 
 - Into [[mstack-setup]]: `/mstack-setup verify --maintain` runs the seven-step pass (steps 0-6) with the three outcomes and the drift / harness gap / product gap triage.
 - Into [[mstack-ref-orchestration]]: the pattern "fan out read-only readers, serialise side effects in one coordinator", which matches Osmani's depth ≤ 1 doctrine.
-- Into [[mstack-retro]]: a product gap found here is a retro input, not a doc fix.
+- Into [[mstack-lessons]]: a product gap found here is a retro input, not a doc fix.
 - Missing trigger (run after N merges, or when covered files change) is logged in [[Gaps]].
 - Initiator: when the initiator sees a feature change in a repo with a verify skill whose map lacks that feature, it adds an unticked "update the verify map" step.
 
@@ -68,4 +68,4 @@ The upkeep loop for a skill made by [[ps-create-verification-skill]]. Covers eve
 - Cluster: [[Cluster - Definition of Done]]
 - Matt Pocock: no equivalent
 - Addy Osmani: [[ao-browser-testing-with-devtools]], [[ao-ref-orchestration-patterns]]
-- mstack: [[mstack-setup]], [[mstack-ref-orchestration]], [[mstack-retro]], [[Gaps]]
+- mstack: [[mstack-setup]], [[mstack-ref-orchestration]], [[mstack-lessons]], [[Gaps]]

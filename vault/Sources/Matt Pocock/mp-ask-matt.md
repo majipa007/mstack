@@ -68,8 +68,8 @@ User-only (`disable-model-invocation: true`; `allow_implicit_invocation: false` 
 | Part of ask-matt | mstack target | Change |
 |---|---|---|
 | Main flow + branch questions | [[mstack-start]] and [[mstack-flow-feature]] | Branches become classification questions the initiator answers first ("can every question be settled in conversation?" → add prototype step; "multi-session?" → add spec + tickets steps). The result is shown as an editable checkbox pipeline, not prose |
-| On-ramps (triage, diagnose, wayfinder) | [[mstack-start]] task types → [[mstack-flow-bug-fix]], [[mstack-wayfinder]] | Each on-ramp becomes a task type with its own default pipeline |
-| Codebase-health loop | [[mstack-start]] task type "architecture upkeep" | Routes to [[mstack-domain-model]] deepening survey |
+| On-ramps (triage, diagnose, wayfinder) | [[mstack-start]] task types → [[mstack-flow-bug-fix]], [[mstack-decision-map]] | Each on-ramp becomes a task type with its own default pipeline |
+| Codebase-health loop | [[mstack-start]] task type "architecture upkeep" | Routes to [[mstack-glossary]] deepening survey |
 | "Read the SKILL.md first" guard | [[mstack-start]] | Kept verbatim in spirit; initiator reads a static `FLOWS.md` manifest, never the model's skill list |
 | Context hygiene (steps 1-3 in one window) | [[mstack-start]] | Pipeline marks which steps must share a window |
 | Phase-boundary tree | [[mstack-start]] (offered at each step boundary) + [[mstack-handoff]] (the `/handoff` branch) | Tree kept as is |

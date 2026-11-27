@@ -10,7 +10,7 @@ phase: implementation
 invocation: by-reference
 tier: nice
 cluster: "[[Cluster - Simplification]]"
-converges_into: ["[[mstack-principle-subtract-first]]", "[[mstack-tickets]]"]
+converges_into: ["[[mstack-principle-subtract-first]]", "[[mstack-task-list]]"]
 tags: [skill, principle, pack/pstack, phase/implementation, tier/nice]
 updated: 26/11/2026
 ---
@@ -51,7 +51,7 @@ Never from its description (`disable-model-invocation: true`). Architecture grou
 
 What goes where:
 - **Rule + three-condition scope gate** → bullet 3 of [[mstack-principle-subtract-first]] ("internal APIs: migrate and delete in one wave"), with the rule stated in the body.
-- **Wide refactors** → referenced from [[mstack-tickets]] alongside Osmani `deprecation-and-migration` for the external case (expand-contract) (`analysis/06` §5.4).
+- **Wide refactors** → referenced from [[mstack-task-list]] alongside Osmani `deprecation-and-migration` for the external case (expand-contract) (`analysis/06` §5.4).
 - Test half overlaps [[mstack-principle-test-behavior]] (delete implementation-pinned tests).
 
 ## Related
@@ -59,4 +59,4 @@ What goes where:
 - Same pack: [[ps-principle-subtract-before-you-add]] · [[ps-principle-laziness-protocol]] · [[ps-principle-outcome-oriented-execution]] · [[ps-principle-test-behavior-not-implementation]] · [[ps-playbook-refactoring]] · [[_pstack]]
 - Cluster: [[Cluster - Simplification]]
 - Same job elsewhere: [[ao-deprecation-and-migration]] · [[mp-to-tickets]]
-- mstack: [[mstack-principle-subtract-first]] · [[mstack-tickets]] · [[mstack-principle-test-behavior]]
+- mstack: [[mstack-principle-subtract-first]] · [[mstack-task-list]] · [[mstack-principle-test-behavior]]

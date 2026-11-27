@@ -56,8 +56,8 @@ User only (`disable-model-invocation: true`; `agents/openai.yaml` sets `allow_im
 
 What goes where:
 - **Explore → ask one section at a time with recommended answer → confirm draft → write in place** → [[mstack-setup]] interaction pattern.
-- **Tracker adapter** (`docs/agents/issue-tracker.md`, verbs translated per backend) → [[mstack-setup]] writes a task-target pointer; backends: local markdown `.scratch/` (default), GitHub Issues (optional), and **new** Azure DevOps Boards seed (no pack has one; Q7) consumed by [[mstack-tickets]], [[mstack-implement]], [[mstack-wayfinder]].
-- **Domain docs layout + "proceed silently"** → pointer consumed by [[mstack-domain-model]].
+- **Tracker adapter** (`docs/agents/issue-tracker.md`, verbs translated per backend) → [[mstack-setup]] writes a task-target pointer; backends: local markdown `.scratch/` (default), GitHub Issues (optional), and **new** Azure DevOps Boards seed (no pack has one; Q7) consumed by [[mstack-task-list]], [[mstack-build]], [[mstack-decision-map]].
+- **Domain docs layout + "proceed silently"** → pointer consumed by [[mstack-glossary]].
 - **Edit-existing-file, pointers-only `## Agent skills` block** → how [[mstack-setup]] writes the L0 block ([[mstack-always-on]]).
 - **Drop:** triage label section (Matt's `triage` is not adopted as core) → [[Dropped]] for that part.
 - **Add:** a default fallback (local markdown in `.scratch/`) so skills never hard-fail when setup has not run; offer to generate a `verify-<app>` skill. Writing global `~/.claude/CLAUDE.md` or settings needs **human review** (InCorp_SG).
@@ -69,4 +69,4 @@ Pipeline role ([[mstack-start]]): if the initiator finds no task-target or verif
 - Same pack: [[mp-ask-matt]] · [[mp-triage]] · [[mp-to-tickets]] · [[mp-wayfinder]] · [[mp-domain-modeling]] · [[mp-implement-spec]] · [[mp-code-review]] · [[_Matt Pocock]]
 - Cluster: none (closest: [[Cluster - Routing]])
 - Same job elsewhere: [[ps-setup-pstack]] · [[ao-using-agent-skills]]
-- mstack: [[mstack-setup]] · [[mstack-tickets]] · [[mstack-domain-model]] · [[mstack-always-on]] · [[Dropped]]
+- mstack: [[mstack-setup]] · [[mstack-task-list]] · [[mstack-glossary]] · [[mstack-always-on]] · [[Dropped]]

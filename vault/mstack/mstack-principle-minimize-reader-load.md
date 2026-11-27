@@ -45,7 +45,7 @@ Compatible with Matt's deep modules: collapsing a shallow layer is the deletion 
 
 ## Used by
 
-[[mstack-review-diff]] (Standards axis) · built-in `/simplify` callers · [[mstack-domain-model]] · refactor work (no flow yet, see [[Gaps]]).
+[[mstack-review]] (Standards axis) · built-in `/simplify` callers · [[mstack-glossary]] · refactor work (no flow yet, see [[Gaps]]).
 
 ## Related
 

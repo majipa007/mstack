@@ -10,7 +10,7 @@ phase: learning-retro
 invocation: user-only
 tier: nice
 cluster: "[[Cluster - Teach]]"
-converges_into: ["[[mstack-source-check]]", "[[mstack-unslop]]"]
+converges_into: ["[[mstack-check-docs]]", "[[mstack-humanize]]"]
 tags: [skill, pack/pstack, phase/learning-retro, tier/nice]
 updated: 26/11/2026
 ---
@@ -54,14 +54,14 @@ User-only: "teach me this", "help me really understand X", "explain this change 
 
 ## Convergence
 
-**Decision: NICE. No dedicated mstack target; closest is a "teach" mode of [[mstack-source-check]], with its style rules in [[mstack-unslop]].**
+**Decision: NICE. No dedicated mstack target; closest is a "teach" mode of [[mstack-check-docs]], with its style rules in [[mstack-humanize]].**
 
-Why: `00-SYNTHESIS.md` §5 row 13: Teach is "not a real overlap". Matt's `teach` is multi-session learning (dropped from core); pstack's `teach` explains code (NICE). Since how and why converge into [[mstack-source-check]] modes, teach becomes the mode that runs both and explains. Note Matt's invariant: a user-only skill cannot call another user-only one, so these must be modes of one skill, not three commands.
+Why: `00-SYNTHESIS.md` §5 row 13: Teach is "not a real overlap". Matt's `teach` is multi-session learning (dropped from core); pstack's `teach` explains code (NICE). Since how and why converge into [[mstack-check-docs]] modes, teach becomes the mode that runs both and explains. Note Matt's invariant: a user-only skill cannot call another user-only one, so these must be modes of one skill, not three commands.
 
 What goes where:
 
-- Run mechanics + history in parallel, plain definition first, smallest complete answer, incremental diagrams → [[mstack-source-check]] `teach` mode.
-- Explanation style bans (framing labels, pacing theatre, mirror sentences) → [[mstack-unslop]].
+- Run mechanics + history in parallel, plain definition first, smallest complete answer, incremental diagrams → [[mstack-check-docs]] `teach` mode.
+- Explanation style bans (framing labels, pacing theatre, mirror sentences) → [[mstack-humanize]].
 - Image-generation step → [[Dropped]] (not available by default; mermaid diagrams only).
 
 ## Related

@@ -10,7 +10,7 @@ phase: design
 invocation: user-only
 tier: must
 cluster: "[[Cluster - Architecture]]"
-converges_into: ["[[mstack-arena]]", "[[mstack-domain-model]]"]
+converges_into: ["[[mstack-compare-options]]", "[[mstack-glossary]]"]
 tags: [skill, pack/pstack, phase/design, tier/must]
 updated: 26/11/2026
 ---
@@ -55,14 +55,14 @@ User-only: `/arena`, "arena this", "throw it in the arena". Routed by [[ps-potet
 
 ## Convergence
 
-**Decision: MUST, as user-only [[mstack-arena]]. Its base-plus-graft rule also grafts into the architecture reference of [[mstack-domain-model]].**
+**Decision: MUST, as user-only [[mstack-compare-options]]. Its base-plus-graft rule also grafts into the architecture reference of [[mstack-glossary]].**
 
 Why: `00-SYNTHESIS.md` §4.2 calls it the best "settle a design fork by building" mechanism. §5 row 4: Architecture base is MP `codebase-design`, with PS arena base+graft replacing Matt's "propose a hybrid". `analysis/03`: design-it-twice is the cheap default, arena is for high-stakes forks.
 
 What goes where:
 
-- Whole phase structure, hidden rubric, base-pick rule, hand grafting, divergence → re-frame → [[mstack-arena]].
-- "Base + graft, never average; divergence means the frame was wrong" → [[mstack-domain-model]] design reference (replaces "propose a hybrid").
+- Whole phase structure, hidden rubric, base-pick rule, hand grafting, divergence → re-frame → [[mstack-compare-options]].
+- "Base + graft, never average; divergence means the frame was wrong" → [[mstack-glossary]] design reference (replaces "propose a hybrid").
 - Cross-vendor judge → "different model or fresh context" judge in Claude Code. Any non-Claude judge is **third-party sharing: PDPA / compliance review** (`00-SYNTHESIS.md` Q9).
 - [[mstack-flow-feature]] offers an arena step when several shapes are valid; the initiator shows it as an optional checkbox with a cost note.
 

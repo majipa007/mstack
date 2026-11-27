@@ -10,7 +10,7 @@ phase: spec-planning
 invocation: user-only
 tier: must
 cluster: "[[Cluster - Spec]]"
-converges_into: ["[[mstack-spec]]"]
+converges_into: ["[[mstack-requirements]]"]
 tags: [skill, pack/mattpocock, phase/spec-planning, tier/must]
 updated: 26/11/2026
 ---
@@ -51,11 +51,11 @@ User-only. Description: "no interview, just synthesis of what you've already dis
 
 ## Convergence
 
-**Decision:** MUST, as the base of [[mstack-spec]].
+**Decision:** MUST, as the base of [[mstack-requirements]].
 
 **Why:** Best base in [[Cluster - Spec]]: synthesis-not-interview, seam planning and the prototype exception have no equal in the other packs. Osmani supplies the missing rigour.
 
-**What goes where (into [[mstack-spec]]):**
+**What goes where (into [[mstack-requirements]]):**
 
 | Kept from to-spec | Grafted from others |
 |---|---|

@@ -4,7 +4,7 @@ name: Spec
 cluster_no: 2
 members: ["[[mp-to-spec]]", "[[ao-spec-driven-development]]", "[[ao-command-spec]]", "[[ps-figure-it-out]]", "[[ps-playbook-multi-phase-plan]]"]
 base: "[[mp-to-spec]]"
-target: ["[[mstack-spec]]"]
+target: ["[[mstack-requirements]]"]
 tags: [cluster, cluster/spec, phase/spec-planning]
 updated: 26/11/2026
 ---
@@ -45,18 +45,18 @@ Quotes:
 
 ## Best base
 
-[[mp-to-spec]]. The split "grilling interviews, spec synthesizes" is cleaner than a spec skill that re-interviews. The test-seam step is unique and feeds [[mstack-tdd]] directly (seams agreed here skip the seam confirmation in TDD).
+[[mp-to-spec]]. The split "grilling interviews, spec synthesizes" is cleaner than a spec skill that re-interviews. The test-seam step is unique and feeds [[mstack-test-first]] directly (seams agreed here skip the seam confirmation in TDD).
 
 ## Grafts
 
 | Element | Source | Lands in |
 |---|---|---|
-| Assumptions block at the top of the spec (stated, not a question round; grilling already ran) | [[ao-spec-driven-development]] | [[mstack-spec]] template |
-| Three-tier Boundaries: Always / Ask first / Never. Seed "Ask first" with production credentials, API keys, live firewall/network rules, personal-data retention, cross-border transfer, third-party sharing (PDPA) | [[ao-spec-driven-development]] + InCorp_SG policy | [[mstack-spec]] template |
-| "Out of Scope (Deferred)" wording so ideas are parked, not lost | [[ao-spec-driven-development]] | [[mstack-spec]] template |
-| Delta specs and version label for post-ship changes | [[ao-spec-driven-development]] | [[mstack-spec]] "change a shipped spec" mode |
-| Reframe instructions as success criteria ("faster" becomes "LCP < 2.5s") | [[ao-spec-driven-development]] | [[mstack-spec]] Success Criteria section |
-| Phase 0 capability map, only when the ask bundles several capabilities | [[ao-spec-driven-development]] | [[mstack-spec]] optional first step; feeds [[mstack-flow-multi-phase-plan]] |
+| Assumptions block at the top of the spec (stated, not a question round; grilling already ran) | [[ao-spec-driven-development]] | [[mstack-requirements]] template |
+| Three-tier Boundaries: Always / Ask first / Never. Seed "Ask first" with production credentials, API keys, live firewall/network rules, personal-data retention, cross-border transfer, third-party sharing (PDPA) | [[ao-spec-driven-development]] + InCorp_SG policy | [[mstack-requirements]] template |
+| "Out of Scope (Deferred)" wording so ideas are parked, not lost | [[ao-spec-driven-development]] | [[mstack-requirements]] template |
+| Delta specs and version label for post-ship changes | [[ao-spec-driven-development]] | [[mstack-requirements]] "change a shipped spec" mode |
+| Reframe instructions as success criteria ("faster" becomes "LCP < 2.5s") | [[ao-spec-driven-development]] | [[mstack-requirements]] Success Criteria section |
+| Phase 0 capability map, only when the ask bundles several capabilities | [[ao-spec-driven-development]] | [[mstack-requirements]] optional first step; feeds [[mstack-flow-multi-phase-plan]] |
 
 ## Rejected elements and why
 
@@ -68,7 +68,7 @@ Quotes:
 
 ## Converges into
 
-- [[mstack-spec]] (L2, user-only): Matt base + Osmani grafts.
+- [[mstack-requirements]] (L2, user-only): Matt base + Osmani grafts.
 - Boundary seeds also feed [[mstack-always-on]] (the InCorp_SG pause list) and [[mstack-ref-security]].
 - Gap: success criteria are never checked against production telemetry after ship. Logged in [[Gaps]] (G6).
 

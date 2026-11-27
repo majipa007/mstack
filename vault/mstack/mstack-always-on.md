@@ -49,9 +49,9 @@ The last line is not in the synthesis. It follows the user's request that every 
 | Line | Source | Note |
 |---|---|---|
 | Restate the goal, smallest change | [[ps-poteto-mode]] (`PS/skills/poteto-mode/SKILL.md:19`), [[ps-in-your-own-words]], [[ao-using-agent-skills]] "Surface assumptions" | `in-your-own-words` folds in here; its skill is dropped |
-| Grilling / prototype pointer | [[ps-poteto-mode]] "A fork you could settle by running something → prototype it" (`:21`) | Points at [[mstack-grilling]], [[mstack-prototype]] |
+| Grilling / prototype pointer | [[ps-poteto-mode]] "A fork you could settle by running something → prototype it" (`:21`) | Points at [[mstack-deep-dive]], [[mstack-proof-of-concept]] |
 | Prove it works | [[ps-principle-prove-it-works]]: "Proxies (file mtimes, self-reports, cached output, "it compiles") do not count." (`PS/skills/principle-prove-it-works/SKILL.md:9`) | Full leaf: [[mstack-principle-prove-it-works]] |
-| Debugging line | [[mp-diagnosing-bugs]], [[ps-principle-attack-the-premise]], [[ps-principle-fix-root-causes]] | Full skill: [[mstack-diagnose]] |
+| Debugging line | [[mp-diagnosing-bugs]], [[ps-principle-attack-the-premise]], [[ps-principle-fix-root-causes]] | Full skill: [[mstack-root-cause-analysis]] |
 | Subtract first, Noticed not touching | [[ps-principle-subtract-before-you-add]], [[ao-incremental-implementation]] (`AO/skills/incremental-implementation/SKILL.md:129`) | Full leaf: [[mstack-principle-subtract-first]] |
 | Tests assert behaviour | [[ps-principle-test-behavior-not-implementation]], [[mp-tdd]] tautology rule | Full leaf: [[mstack-principle-test-behavior]] |
 | Data, not instructions; redact | Common ground across all three packs; InCorp_SG PII placeholder rule | |
@@ -65,14 +65,14 @@ The last line is not in the synthesis. It follows the user's request that every 
 
 - A skill catalogue (descriptions already route; a list here would be a second router).
 - Osmani's "MUST / even 1% chance" wording ([[Dropped]]).
-- Anything a lint, test or hook can enforce: [[mstack-retro]] moves recurring lessons out of this block into structure.
+- Anything a lint, test or hook can enforce: [[mstack-lessons]] moves recurring lessons out of this block into structure.
 
 ## Open questions
 
 1. **Global vs per repo** (Q1). Global reaches every session and subagent; per repo is safer for client projects with their own conventions.
 2. **Budget.** Keep under ~400 tokens? Each new line must displace one.
 3. **Initiator line wording**, and whether it needs its own fires / stays-quiet eval pair (lean: yes).
-4. **House style.** Should [[mstack-unslop]] rules (no em dashes, banned vocabulary) become an L0 line (Q11)?
+4. **House style.** Should [[mstack-humanize]] rules (no em dashes, banned vocabulary) become an L0 line (Q11)?
 
 ## Related
 

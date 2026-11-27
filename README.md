@@ -1,26 +1,27 @@
 # mstack
 
-A Claude Code plugin of skills. mstack converges three skill packs into one: Matt Pocock's [skills](https://github.com/mattpocock/skills), Lauren Tan's pstack ([cursor/plugins](https://github.com/cursor/plugins)) and Addy Osmani's [agent-skills](https://github.com/addyosmani/agent-skills). It keeps the strongest version of each job and routes every task through one initiator, `start`.
+A Claude Code plugin of skills. mstack converges three skill packs into one: Matt Pocock's [skills](https://github.com/mattpocock/skills), Lauren Tan's pstack ([cursor/plugins](https://github.com/cursor/plugins)) and Addy Osmani's [agent-skills](https://github.com/addyosmani/agent-skills). It keeps the strongest version of each job and routes every task through one planner, `start`.
 
-The design notes (source inventory, job clusters, gaps, flows) live in the Obsidian vault: [vault/Home.md](vault/Home.md).
+The design notes (source inventory, job clusters, gaps, every skill and where its name came from) live in the Obsidian vault: [vault/Home.md](vault/Home.md).
 
 ## The start pipeline
 
 ```text
-task ─▶ gate ─▶ gather facts ─▶ classify ─▶ load flow ─▶ instantiate
-                                                            │
-        close ◀─ execute (evidence gates) ◀─ record ◀─ confirm
-                      │                                     │
-                      └──── re-plan on class change ────────┘
+task ─▶ gate ─▶ quick look ─▶ compose from step menu ─▶ confirm ─▶ record
+                                                                     │
+              close ◀─ execute (evidence gates, add steps as needed) ◀┘
+                              │
+                              └── re-plan when the task turns out different
 ```
 
-`start` classifies the task, builds a pipeline from a flow (Define, Build, Prove, Ship), and asks: **Run as planned** / **Edit steps** / **Different flow** / **No pipeline**. Each step passes only on evidence. Locked safety steps (push, deploy, data deletion, external sends, secrets, live network rules, PDPA personal data) are added automatically and always pause for a human yes.
+There are no preset flows. `start` takes a quick look (the prompt, `git status`, named files, one search) and builds the shortest pipeline that gets this task done and proves it, from the menu in [skills/start/STEPS.md](skills/start/STEPS.md). Every step needs a reason from the task's facts, so a one-value hotfix gets 3-4 steps and a large feature gets more. You see the plan with 2-4 suggested extras and answer **Run as planned** / **Edit steps** / **No pipeline**.
+
+Each step passes only on evidence. Locked safety steps (push, deploy, data deletion, external sends, secrets, live network rules, harness config, PDPA personal data) are added automatically and always pause for a human yes.
 
 ## Install for local testing
 
 ```sh
 claude plugin validate .
-python3 -I scripts/check_flows.py   # flow format, plugin.json and eval frontmatter
 claude --plugin-dir .
 ```
 
@@ -28,19 +29,13 @@ Inside the session, run `/reload-plugins` after edits, then `/mstack:start <task
 
 To make Claude use `start` unprompted, paste the rule in [rules/claude-md-block.md](rules/claude-md-block.md) into `~/.claude/CLAUDE.md`. This changes harness config loaded into every session; review the diff before saving.
 
-## Flows and overrides
+## Learning your preferences
 
-Bundled flows are in [skills/start/flows/](skills/start/flows/); the format is in [FLOW-FORMAT.md](skills/start/FLOW-FORMAT.md). `start` takes the first match:
-
-1. `.mstack/flows/<id>.md` (repo)
-2. `~/.claude/mstack/flows/<id>.md` (user)
-3. bundled
-
-The first file found wins whole. When you make the same edit to a flow twice, `start` offers to save it as a repo override.
+When you edit a plan, `start` logs the change to `.mstack/notes.md` (`27/11/2026 bug: +review`). After the same edit twice for one kind of task, it asks once whether to make it the default for that kind in this repo, and writes `default bug: +review`. Put lines in `~/.claude/mstack/notes.md` to apply them in every repo.
 
 ## Plan file
 
-The live pipeline is recorded in `.mstack/plan.md`; finished plans move to `.mstack/plans/<DD-MM-YYYY>-<slug>.md`. When the plan files are not ignored, `start` adds them to `.git/info/exclude`. To share the rule, gitignore the plans and commit the flows:
+The live pipeline is recorded in `.mstack/plan.md`; finished plans move to `.mstack/plans/<DD-MM-YYYY>-<slug>.md`. When the plan files are not ignored, `start` adds them to `.git/info/exclude`. To share your defaults with the team, commit `.mstack/notes.md` and gitignore the plans:
 
 ```gitignore
 .mstack/plan.md
@@ -57,7 +52,7 @@ See [evals/README.md](evals/README.md).
 
 ## Status
 
-v0.1.0. Only `start` exists. Flows name skills that are not built yet (`diagnose`, `tdd`, `review-diff` and others); until each one ships, `start` carries out that step's instruction directly.
+v0.2.0. Only `start` exists. The step menu names skills that are not built yet (`root-cause-analysis`, `test-first`, `review`, `commit` and others); until each one ships, `start` carries out that step from its menu row. Each skill's design note, with the origin of its name, is in [vault/mstack/](vault/mstack/).
 
 ## License
 

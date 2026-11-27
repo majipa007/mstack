@@ -10,7 +10,7 @@ phase: testing-verification
 invocation: by-reference
 tier: nice
 cluster: "[[Cluster - Performance]]"
-converges_into: ["[[mstack-measure]]"]
+converges_into: ["[[mstack-kpi]]"]
 tags: [skill, reference, pack/osmani, phase/testing-verification, tier/nice]
 updated: 26/11/2026
 ---
@@ -51,16 +51,16 @@ By reference, when the optimisation loop reaches the IDENTIFY or FIX step, or du
 
 ## Convergence
 
-**Decision: NICE, lazy reference behind [[mstack-measure]].** Never loaded until the loop identifies a bottleneck class.
+**Decision: NICE, lazy reference behind [[mstack-kpi]].** Never loaded until the loop identifies a bottleneck class.
 
 | Part | Goes into |
 |---|---|
-| Backend: query plans, indexes, pools, caching | [[mstack-measure]] reference file (stack-neutral wording) |
-| Anti-pattern signatures | [[mstack-measure]] IDENTIFY step |
+| Backend: query plans, indexes, pools, caching | [[mstack-kpi]] reference file (stack-neutral wording) |
+| Anti-pattern signatures | [[mstack-kpi]] IDENTIFY step |
 | Frontend / CWV sections | Optional web bundle (Q8) |
-| Measurement commands | [[mstack-measure]] per-stack appendix ([[Gaps]] G9 for non-JS stacks) |
+| Measurement commands | [[mstack-kpi]] per-stack appendix ([[Gaps]] G9 for non-JS stacks) |
 
-**Initiator step:** none directly; loaded by [[mstack-measure]] within [[mstack-flow-hillclimb]].
+**Initiator step:** none directly; loaded by [[mstack-kpi]] within [[mstack-flow-hillclimb]].
 
 ## Related
 

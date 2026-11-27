@@ -10,7 +10,7 @@ phase: review
 invocation: by-reference
 tier: must
 cluster: "[[Cluster - Simplification]]"
-converges_into: ["[[mstack-principle-minimize-reader-load]]", "[[mstack-review-diff]]"]
+converges_into: ["[[mstack-principle-minimize-reader-load]]", "[[mstack-review]]"]
 tags: [skill, principle, pack/pstack, phase/review, tier/must]
 updated: 26/11/2026
 ---
@@ -52,7 +52,7 @@ Never from its description (`disable-model-invocation: true`). Core group of the
 
 What goes where:
 - **Full rule + 30-second test** → [[mstack-principle-minimize-reader-load]], with the tension resolved in the body: inline one-caller wrappers *unless* the wrapper is a deliberate seam that hides complexity (Matt `codebase-design`).
-- **Standards-axis check** → [[mstack-review-diff]] can cite the 30-second test as a finding criterion.
+- **Standards-axis check** → [[mstack-review]] can cite the 30-second test as a finding criterion.
 - **Cleanup passes** → [[Delegated to Built-ins]] (`/simplify`); callers point it at this principle file.
 
 ## Related
@@ -60,4 +60,4 @@ What goes where:
 - Same pack: [[ps-principle-subtract-before-you-add]] · [[ps-principle-laziness-protocol]] · [[ps-principle-model-the-domain]] · [[ps-playbook-refactoring]] · [[ps-poteto-mode]] · [[_pstack]]
 - Cluster: [[Cluster - Simplification]]
 - Same job elsewhere: [[ao-code-simplification]] · [[ao-code-review-and-quality]] · [[mp-codebase-design]] · [[mp-improve-codebase-architecture]]
-- mstack: [[mstack-principle-minimize-reader-load]] · [[mstack-review-diff]] · [[Delegated to Built-ins]]
+- mstack: [[mstack-principle-minimize-reader-load]] · [[mstack-review]] · [[Delegated to Built-ins]]

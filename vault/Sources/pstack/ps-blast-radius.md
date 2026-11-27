@@ -10,7 +10,7 @@ phase: review
 invocation: user-only
 tier: must
 cluster: "[[Cluster - Code Review]]"
-converges_into: ["[[mstack-blast-radius]]", "[[mstack-review-diff]]", "[[mstack-principle-prove-it-works]]"]
+converges_into: ["[[mstack-impact-check]]", "[[mstack-review]]", "[[mstack-principle-prove-it-works]]"]
 tags: [skill, pack/pstack, phase/review, tier/must]
 updated: 26/11/2026
 ---
@@ -55,10 +55,10 @@ A review mode for small diffs you don't trust. It skips caller-listing (grep doe
 
 ## Convergence
 
-**Decision: MUST. Keep as the user-only [[mstack-blast-radius]] (L2) and export its ladder.**
+**Decision: MUST. Keep as the user-only [[mstack-impact-check]] (L2) and export its ladder.**
 
-- Into [[mstack-blast-radius]]: the whole flow (steps 1-7) and hand-back shape, rewritten. The `arena` step becomes "for wide changes, offer [[mstack-arena]]" with a Claude-only judge (cross-vendor judging is third-party sharing: PDPA review).
-- Into [[mstack-review-diff]]: the evidence ladder and "one fact" question go into the **Correctness** sub-agent brief, alongside PS `interrogate` run-proof and Osmani's mutation probe (synthesis cluster 9).
+- Into [[mstack-impact-check]]: the whole flow (steps 1-7) and hand-back shape, rewritten. The `arena` step becomes "for wide changes, offer [[mstack-compare-options]]" with a Claude-only judge (cross-vendor judging is third-party sharing: PDPA review).
+- Into [[mstack-review]]: the evidence ladder and "one fact" question go into the **Correctness** sub-agent brief, alongside PS `interrogate` run-proof and Osmani's mutation probe (synthesis cluster 9).
 - Into [[mstack-principle-prove-it-works]]: the five rung names as the shared vocabulary for every verification claim (and the "measured / inferred / guess" label in [[mstack-always-on]]).
 - Initiator: in [[mstack-flow-bug-fix]] and [[mstack-flow-feature]], "blast-radius check" is an unticked optional step that the initiator pre-ticks when the diff touches shared libraries, wire formats, DB schema or feature flags.
 
@@ -68,4 +68,4 @@ A review mode for small diffs you don't trust. It skips caller-listing (grep doe
 - Cluster: [[Cluster - Code Review]]
 - Matt Pocock: [[mp-code-review]]
 - Addy Osmani: [[ao-code-review-and-quality]], [[ao-doubt-driven-development]], [[ao-command-review]], [[ao-agent-code-reviewer]]
-- mstack: [[mstack-blast-radius]], [[mstack-review-diff]], [[mstack-interrogate]], [[mstack-principle-prove-it-works]], [[mstack-arena]]
+- mstack: [[mstack-impact-check]], [[mstack-review]], [[mstack-stress-test]], [[mstack-principle-prove-it-works]], [[mstack-compare-options]]

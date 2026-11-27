@@ -2,41 +2,37 @@
 type: home
 title: Home
 tags: [home, moc]
-updated: 26/11/2026
+updated: 27/11/2026
 ---
 
 # mstack
 
-> One best-of-three agent-skill pack for Claude Code, built from Matt Pocock's `mattpocock/skills`, Lauren Tan's pstack and Addy Osmani's `agent-skills`. Every non-trivial task goes through one initiator that classifies the work and proposes an editable step pipeline you confirm with checkboxes.
+> One best-of-three agent-skill pack for Claude Code, built from Matt Pocock's `mattpocock/skills`, Lauren Tan's pstack and Addy Osmani's `agent-skills`. Every non-trivial task goes through one planner that builds a step pipeline for that task and lets you confirm or edit it with checkboxes.
 
-**Status: DRAFT.** All mstack names are placeholders and open to renaming (see [[Open Questions]]). Nothing has been built or installed yet.
+**Status: DRAFT.** Skill names were settled on 27/11/2026 as plain words (each note says where its name and idea came from). Only `start` is built so far.
 
 ## Purpose
 
 - **Converge**: keep the strongest version of each job from the three packs (173 source items), merge the overlaps, drop the rest with a reason.
-- **Make it usable**: you should never have to remember a skill name. [[mstack-start]] classifies every task (bug fix, feature, perf, refactor, ... and the sub-type within it), picks a flow, and shows the plan:
+- **Make it usable**: you should never have to remember a skill name. [[mstack-start]] looks at each task, builds the shortest pipeline that gets it done and proves it, from a menu of skills, and shows the plan:
 
 ```text
-Planned pipeline: bug fix (default route). Short excerpt of mstack-flow-bug-fix:
-- [x] Restate the symptom: expected vs actual        -> mstack-always-on
-- [x] Build a red-capable loop for this symptom       -> mstack-diagnose
-- [ ] When did it start (git log, bisect)             -> mstack-diagnose
-- [x] Failing test, committed before the fix          -> mstack-tdd
-- [x] Smallest root-cause fix                         -> mstack-principle-fix-root-causes
-- [x] Review the diff                                 -> mstack-review-diff
-- [x] Commit and PR                                   -> mstack-commit-and-pr
-Add or remove any step?
+Task:  Raise the document intake limit from 10 to 25
+1. impact-check     Find every read of MAX_DOCS     why: shared constant, 6 hits
+2. deep-dive quick  Per-user or global limit?       why: 2 unknowns only you can answer
+3. build            Change MAX_DOCS and the message
+4. verify           Run intake tests, upload 25 files
+Suggested: test-first · review · commit
+Run as planned / Edit steps / No pipeline?
 ```
 
-See [[mstack-flow-bug-fix]] for the full 19-step flow and its bug-kind routes.
-
-- **Dynamic and yours**: you tick, untick, add or reorder steps; repeated edits can be saved as a repo or user override of the flow.
+- **Dynamic, not templated**: no preset flows. Every step needs a reason from this task's facts, so a hotfix gets 3-4 steps and a large feature gets more. You tick suggested steps on or untick planned ones; edits you repeat can become per-repo defaults in `.mstack/notes.md`.
 
 ## How to navigate
 
 1. **Sources**: one note per source skill, playbook, principle, agent, command and reference, grouped by pack. Start at a pack overview.
 2. **Convergence**: how the packs compare, the 19 job clusters where they overlap, and where every source item lands.
-3. **mstack**: the draft target pack, by layer, plus the initiator and its flows.
+3. **mstack**: the draft target pack, by layer, plus the planner `start`.
 
 Each source note ends with a **Convergence** section (what goes where) and **Related** links to the same job in the other packs.
 
@@ -72,21 +68,21 @@ Each source note ends with a **Convergence** section (what goes where) and **Rel
 
 ## mstack (draft targets)
 
-**Initiator / planner**: [[mstack-start]] (design under discussion)
+**Planner**: [[mstack-start]] (built: `skills/start/`)
 
 **L0 always-on**: [[mstack-always-on]]
 
-**L1 model-invoked**: [[mstack-grilling]] · [[mstack-domain-model]] · [[mstack-prototype]] · [[mstack-source-check]] · [[mstack-tdd]] · [[mstack-diagnose]] · [[mstack-measure]] · [[mstack-review-diff]] · [[mstack-commit-and-pr]] · [[mstack-writing-for-agents]]
+**L1 model-invoked**: [[mstack-deep-dive]] · [[mstack-glossary]] · [[mstack-proof-of-concept]] · [[mstack-check-docs]] · [[mstack-test-first]] · [[mstack-root-cause-analysis]] · [[mstack-kpi]] · [[mstack-review]] · [[mstack-commit]] · [[mstack-write-for-ai]]
 
-**L2 user-only**: [[mstack-grill-docs]] · [[mstack-spec]] · [[mstack-tickets]] · [[mstack-wayfinder]] · [[mstack-sharpen]] · [[mstack-implement]] · [[mstack-figure-it-out]] · [[mstack-arena]] · [[mstack-swarm]] · [[mstack-ship]] · [[mstack-interrogate]] · [[mstack-blast-radius]] · [[mstack-constraints]] · [[mstack-retro]] · [[mstack-handoff]] · [[mstack-recall]] · [[mstack-setup]] · [[mstack-unslop]]
+**L2 user-only**: [[mstack-requirements]] · [[mstack-task-list]] · [[mstack-decision-map]] · [[mstack-improve-prompt]] · [[mstack-build]] · [[mstack-compare-options]] · [[mstack-herd]] · [[mstack-release-check]] · [[mstack-stress-test]] · [[mstack-impact-check]] · [[mstack-quality-bar]] · [[mstack-lessons]] · [[mstack-handoff]] · [[mstack-catch-up]] · [[mstack-setup]] · [[mstack-humanize]]
 
 **L3 principles**: [[mstack-principle-prove-it-works]] · [[mstack-principle-fix-root-causes]] · [[mstack-principle-attack-the-premise]] · [[mstack-principle-subtract-first]] · [[mstack-principle-data-shape-and-boundaries]] · [[mstack-principle-test-behavior]] · [[mstack-principle-explain-the-number]] · [[mstack-principle-sequence-verifiable-units]] · [[mstack-principle-separate-before-serializing]] · [[mstack-principle-encode-lessons-in-structure]] · [[mstack-principle-minimize-reader-load]]
 
 **L3 references**: [[mstack-ref-worker]] · [[mstack-ref-definition-of-done]] · [[mstack-ref-security]] · [[mstack-ref-orchestration]] · [[mstack-ref-idempotency]]
 
-**L3 flows** (pipelines the initiator instantiates): [[mstack-flow-feature]] · [[mstack-flow-bug-fix]] · [[mstack-flow-hillclimb]] · [[mstack-flow-autonomous-run]] · [[mstack-flow-pause-safely]] · [[mstack-flow-multi-phase-plan]] · [[mstack-flow-visual-parity]]
+**Retired**: the seven preset flow notes, [[mstack-figure-it-out]] and [[mstack-grill-docs]] live in `mstack/Retired/` (replaced by dynamic pipelines on 27/11/2026).
 
-**L4 hooks and lints**: none by default; grown by [[mstack-retro]] (see [[Layers]]).
+**L4 hooks and lints**: none by default; grown by [[mstack-lessons]] (see [[Layers]]).
 
 ## Queries (Dataview)
 

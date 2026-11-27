@@ -10,7 +10,7 @@ phase: shipping-ops
 invocation: model
 tier: must
 cluster: "[[Cluster - PR and Commit]]"
-converges_into: ["[[mstack-commit-and-pr]]"]
+converges_into: ["[[mstack-commit]]"]
 tags: [skill, pack/mattpocock, phase/shipping-ops, tier/must]
 updated: 26/11/2026
 ---
@@ -51,12 +51,12 @@ Model-invoked, but the description is only "Use when writing a PR body." No trig
 
 ## Convergence
 
-**Decision:** MUST, **base** for [[mstack-commit-and-pr]] (`00-SYNTHESIS.md` §5 row 18).
+**Decision:** MUST, **base** for [[mstack-commit]] (`00-SYNTHESIS.md` §5 row 18).
 
 What goes where:
-- **Template (Summary / Evidence / Merge Danger), evidence tiers, door + blast radius, visual menu** → [[mstack-commit-and-pr]] PR section. Keep the Dex Horthy credit if the visual menu is reused (and record in `THIRD_PARTY_NOTICES.md`).
+- **Template (Summary / Evidence / Merge Danger), evidence tiers, door + blast radius, visual menu** → [[mstack-commit]] PR section. Keep the Dex Horthy credit if the visual menu is reused (and record in `THIRD_PARTY_NOTICES.md`).
 - **Grafts:** pstack title format, 40-line cap and `## Why` first ([[ps-playbook-opening-a-pr]]); Osmani commit discipline, "DIDN'T TOUCH" list and filename-only secret scan ([[ao-git-workflow-and-versioning]]).
-- **Fixes:** rewrite the description with the L1 template ("Use when writing a commit message or PR body, even when ..."); add an explicit "gather the diff and produce the evidence" step; link blast radius wording to [[mstack-blast-radius]]'s evidence ladder.
+- **Fixes:** rewrite the description with the L1 template ("Use when writing a commit message or PR body, even when ..."); add an explicit "gather the diff and produce the evidence" step; link blast radius wording to [[mstack-impact-check]]'s evidence ladder.
 - **Commit message rule from [[mp-diagnosing-bugs]]**: state the hypothesis that turned out correct.
 
 Pipeline role ([[mstack-start]]): final "commit + PR" step in [[mstack-flow-feature]] and [[mstack-flow-bug-fix]]; draft vs ready is a user preference (open question Q15), surfaced as a checkbox.
@@ -66,4 +66,4 @@ Pipeline role ([[mstack-start]]): final "commit + PR" step in [[mstack-flow-feat
 - Same pack: [[mp-implement]] · [[mp-implement-spec]] · [[mp-diagnosing-bugs]] · [[mp-code-review]] · [[_Matt Pocock]]
 - Cluster: [[Cluster - PR and Commit]]
 - Same job elsewhere: [[ps-playbook-opening-a-pr]] · [[ps-playbook-shipping]] · [[ps-blast-radius]] · [[ao-git-workflow-and-versioning]] · [[ao-command-ship]] · [[ao-shipping-and-launch]]
-- mstack: [[mstack-commit-and-pr]] · [[mstack-blast-radius]] · [[mstack-ship]]
+- mstack: [[mstack-commit]] · [[mstack-impact-check]] · [[mstack-release-check]]

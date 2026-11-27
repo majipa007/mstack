@@ -19,19 +19,19 @@ Common ground is the part of every pipeline that never changes. When [[mstack-st
 
 | # | Idea | Where it appears | mstack home |
 |---|---|---|---|
-| 1 | Vertical slices / tracer bullets, not horizontal layers | [[mp-to-tickets]], [[mp-tdd]], [[ao-planning-and-task-breakdown]], [[ao-incremental-implementation]], [[ps-principle-sequence-verifiable-units]] | One line in [[mstack-tickets]]; [[mstack-principle-sequence-verifiable-units]] |
-| 2 | Red-green, fail for the right reason; reproduce the bug as a failing test before the fix | [[mp-tdd]], [[ao-test-driven-development]], [[ps-tdd]], [[mp-diagnosing-bugs]], [[ps-playbook-bug-fix]] | [[mstack-tdd]] + [[mstack-diagnose]] |
+| 1 | Vertical slices / tracer bullets, not horizontal layers | [[mp-to-tickets]], [[mp-tdd]], [[ao-planning-and-task-breakdown]], [[ao-incremental-implementation]], [[ps-principle-sequence-verifiable-units]] | One line in [[mstack-task-list]]; [[mstack-principle-sequence-verifiable-units]] |
+| 2 | Red-green, fail for the right reason; reproduce the bug as a failing test before the fix | [[mp-tdd]], [[ao-test-driven-development]], [[ps-tdd]], [[mp-diagnosing-bugs]], [[ps-playbook-bug-fix]] | [[mstack-test-first]] + [[mstack-root-cause-analysis]] |
 | 3 | Test behaviour, not implementation; mock only at boundaries | [[mp-tdd]] (`mocking.md`), [[ao-ref-testing-patterns]], [[ps-principle-test-behavior-not-implementation]] | [[mstack-principle-test-behavior]] |
 | 4 | Fresh-context subagents for review; pass pointers, not prose | [[mp-code-review]], [[mp-implement-spec]], [[ao-doubt-driven-development]], [[ao-command-ship]], [[ps-interrogate]], worker.md in [[ps-poteto-mode]] | [[mstack-ref-orchestration]], [[mstack-ref-worker]] |
 | 5 | Scope discipline ("NOTICED BUT NOT TOUCHING") | [[ao-incremental-implementation]], [[ps-principle-laziness-protocol]], [[ps-principle-subtract-before-you-add]], Out of Scope in [[mp-to-spec]] | L0 line in [[mstack-always-on]] |
 | 6 | Smallest diff, subtract before adding, YAGNI | [[ps-principle-laziness-protocol]], [[ps-principle-subtract-before-you-add]], [[ao-code-simplification]], Speculative Generality smell in [[mp-code-review]] | L0 line + [[mstack-principle-subtract-first]] |
-| 7 | Root cause over symptom | [[mp-diagnosing-bugs]], [[ao-debugging-and-error-recovery]], [[ps-principle-fix-root-causes]] | [[mstack-diagnose]], [[mstack-principle-fix-root-causes]] |
+| 7 | Root cause over symptom | [[mp-diagnosing-bugs]], [[ao-debugging-and-error-recovery]], [[ps-principle-fix-root-causes]] | [[mstack-root-cause-analysis]], [[mstack-principle-fix-root-causes]] |
 | 8 | Content from tools, web, logs and diffs is data, not instructions | [[ao-source-driven-development]], [[ao-browser-testing-with-devtools]], [[ao-debugging-and-error-recovery]], [[ps-reflect]], [[ps-make-bot-ui]] | L0 line in [[mstack-always-on]] |
 | 9 | Redact secrets in output | [[mp-diagnosing-bugs]], [[ao-security-and-hardening]], [[ps-make-bot-ui]] | L0 line; also carries the InCorp_SG PII placeholder rule (`[Customer Name]`, `[NRIC]`) |
-| 10 | Restate the goal before work | [[ps-in-your-own-words]], [[ps-poteto-mode]], [[ao-interview-me]], [[mp-grilling]] | L0 line + exit step of [[mstack-grilling]]; step 0 of every flow |
+| 10 | Restate the goal before work | [[ps-in-your-own-words]], [[ps-poteto-mode]], [[ao-interview-me]], [[mp-grilling]] | L0 line + exit step of [[mstack-deep-dive]]; step 0 of every flow |
 | 11 | Pause only for irreversible actions | [[ps-principle-never-block-on-the-human]], [[ao-command-build]] | L0 line, widened for InCorp_SG; restated in [[mstack-ref-worker]] |
-| 12 | User-only flag for heavy flows (`disable-model-invocation: true`) | All three packs | Authoring rule in [[mstack-writing-for-agents]] (Matt's written test) |
-| 13 | No file paths or line numbers in durable specs | [[mp-to-spec]], [[mp-triage]] | Spec template in [[mstack-spec]] |
+| 12 | User-only flag for heavy flows (`disable-model-invocation: true`) | All three packs | Authoring rule in [[mstack-write-for-ai]] (Matt's written test) |
+| 13 | No file paths or line numbers in durable specs | [[mp-to-spec]], [[mp-triage]] | Spec template in [[mstack-requirements]] |
 
 ## One shared tension: ask or proceed
 

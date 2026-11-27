@@ -53,7 +53,7 @@ What goes where:
 - Skill itself → [[Dropped]].
 - Plain, short replies with evidence labels → [[mstack-always-on]] reply line.
 - "Say it plainly" as a typed steering handle → listed in the [[mstack-start]] cheat sheet (no skill needed).
-- Prose style rules → [[mstack-unslop]].
+- Prose style rules → [[mstack-humanize]].
 
 ## Related
 

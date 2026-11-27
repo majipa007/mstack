@@ -10,7 +10,7 @@ phase: spec-planning
 invocation: user-only
 tier: nice
 cluster: "[[Cluster - Tickets]]"
-converges_into: ["[[mstack-tickets]]", "[[mstack-start]]"]
+converges_into: ["[[mstack-task-list]]", "[[mstack-start]]"]
 tags: [skill, pack/mattpocock, phase/spec-planning, tier/nice]
 updated: 26/11/2026
 ---
@@ -65,9 +65,9 @@ User-only. Natural-language requests after `/triage`: "Show me anything that nee
 
 | Part | Target |
 |---|---|
-| AGENT-BRIEF contract (durable, behavioural, independently verifiable criteria, explicit scope, no paths) | [[mstack-tickets]] ticket template; also the brief shape in [[mstack-ref-worker]] for any AFK delegate |
+| AGENT-BRIEF contract (durable, behavioural, independently verifiable criteria, explicit scope, no paths) | [[mstack-task-list]] ticket template; also the brief shape in [[mstack-ref-worker]] for any AFK delegate |
 | "Incoming issue" on-ramp + verify-the-claim-first | [[mstack-start]] task type "incoming issue/bug report" → [[mstack-flow-bug-fix]] (reproduce before planning) |
-| `.out-of-scope/` concept files | mstack's own repo governance (see [[mstack-setup]]) and [[mstack-retro]] as a record of rejected suggestions |
+| `.out-of-scope/` concept files | mstack's own repo governance (see [[mstack-setup]]) and [[mstack-lessons]] as a record of rejected suggestions |
 | Five-state label machine, AI disclaimer comments, external-PR discovery | [[Dropped]] (re-adopt only for public repos) |
 | Checking out and running an untrusted PR | Not adopted without a sandbox rule; [[mstack-always-on]] already treats diff/PR content as data, and running external code needs human review |
 

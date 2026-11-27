@@ -10,7 +10,7 @@ phase: spec-planning
 invocation: user-only
 tier: nice
 cluster: "[[Cluster - Grilling and Intent]]"
-converges_into: ["[[mstack-grilling]]"]
+converges_into: ["[[mstack-deep-dive]]"]
 tags: [skill, pack/mattpocock, phase/spec-planning, tier/nice]
 updated: 26/11/2026
 ---
@@ -50,13 +50,13 @@ Reverses grilling. When the knowledge sits with a third party (stakeholder, clie
 
 ## Convergence
 
-**Decision: NICE. No dedicated mstack target; closest is [[mstack-grilling]]** (as a branch). Synthesis §4.1 lists it NICE; the 03 shard doc calls it the "stakeholder" branch of planning.
+**Decision: NICE. No dedicated mstack target; closest is [[mstack-deep-dive]]** (as a branch). Synthesis §4.1 lists it NICE; the 03 shard doc calls it the "stakeholder" branch of planning.
 
 | Part | Goes into |
 |---|---|
-| "Grill the send, not the subject" branch: when a frontier question is a decision the user lacks the knowledge for, offer to write a questionnaire instead of guessing | [[mstack-grilling]] (one paragraph + template as a disclosed reference file) |
+| "Grill the send, not the subject" branch: when a frontier question is a decision the user lacks the knowledge for, offer to write a questionnaire instead of guessing | [[mstack-deep-dive]] (one paragraph + template as a disclosed reference file) |
 | Optional pipeline step "Stakeholder questionnaire" | [[mstack-start]] can offer it as an unticked step in [[mstack-flow-feature]] when the grilling round surfaces an external dependency |
-| Missing merge-back step | New: [[mstack-spec]] reads a returned questionnaire as input. Logged in [[Gaps]] |
+| Missing merge-back step | New: [[mstack-requirements]] reads a returned questionnaire as input. Logged in [[Gaps]] |
 
 InCorp_SG note: a questionnaire sent outside the organisation may carry project or customer data. Use placeholders for customer PII and flag third-party sharing for PDPA review.
 

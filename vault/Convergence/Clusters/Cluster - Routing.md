@@ -72,7 +72,7 @@ Quotes:
 3. **Confirm with checkboxes.** Show the steps; the user unticks, adds, or reorders. Locked rows cannot be removed: InCorp_SG pauses (production credentials, API keys, live firewall/network rules, PDPA retention / cross-border / third-party sharing) and the Definition of Done row.
 4. **Persist.** Write the confirmed checklist to a markdown plan file (draft `.mstack/plan.md`; location open) and mirror it into Claude Code's built-in session task list while running; tick each step in the plan file as it finishes. The plan file plus git state is the resume artefact for [[mstack-handoff]].
 5. **Run.** Step by step; L1 skills fire natively, L2 steps are read by path. At each phase boundary, show the boundary row.
-6. **Close.** [[mstack-ref-definition-of-done]], [[mstack-commit-and-pr]], then offer [[mstack-retro]]. Retro findings about the flow itself become edits to the template.
+6. **Close.** [[mstack-ref-definition-of-done]], [[mstack-commit]], then offer [[mstack-lessons]]. Retro findings about the flow itself become edits to the template.
 
 Illustrative checklist (bug-fix, flaky sub-type):
 
@@ -97,7 +97,7 @@ Draft sub-type paths for bugs (each a variant of [[mstack-flow-bug-fix]]):
 | Reproducible logic bug | diagnose → tdd (repro first) → fix → review-diff → commit-and-pr |
 | Flaky / non-reproducible | diagnose with Osmani's non-repro tree (timing / environment / state / random) → same tail |
 | Regression with a known-good commit | why → bisect (diagnose) → same tail |
-| Performance regression | diagnose perf branch → [[mstack-measure]] → same tail |
+| Performance regression | diagnose perf branch → [[mstack-kpi]] → same tail |
 | Visual / UI regression | [[mstack-flow-visual-parity]] |
 | Production incident | **No flow exists** (G1 in [[Gaps]]); locked pause rows apply |
 

@@ -10,7 +10,7 @@ phase: implementation
 invocation: model
 tier: nice
 cluster: "[[Cluster - Implementation]]"
-converges_into: ["[[mstack-implement]]", "[[mstack-flow-feature]]", "[[mstack-always-on]]", "[[mstack-principle-sequence-verifiable-units]]", "[[mstack-principle-subtract-first]]", "[[mstack-ref-definition-of-done]]"]
+converges_into: ["[[mstack-build]]", "[[mstack-flow-feature]]", "[[mstack-always-on]]", "[[mstack-principle-sequence-verifiable-units]]", "[[mstack-principle-subtract-first]]", "[[mstack-ref-definition-of-done]]"]
 tags: [skill, pack/osmani, phase/implementation, tier/nice]
 updated: 26/11/2026
 ---
@@ -54,14 +54,14 @@ Model-invoked. The description fires on "any feature or change that touches more
 
 ## Convergence
 
-**Decision:** merge (graft). Not a base. [[mstack-implement]] takes its contract from [[ao-command-build]] (`/build auto`) and its execution discipline from pstack ([[ps-playbook-feature]], [[ps-principle-sequence-verifiable-units]]); this skill supplies specific rules (`00-SYNTHESIS.md` §5 row 6, `analysis/02` §6).
+**Decision:** merge (graft). Not a base. [[mstack-build]] takes its contract from [[ao-command-build]] (`/build auto`) and its execution discipline from pstack ([[ps-playbook-feature]], [[ps-principle-sequence-verifiable-units]]); this skill supplies specific rules (`00-SYNTHESIS.md` §5 row 6, `analysis/02` §6).
 
 What goes where:
-- **NOTICED BUT NOT TOUCHING** block → one-line L0 rule in [[mstack-always-on]] ("Out-of-scope findings → Noticed, not touching") and the per-slice reply format of [[mstack-implement]]. Offered tasks go to the local markdown issues.
-- **Increment cycle + Keep It Compilable + one-thing-per-commit** → [[mstack-implement]] single-ticket mode and the build step of [[mstack-flow-feature]]. Keep-it-compilable is the default; fenced breakage only inside expand-contract (`analysis/06` C4).
+- **NOTICED BUT NOT TOUCHING** block → one-line L0 rule in [[mstack-always-on]] ("Out-of-scope findings → Noticed, not touching") and the per-slice reply format of [[mstack-build]]. Offered tasks go to the local markdown issues.
+- **Increment cycle + Keep It Compilable + one-thing-per-commit** → [[mstack-build]] single-ticket mode and the build step of [[mstack-flow-feature]]. Keep-it-compilable is the default; fenced breakage only inside expand-contract (`analysis/06` C4).
 - **Contract-first and risk-first slicing** → [[mstack-principle-sequence-verifiable-units]] as named options.
 - **Rule 0 Simplicity First / SIMPLICITY CHECK** → [[mstack-principle-subtract-first]].
-- **No-repeat-reassurance rule** → [[mstack-implement]] and [[mstack-tdd]] red flags.
+- **No-repeat-reassurance rule** → [[mstack-build]] and [[mstack-test-first]] red flags.
 - **Definition of Done final gate** → [[mstack-ref-definition-of-done]] (the reference itself is covered in [[ao-ref-definition-of-done]]).
 - **Not carried:** the "Working with Agents" prompt template (the initiator writes the per-slice scope instead) and the bare env-var flag example.
 
@@ -72,4 +72,4 @@ Pipeline role ([[mstack-start]]): for a feature task the initiator proposes `imp
 - Same pack: [[ao-test-driven-development]] · [[ao-git-workflow-and-versioning]] · [[ao-planning-and-task-breakdown]] · [[ao-command-build]] · [[ao-ref-definition-of-done]] · [[ao-using-agent-skills]] · [[_Addy Osmani]]
 - Cluster: [[Cluster - Implementation]] · see also [[Cluster - Definition of Done]]
 - Same job elsewhere: [[mp-implement]] · [[mp-implement-spec]] · [[ps-playbook-feature]] · [[ps-principle-sequence-verifiable-units]] · [[ps-principle-laziness-protocol]] · [[ps-principle-outcome-oriented-execution]]
-- mstack: [[mstack-implement]] · [[mstack-flow-feature]] · [[mstack-always-on]] · [[mstack-ref-definition-of-done]]
+- mstack: [[mstack-build]] · [[mstack-flow-feature]] · [[mstack-always-on]] · [[mstack-ref-definition-of-done]]

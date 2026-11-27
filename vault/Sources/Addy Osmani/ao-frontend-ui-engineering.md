@@ -9,7 +9,7 @@ lines: 346
 phase: domain-specific
 invocation: model
 tier: nice
-converges_into: ["[[mstack-prototype]]", "[[mstack-flow-visual-parity]]", "[[Gaps]]"]
+converges_into: ["[[mstack-proof-of-concept]]", "[[mstack-flow-visual-parity]]", "[[Gaps]]"]
 tags: [skill, pack/osmani, phase/domain-specific, tier/nice]
 updated: 26/11/2026
 ---
@@ -57,8 +57,8 @@ Model-invoked. Description: building or modifying interfaces, components, layout
 **Decision:** not in the core lineup. Part of the **optional web bundle** with [[ao-accessibility-engineering]] and [[ao-browser-testing-with-devtools]], user-only, skipped by default unless the user builds UIs (`00-SYNTHESIS.md` §4.3 NICE, `analysis/06` §5.4, open question Q8). The draft mstack target list has no web-bundle note, so the bundle itself is recorded in [[Gaps]] pending Q8; if Q8 = skip, the remainder moves to [[Dropped]].
 
 What goes where now:
-- **Design contract + "references as evidence, not templates"** → [[mstack-prototype]] UI-variant mode (each variant states job, primary action, required states, patterns rejected).
-- **Anti-AI-aesthetic table** → [[mstack-prototype]] UI checklist; also usable as a standing reference if the web bundle is adopted.
+- **Design contract + "references as evidence, not templates"** → [[mstack-proof-of-concept]] UI-variant mode (each variant states job, primary action, required states, patterns rejected).
+- **Anti-AI-aesthetic table** → [[mstack-proof-of-concept]] UI checklist; also usable as a standing reference if the web bundle is adopted.
 - **Required-states and breakpoint checklist** → [[mstack-flow-visual-parity]] (pairs with pstack's image-diff "No baseline, no parity claim").
 - **If the web bundle is adopted:** update to WCAG 2.2 AA, remove React-only assumptions, define the finish gate, keep it user-only.
 - **Not carried into core:** state ladder, Tailwind spacing/typography examples (base model knows them).
@@ -70,4 +70,4 @@ Pipeline role ([[mstack-start]]): when a task is classified "UI feature" or "UI 
 - Same pack: [[ao-accessibility-engineering]] · [[ao-browser-testing-with-devtools]] · [[ao-performance-optimization]] · [[ao-ref-accessibility-checklist]] · [[ao-agent-accessibility-auditor]] · [[ao-command-a11y]] · [[ao-command-webperf]] · [[_Addy Osmani]]
 - Cluster: none (single-pack domain skill); closest [[Cluster - Prototype]] and [[Cluster - Implementation]]
 - Same job elsewhere: [[mp-prototype]] · [[ps-playbook-visual-parity]] · [[ps-principle-experience-first]]
-- mstack: [[mstack-prototype]] · [[mstack-flow-visual-parity]] · [[Gaps]]
+- mstack: [[mstack-proof-of-concept]] · [[mstack-flow-visual-parity]] · [[Gaps]]

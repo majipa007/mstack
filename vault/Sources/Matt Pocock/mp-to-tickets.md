@@ -10,7 +10,7 @@ phase: spec-planning
 invocation: user-only
 tier: must
 cluster: "[[Cluster - Tickets]]"
-converges_into: ["[[mstack-tickets]]"]
+converges_into: ["[[mstack-task-list]]"]
 tags: [skill, pack/mattpocock, phase/spec-planning, tier/must]
 updated: 26/11/2026
 ---
@@ -54,11 +54,11 @@ User-only. Normally right after `/to-spec`, in the same context window.
 
 ## Convergence
 
-**Decision:** MUST, as the base of [[mstack-tickets]].
+**Decision:** MUST, as the base of [[mstack-task-list]].
 
 **Why:** Best base in [[Cluster - Tickets]]. The blocking-edge DAG, expand-contract and window sizing are unique; Osmani and pstack add safety and verification rules.
 
-**What goes where (into [[mstack-tickets]]):**
+**What goes where (into [[mstack-task-list]]):**
 
 | Kept from to-tickets | Grafted from others |
 |---|---|
@@ -69,7 +69,7 @@ User-only. Normally right after `/to-spec`, in the same context window.
 | Behaviour, not paths, in durable tickets | triage AGENT-BRIEF acceptance-criteria rules (see [[mp-triage]]) |
 | | Osmani task-list-target abstraction → **local markdown** as default target (`.scratch/<feature>/issues/NN-slug.md`, parent spec and "Blocked by" lines in the file); GitHub Issues / Azure DevOps Boards as optional adapters from [[mstack-setup]] |
 
-**Paths conflict:** durable tickets name behaviour and glossary terms; a short-lived executor plan made at [[mstack-implement]] time may list paths.
+**Paths conflict:** durable tickets name behaviour and glossary terms; a short-lived executor plan made at [[mstack-build]] time may list paths.
 
 **Pipeline role:** [[mstack-start]] adds "Tickets" after "Spec" in [[mstack-flow-feature]]; [[mstack-flow-multi-phase-plan]] reuses the same DAG rules.
 

@@ -10,7 +10,7 @@ phase: testing-verification
 invocation: by-reference
 tier: must
 cluster: "[[Cluster - Performance]]"
-converges_into: ["[[mstack-flow-hillclimb]]", "[[mstack-measure]]"]
+converges_into: ["[[mstack-flow-hillclimb]]", "[[mstack-kpi]]"]
 tags: [skill, playbook, pack/pstack, phase/testing-verification, tier/must]
 updated: 26/11/2026
 ---
@@ -56,12 +56,12 @@ Read by path when `/poteto-mode` matches the task to "Hillclimb" in its playbook
 
 ## Convergence
 
-**Decision: MUST as an L3 flow ([[mstack-flow-hillclimb]]), used by [[mstack-measure]].**
+**Decision: MUST as an L3 flow ([[mstack-flow-hillclimb]]), used by [[mstack-kpi]].**
 
-- Steps 1-2 (metric, harness sensitivity, freeze, baseline) → [[mstack-measure]] together with pstack `benchmark-checklist` and [[mstack-principle-explain-the-number]].
-- Step 3 ledger merges with Osmani's keep/revert table and "Neutral is a revert" → [[mstack-measure]].
-- Steps 5-7 loop and stop rules → [[mstack-flow-hillclimb]]; "never relax the predicate" also lands in [[mstack-constraints]] and [[mstack-always-on]].
-- `git add <files>`, never `-A` → [[mstack-commit-and-pr]].
+- Steps 1-2 (metric, harness sensitivity, freeze, baseline) → [[mstack-kpi]] together with pstack `benchmark-checklist` and [[mstack-principle-explain-the-number]].
+- Step 3 ledger merges with Osmani's keep/revert table and "Neutral is a revert" → [[mstack-kpi]].
+- Steps 5-7 loop and stop rules → [[mstack-flow-hillclimb]]; "never relax the predicate" also lands in [[mstack-quality-bar]] and [[mstack-always-on]].
+- `git add <files>`, never `-A` → [[mstack-commit]].
 - Unattended variant borrows only the wake mechanism from [[mstack-flow-autonomous-run]].
 
 ## As an mstack flow
@@ -69,17 +69,17 @@ Read by path when `/poteto-mode` matches the task to "Hillclimb" in its playbook
 Initiator route: **optimise a metric** (iterative). Cues: "keep improving", "get X under N ms", "raise pass rate", eval score, bundle size. If the user wants a single fix, the initiator proposes the [[ps-playbook-perf-issue]] path instead.
 
 - [x] Restate metric, direction, target and attempt floor; agree the stop predicate → [[mstack-always-on]]
-- [x] Ground workload; pick a case that reproduces the complaint → [[mstack-measure]]
-- [x] Build harness, prove sensitivity, vet it, freeze it → [[mstack-measure]]
-- [x] Record baseline and green regression gate → [[mstack-measure]]
-- [x] Open the decision ledger (out of tree) → [[mstack-measure]]
+- [x] Ground workload; pick a case that reproduces the complaint → [[mstack-kpi]]
+- [x] Build harness, prove sensitivity, vet it, freeze it → [[mstack-kpi]]
+- [x] Record baseline and green regression gate → [[mstack-kpi]]
+- [x] Open the decision ledger (out of tree) → [[mstack-kpi]]
 - [x] Loop: one hypothesis, one change, measure, keep or revert, log the row → [[mstack-flow-hillclimb]]
-- [ ] Fan independent hypotheses to parallel worktrees → [[mstack-swarm]]
+- [ ] Fan independent hypotheses to parallel worktrees → [[mstack-herd]]
 - [ ] Unattended run: wake mechanism and checkpoints → [[mstack-flow-autonomous-run]]
 - [x] Push past the first plateau before stopping → [[mstack-flow-hillclimb]]
 - [x] Explain the final number (why not double? name the limiter) → [[mstack-principle-explain-the-number]]
-- [x] Review accepted commits → [[mstack-review-diff]]
-- [x] PR with accepted commits in landing order and the ledger path → [[mstack-commit-and-pr]]
+- [x] Review accepted commits → [[mstack-review]]
+- [x] PR with accepted commits in landing order and the ledger path → [[mstack-commit]]
 
 ## Related
 

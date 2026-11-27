@@ -55,7 +55,7 @@ What goes where:
 - **Rule, phase-scoped** → [[mstack-always-on]] L0 line: "Reversible work: proceed and report. Always pause for irreversible actions: force-push, deploy, data deletion, external messages, and (InCorp_SG) production credentials, API keys, live firewall/network rules, personal-data retention, cross-border transfer or third-party sharing (PDPA)."
 - **Subagent contract** → [[mstack-ref-worker]], without pstack's "never ask" during planning.
 - **Overnight mode** → [[mstack-flow-autonomous-run]], with Osmani's "stop at what `git revert` can't undo".
-- Planning steps ([[mstack-grilling]], [[mstack-spec]], [[mstack-tickets]]) are explicitly exempt: they ask.
+- Planning steps ([[mstack-deep-dive]], [[mstack-requirements]], [[mstack-task-list]]) are explicitly exempt: they ask.
 
 Pipeline role ([[mstack-start]]): the initiator itself asks once (the checkbox plan), which is planning; after confirmation the execution steps proceed under this rule and pause only on the InCorp_SG list.
 

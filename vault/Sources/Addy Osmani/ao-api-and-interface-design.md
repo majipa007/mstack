@@ -10,7 +10,7 @@ phase: design
 invocation: model
 tier: nice
 cluster: "[[Cluster - Architecture]]"
-converges_into: ["[[mstack-domain-model]]", "[[mstack-ref-idempotency]]", "[[mstack-principle-data-shape-and-boundaries]]"]
+converges_into: ["[[mstack-glossary]]", "[[mstack-ref-idempotency]]", "[[mstack-principle-data-shape-and-boundaries]]"]
 tags: [skill, pack/osmani, phase/design, tier/nice]
 updated: 26/11/2026
 ---
@@ -57,16 +57,16 @@ Model-invoked when designing APIs, module boundaries or any public interface; cr
 **Decision:** reference, not a skill (`00-SYNTHESIS.md` §5 row 4 "AO api-design as reference (Hyrum, idempotency)"; `analysis/06`: "Reference from `domain-model` / codebase-design").
 
 What goes where:
-- **Hyrum's Law, One-Version Rule, contract first, addition over modification, consistent error shape** → interface-design reference file loaded by [[mstack-domain-model]], beside Matt's `codebase-design` vocabulary (deep modules, deletion test, two-adapter rule).
-- **Idempotency-key checklist (intent-derived key, atomic claim, payload hash, in-flight strategy, three outcomes, retention)** → [[mstack-ref-idempotency]], also pointed to from [[mstack-review-diff]] when a diff adds retries, webhooks or payment calls.
+- **Hyrum's Law, One-Version Rule, contract first, addition over modification, consistent error shape** → interface-design reference file loaded by [[mstack-glossary]], beside Matt's `codebase-design` vocabulary (deep modules, deletion test, two-adapter rule).
+- **Idempotency-key checklist (intent-derived key, atomic claim, payload hash, in-flight strategy, three outcomes, retention)** → [[mstack-ref-idempotency]], also pointed to from [[mstack-review]] when a diff adds retries, webhooks or payment calls.
 - **Validate at boundaries; third-party responses untrusted** → [[mstack-principle-data-shape-and-boundaries]].
 - **Dropped** ([[Dropped]]): REST naming opinions as rules (kept only as examples), the GraphQL mention, TS-only patterns as mandatory.
 
-Pipeline role ([[mstack-start]]): an "interface check" step the initiator adds when a feature or refactor changes a public API, schema or module contract; a "breaking change?" sub-check feeds [[mstack-blast-radius]].
+Pipeline role ([[mstack-start]]): an "interface check" step the initiator adds when a feature or refactor changes a public API, schema or module contract; a "breaking change?" sub-check feeds [[mstack-impact-check]].
 
 ## Related
 
 - Same pack: [[ao-deprecation-and-migration]] · [[ao-spec-driven-development]] · [[ao-source-driven-development]] · [[ao-security-and-hardening]] · [[_Addy Osmani]]
 - Cluster: [[Cluster - Architecture]]
 - Same job elsewhere: [[mp-codebase-design]] · [[mp-improve-codebase-architecture]] · [[mp-domain-modeling]] · [[ps-architect]] · [[ps-arena]] · [[ps-principle-make-operations-idempotent]] · [[ps-principle-boundary-discipline]] · [[ps-principle-type-system-discipline]]
-- mstack: [[mstack-domain-model]] · [[mstack-ref-idempotency]] · [[mstack-principle-data-shape-and-boundaries]] · [[mstack-blast-radius]]
+- mstack: [[mstack-glossary]] · [[mstack-ref-idempotency]] · [[mstack-principle-data-shape-and-boundaries]] · [[mstack-impact-check]]

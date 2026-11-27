@@ -10,7 +10,7 @@ phase: design
 invocation: user-only
 tier: nice
 cluster: "[[Cluster - Prototype]]"
-converges_into: ["[[mstack-prototype]]", "[[mstack-diagnose]]"]
+converges_into: ["[[mstack-proof-of-concept]]", "[[mstack-root-cause-analysis]]"]
 tags: [skill, pack/pstack, phase/design, tier/nice]
 updated: 26/11/2026
 ---
@@ -60,8 +60,8 @@ Size note: `SKILL.md` is 82 lines, but `scripts/` plus tests and a 33-spec golde
 
 **Decision: NICE, not bundled.** The tool itself is listed in [[Dropped]] as an optional external that a user may install separately. Two portable rules are grafted:
 
-- Into [[mstack-prototype]]: when sanity-checking a state model, label states and transitions in the reader's words, never variable names, and say what the model leaves out. Keep a bug path as a numbered sequence of user-visible steps.
-- Into [[mstack-diagnose]]: "a model or hypothesis that predicts a bug is wrong until the bug path is replayed against the real code".
+- Into [[mstack-proof-of-concept]]: when sanity-checking a state model, label states and transitions in the reader's words, never variable names, and say what the model leaves out. Keep a bug path as a numbered sequence of user-visible steps.
+- Into [[mstack-root-cause-analysis]]: "a model or hypothesis that predicts a bug is wrong until the bug path is replayed against the real code".
 - Formal verification as a whole has no mstack owner yet; see [[Gaps]].
 - Initiator: no default step. Could appear as an unticked optional step ("model-check the state machine") in [[mstack-flow-feature]] when the initiator classifies a task as concurrency, retries or protocol work.
 
@@ -71,4 +71,4 @@ Size note: `SKILL.md` is 82 lines, but `scripts/` plus tests and a 33-spec golde
 - Cluster: [[Cluster - Prototype]]
 - Matt Pocock: [[mp-prototype]] (sanity-check a state model with a throwaway), [[mp-codebase-design]]
 - Addy Osmani: no equivalent; nearest is [[ao-api-and-interface-design]]
-- mstack: [[mstack-prototype]], [[mstack-diagnose]], [[Dropped]], [[Gaps]]
+- mstack: [[mstack-proof-of-concept]], [[mstack-root-cause-analysis]], [[Dropped]], [[Gaps]]

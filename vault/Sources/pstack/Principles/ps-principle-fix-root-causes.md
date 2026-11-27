@@ -10,7 +10,7 @@ phase: debugging
 invocation: by-reference
 tier: must
 cluster: "[[Cluster - Debugging]]"
-converges_into: ["[[mstack-principle-fix-root-causes]]", "[[mstack-diagnose]]", "[[mstack-always-on]]"]
+converges_into: ["[[mstack-principle-fix-root-causes]]", "[[mstack-root-cause-analysis]]", "[[mstack-always-on]]"]
 tags: [skill, principle, pack/pstack, phase/debugging, tier/must]
 updated: 26/11/2026
 ---
@@ -53,7 +53,7 @@ Never from its description (`disable-model-invocation: true`). Verification grou
 
 What goes where:
 - **Full rule** → [[mstack-principle-fix-root-causes]] (L3).
-- **Legitimacy test + "fix the pattern" + always-on signal step** → [[mstack-diagnose]], grafted onto Matt's `diagnosing-bugs` loop. Rejects Osmani's "Safe Fallback" except for legitimate states (`00-SYNTHESIS.md` §5 row 8).
+- **Legitimacy test + "fix the pattern" + always-on signal step** → [[mstack-root-cause-analysis]], grafted onto Matt's `diagnosing-bugs` loop. Rejects Osmani's "Safe Fallback" except for legitimate states (`00-SYNTHESIS.md` §5 row 8).
 - **One-line L0 rule + handle "root cause"** → [[mstack-always-on]] ("fix the first wrong decision, not the symptom").
 
 Pipeline role ([[mstack-start]]): every [[mstack-flow-bug-fix]] variant includes diagnose with this gate; the "propose a signal" step can be offered as an optional checkbox for production bugs.
@@ -63,4 +63,4 @@ Pipeline role ([[mstack-start]]): every [[mstack-flow-bug-fix]] variant includes
 - Same pack: [[ps-principle-attack-the-premise]] · [[ps-principle-prove-it-works]] · [[ps-figure-it-out]] · [[ps-playbook-bug-fix]] · [[ps-no-comments]] · [[ps-poteto-mode]] · [[_pstack]]
 - Cluster: [[Cluster - Debugging]]
 - Same job elsewhere: [[mp-diagnosing-bugs]] · [[ao-debugging-and-error-recovery]] · [[ao-observability-and-instrumentation]]
-- mstack: [[mstack-principle-fix-root-causes]] · [[mstack-diagnose]] · [[mstack-always-on]] · [[mstack-flow-bug-fix]]
+- mstack: [[mstack-principle-fix-root-causes]] · [[mstack-root-cause-analysis]] · [[mstack-always-on]] · [[mstack-flow-bug-fix]]

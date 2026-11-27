@@ -10,7 +10,7 @@ phase: ideation
 invocation: user-only
 tier: nice
 cluster: "[[Cluster - Grilling and Intent]]"
-converges_into: ["[[mstack-sharpen]]", "[[mstack-domain-model]]"]
+converges_into: ["[[mstack-improve-prompt]]", "[[mstack-glossary]]"]
 tags: [skill, pack/pstack, phase/ideation, tier/nice]
 updated: 26/11/2026
 ---
@@ -53,14 +53,14 @@ User-only: `/reframe`.
 
 ## Convergence
 
-**Decision: NICE. No dedicated mstack target; closest home is a "reframe" mode of [[mstack-sharpen]], with terms persisted through [[mstack-domain-model]].**
+**Decision: NICE. No dedicated mstack target; closest home is a "reframe" mode of [[mstack-improve-prompt]], with terms persisted through [[mstack-glossary]].**
 
 Why: the synthesis does not tier reframe directly. `analysis/03` notes reframe "teaches vocabulary per session but does not persist it", while Matt's glossary is the shared vocabulary other skills read. Both sharpen and reframe are user-only "improve the ask before work" tools, so one command with two modes keeps the slash menu small.
 
 What goes where:
 
-- Problem disambiguation, ranked terms, neighbouring fields with break points, citation check → [[mstack-sharpen]] `reframe` mode (user-only, optional).
-- Terms the user adopts → written to `GLOSSARY.md` via [[mstack-domain-model]] so later skills reuse them.
+- Problem disambiguation, ranked terms, neighbouring fields with break points, citation check → [[mstack-improve-prompt]] `reframe` mode (user-only, optional).
+- Terms the user adopts → written to `GLOSSARY.md` via [[mstack-glossary]] so later skills reuse them.
 - Initiator: offered as an optional first step in ideation-heavy flows (for example a new feature in an unfamiliar domain), unchecked by default.
 
 ## Related

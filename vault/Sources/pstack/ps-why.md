@@ -10,7 +10,7 @@ phase: learning-retro
 invocation: user-only
 tier: nice
 cluster: "[[Cluster - Research]]"
-converges_into: ["[[mstack-source-check]]", "[[mstack-diagnose]]"]
+converges_into: ["[[mstack-check-docs]]", "[[mstack-root-cause-analysis]]"]
 tags: [skill, pack/pstack, phase/learning-retro, tier/nice]
 updated: 26/11/2026
 ---
@@ -49,14 +49,14 @@ User-only: "why does X work this way", "why we picked Y", design rationale, regr
 
 ## Convergence
 
-**Decision: NICE. Closest homes: a "history" mode of [[mstack-source-check]] and a regression-history step in [[mstack-diagnose]].**
+**Decision: NICE. Closest homes: a "history" mode of [[mstack-check-docs]] and a regression-history step in [[mstack-root-cause-analysis]].**
 
 Why: `00-SYNTHESIS.md` §5 row 12 keeps how/why as small extras under source-check. The Bug fix playbook already seeds subagents with `why` for regression history, which belongs in diagnosis.
 
 What goes where:
 
-- Record-first rule, author citations, inference labels, "what the record does not answer" → [[mstack-source-check]] `why` mode. Add tool hints (`git log -S`, `git blame -w`, `gh pr view`).
-- "When did this regress and why" → optional step in [[mstack-diagnose]] and [[mstack-flow-bug-fix]]; the initiator pre-checks it when the bug is a regression.
+- Record-first rule, author citations, inference labels, "what the record does not answer" → [[mstack-check-docs]] `why` mode. Add tool hints (`git log -S`, `git blame -w`, `gh pr view`).
+- "When did this regress and why" → optional step in [[mstack-root-cause-analysis]] and [[mstack-flow-bug-fix]]; the initiator pre-checks it when the bug is a regression.
 - Inference labelling matches the L0 "measured / inferred / guess" rule in [[mstack-always-on]].
 - Postmortem use touches gap G1 (incident response) in [[Gaps]].
 

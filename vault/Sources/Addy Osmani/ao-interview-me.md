@@ -10,7 +10,7 @@ phase: ideation
 invocation: model
 tier: nice
 cluster: "[[Cluster - Grilling and Intent]]"
-converges_into: ["[[mstack-grilling]]", "[[mstack-start]]", "[[mstack-always-on]]"]
+converges_into: ["[[mstack-deep-dive]]", "[[mstack-start]]", "[[mstack-always-on]]"]
 tags: [skill, pack/osmani, phase/ideation, tier/nice]
 updated: 26/11/2026
 ---
@@ -58,11 +58,11 @@ Model-invoked from its description: an ask missing who / why / success / binding
 **Decision:** graft into Matt's grilling; not a separate skill (`00-SYNTHESIS.md` §4.3 NICE, §5 row 1; `analysis/03` "Graft into grilling, not a separate skill"). Base stays [[mp-grilling]] because frontier batching beats one-question-per-turn.
 
 What goes where:
-- **`GUESS:` on every question, fake-yes list, "if you didn't have to justify this" probe, HYPOTHESIS + CONFIDENCE with reason, "predict the next three reactions" stop test** → [[mstack-grilling]], applied per frontier round (batched), not per single question.
-- **Restate block with mandatory Out-of-scope line** → [[mstack-grilling]] exit step; the short form ("restate the goal and the smallest change") is already an [[mstack-always-on]] rule.
+- **`GUESS:` on every question, fake-yes list, "if you didn't have to justify this" probe, HYPOTHESIS + CONFIDENCE with reason, "predict the next three reactions" stop test** → [[mstack-deep-dive]], applied per frontier round (batched), not per single question.
+- **Restate block with mandatory Out-of-scope line** → [[mstack-deep-dive]] exit step; the short form ("restate the goal and the smallest change") is already an [[mstack-always-on]] rule.
 - **Explicit-yes rule and fake-yes list** → [[mstack-start]]: when the initiator shows its checkbox pipeline, "sounds good / whatever you think" is not confirmation of an irreversible or InCorp_SG-gated step; re-ask with two concrete options.
-- **Terminal-turn stop** → [[mstack-start]] and [[mstack-grilling]]: deliver the plan or intent, then hand back without starting downstream work.
-- **Dropped:** one-question-per-turn pacing, the separate `docs/intent/` artefact (one intent artefact feeds [[mstack-spec]]).
+- **Terminal-turn stop** → [[mstack-start]] and [[mstack-deep-dive]]: deliver the plan or intent, then hand back without starting downstream work.
+- **Dropped:** one-question-per-turn pacing, the separate `docs/intent/` artefact (one intent artefact feeds [[mstack-requirements]]).
 
 Pipeline role ([[mstack-start]]): the "clarify intent" step that the initiator pre-checks for underspecified feature or idea tasks and leaves unchecked for a clear bug fix.
 
@@ -71,4 +71,4 @@ Pipeline role ([[mstack-start]]): the "clarify intent" step that the initiator p
 - Same pack: [[ao-idea-refine]] · [[ao-spec-driven-development]] · [[ao-constraint-driven-development]] · [[ao-doubt-driven-development]] · [[ao-using-agent-skills]] · [[_Addy Osmani]]
 - Cluster: [[Cluster - Grilling and Intent]]
 - Same job elsewhere: [[mp-grilling]] · [[mp-grill-me]] · [[mp-grill-with-docs]] · [[mp-wait-what]] · [[ps-sharpen]] · [[ps-in-your-own-words]] · [[ps-reframe]]
-- mstack: [[mstack-grilling]] · [[mstack-grill-docs]] · [[mstack-start]] · [[mstack-always-on]]
+- mstack: [[mstack-deep-dive]] · [[mstack-grill-docs]] · [[mstack-start]] · [[mstack-always-on]]

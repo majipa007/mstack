@@ -53,7 +53,7 @@ Read by path when `/poteto-mode` matches the task to "Visual parity" in its play
 
 **Decision: NICE, optional L3 flow [[mstack-flow-visual-parity]]** (only if the user does frontend work, synthesis Q8).
 
-- Whole recipe kept as the flow. Anti-shortcut clauses also seed [[mstack-constraints]] (bar-lowering moves).
+- Whole recipe kept as the flow. Anti-shortcut clauses also seed [[mstack-quality-bar]] (bar-lowering moves).
 - Complements Osmani `browser-testing-with-devtools` screenshot checks, which lack a zero-diff gate.
 - Cluster placement: Definition of Done (it defines "done" for a migration). Nearest alternatives: Implementation, TDD.
 
@@ -63,12 +63,12 @@ Initiator route: **UI migration with no visual change**. Cues: "port to", "swap 
 
 - [x] Restate scope: which components, which states → [[mstack-always-on]]
 - [x] Build and commit the screenshot baseline harness (blocking) → [[mstack-flow-visual-parity]]
-- [x] State the anti-shortcut clauses in the plan → [[mstack-constraints]]
-- [x] Migrate shared primitives first → [[mstack-implement]]
+- [x] State the anti-shortcut clauses in the plan → [[mstack-quality-bar]]
+- [x] Migrate shared primitives first → [[mstack-build]]
 - [x] Migrate one component at a time; image diff to zero → [[mstack-flow-visual-parity]]
-- [ ] Parallel components across worktrees → [[mstack-swarm]]
-- [x] Review each diff → [[mstack-review-diff]]
-- [x] PR per component or safe batch with diff results → [[mstack-commit-and-pr]]
+- [ ] Parallel components across worktrees → [[mstack-herd]]
+- [x] Review each diff → [[mstack-review]]
+- [x] PR per component or safe batch with diff results → [[mstack-commit]]
 
 ## Related
 

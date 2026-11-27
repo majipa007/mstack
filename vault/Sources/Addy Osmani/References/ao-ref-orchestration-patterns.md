@@ -60,9 +60,9 @@ By reference: read before adding a slash command that coordinates personas or a 
 | Part | Goes into |
 |---|---|
 | Leaf-node rule, depth ≤ 1, no router persona | [[mstack-ref-orchestration]] |
-| Fan-out 4-question checklist; multiple Agent calls in one turn | [[mstack-ref-orchestration]], used by [[mstack-ship]], [[mstack-review-diff]], [[mstack-swarm]] |
-| Research isolation via `Explore` | [[mstack-ref-orchestration]], used by [[mstack-source-check]] |
-| Competing-hypothesis Agent Teams | Optional section in [[mstack-flow-bug-fix]] / [[mstack-diagnose]] for hard bugs |
+| Fan-out 4-question checklist; multiple Agent calls in one turn | [[mstack-ref-orchestration]], used by [[mstack-release-check]], [[mstack-review]], [[mstack-herd]] |
+| Research isolation via `Explore` | [[mstack-ref-orchestration]], used by [[mstack-check-docs]] |
+| Competing-hypothesis Agent Teams | Optional section in [[mstack-flow-bug-fix]] / [[mstack-root-cause-analysis]] for hard bugs |
 | Catalogue admission rule | mstack governance (pairs with MP's scope bar) |
 | Pattern 4 "user is the orchestrator" | Design input for [[mstack-start]] (below) |
 

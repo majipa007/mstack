@@ -4,7 +4,7 @@ name: Implementation
 cluster_no: 6
 members: ["[[mp-implement]]", "[[mp-implement-spec]]", "[[ao-incremental-implementation]]", "[[ao-command-build]]", "[[ps-playbook-feature]]", "[[ps-principle-sequence-verifiable-units]]", "[[ps-principle-outcome-oriented-execution]]", "[[ps-principle-never-block-on-the-human]]", "[[ps-playbook-autonomous-run]]"]
 base: "[[ao-command-build]] (contract) + [[ps-playbook-feature]] (discipline)"
-target: ["[[mstack-implement]]", "[[mstack-flow-feature]]", "[[mstack-flow-autonomous-run]]", "[[mstack-principle-sequence-verifiable-units]]", "[[mstack-ref-worker]]"]
+target: ["[[mstack-build]]", "[[mstack-flow-feature]]", "[[mstack-flow-autonomous-run]]", "[[mstack-principle-sequence-verifiable-units]]", "[[mstack-ref-worker]]"]
 tags: [cluster, cluster/implementation, phase/implementation]
 updated: 26/11/2026
 ---
@@ -49,7 +49,7 @@ Defect in the base candidate: [[mp-implement]] calls code-review before "Commit 
 
 ## Best base
 
-Not one skill (resolution C4 in analysis/06). One user-only [[mstack-implement]] where:
+Not one skill (resolution C4 in analysis/06). One user-only [[mstack-build]] where:
 
 - [[ao-command-build]] supplies the **contract**: Source-spec stamp, hedged-is-not-approval, stop at the `git revert` limit, stage only touched files.
 - [[ps-playbook-feature]] + [[ps-principle-sequence-verifiable-units]] supply the **execution discipline**: verifiable units, review separation, delegation via [[mstack-ref-worker]].
@@ -58,11 +58,11 @@ Not one skill (resolution C4 in analysis/06). One user-only [[mstack-implement]]
 
 | Element | Source | Lands in |
 |---|---|---|
-| Cadence line (typecheck/single tests often, full suite at end) | [[mp-implement]] | [[mstack-implement]] single-ticket mode |
-| Per-task commit, stage only touched files | [[ao-command-build]] | [[mstack-implement]] |
-| `NOTICED BUT NOT TOUCHING` block for out-of-scope findings | [[ao-incremental-implementation]] (Rule 0.5) | [[mstack-implement]] reply; L0 line in [[mstack-always-on]] |
-| Whole-spec mode: frontier orchestration, worktree per ticket, merger subagent, one fresh fixer after review | [[mp-implement-spec]] | [[mstack-implement]] whole-spec mode |
-| `Source spec:` stamp; hedged answers are not approval; stop on anything `git revert` cannot undo | [[ao-command-build]] | [[mstack-implement]] whole-spec mode; [[mstack-flow-autonomous-run]] |
+| Cadence line (typecheck/single tests often, full suite at end) | [[mp-implement]] | [[mstack-build]] single-ticket mode |
+| Per-task commit, stage only touched files | [[ao-command-build]] | [[mstack-build]] |
+| `NOTICED BUT NOT TOUCHING` block for out-of-scope findings | [[ao-incremental-implementation]] (Rule 0.5) | [[mstack-build]] reply; L0 line in [[mstack-always-on]] |
+| Whole-spec mode: frontier orchestration, worktree per ticket, merger subagent, one fresh fixer after review | [[mp-implement-spec]] | [[mstack-build]] whole-spec mode |
+| `Source spec:` stamp; hedged answers are not approval; stop on anything `git revert` cannot undo | [[ao-command-build]] | [[mstack-build]] whole-spec mode; [[mstack-flow-autonomous-run]] |
 | Throughput checkpoint (blocking steps, independent streams, shared state, smallest decomposition) | [[ps-playbook-feature]] | [[mstack-flow-feature]] |
 | Verify on the matching surface; "Inconclusive" is not a pass | [[ps-playbook-feature]] | [[mstack-flow-feature]]; [[mstack-principle-prove-it-works]] |
 | Per-unit bracket and proving delivery order | [[ps-principle-sequence-verifiable-units]] | [[mstack-principle-sequence-verifiable-units]] |
@@ -78,7 +78,7 @@ Not one skill (resolution C4 in analysis/06). One user-only [[mstack-implement]]
 
 ## Converges into
 
-- [[mstack-implement]] (L2, user-only), two modes: one ticket, whole spec.
+- [[mstack-build]] (L2, user-only), two modes: one ticket, whole spec.
 - [[mstack-flow-feature]] and [[mstack-flow-autonomous-run]] (L3 flows the initiator instantiates).
 - [[mstack-principle-sequence-verifiable-units]], [[mstack-ref-worker]], [[mstack-ref-definition-of-done]] (L3).
 
@@ -87,7 +87,7 @@ Initiator role ([[mstack-start]]): supplies `- [ ] Implement (one ticket | whole
 ## Open questions
 
 1. Q5: pstack-style "don't ask before committing" autonomy for overnight runs, or always one approval checkpoint?
-2. Should [[mstack-implement]] auto-call [[mstack-review-diff]] at the end, or leave review as a separate ticked step in the initiator's pipeline? Lean: separate step, pre-ticked.
+2. Should [[mstack-build]] auto-call [[mstack-review]] at the end, or leave review as a separate ticked step in the initiator's pipeline? Lean: separate step, pre-ticked.
 3. Where does the executor plan (with file paths) live, and is it deleted after the run?
 
 ## Related

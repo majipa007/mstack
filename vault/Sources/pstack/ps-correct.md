@@ -10,7 +10,7 @@ phase: learning-retro
 invocation: user-only
 tier: must
 cluster: "[[Cluster - Retro]]"
-converges_into: ["[[mstack-retro]]", "[[mstack-principle-encode-lessons-in-structure]]"]
+converges_into: ["[[mstack-lessons]]", "[[mstack-principle-encode-lessons-in-structure]]"]
 tags: [skill, pack/pstack, phase/learning-retro, tier/must]
 updated: 26/11/2026
 ---
@@ -55,13 +55,13 @@ User-only: `/correct`. Meant to be repeated "each time the operator corrects you
 
 ## Convergence
 
-**Decision: MUST. Becomes stage two of [[mstack-retro]]; the ladder also lives in [[mstack-principle-encode-lessons-in-structure]].**
+**Decision: MUST. Becomes stage two of [[mstack-lessons]]; the ladder also lives in [[mstack-principle-encode-lessons-in-structure]].**
 
 Why: `00-SYNTHESIS.md` §4.2 (MUST: "Turns corrections into structure"), §5 row 15 (one `/retro`, two stages), `analysis/06` §4 C5.
 
 What goes where:
 
-- Contributor model, class threshold (two occurrences), enforcement ladder, ratchet, proof on a real past mistake, exception format, rule → enforcer table → [[mstack-retro]] stage 2 (enforce and prove).
+- Contributor model, class threshold (two occurrences), enforcement ladder, ratchet, proof on a real past mistake, exception format, rule → enforcer table → [[mstack-lessons]] stage 2 (enforce and prove).
 - Ladder ordering and "docs last" → [[mstack-principle-encode-lessons-in-structure]].
 - AO's five bar-lowering moves (from constraint-driven-development) join the same stage as known mistake classes.
 - InCorp_SG: adding hooks or editing `~/.claude/settings.json` from a retro needs human review. CI changes that touch production credentials or pipelines are flagged for review before execution.

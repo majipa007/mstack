@@ -10,7 +10,7 @@ phase: debugging
 invocation: by-reference
 tier: must
 cluster: "[[Cluster - Debugging]]"
-converges_into: ["[[mstack-principle-attack-the-premise]]", "[[mstack-diagnose]]", "[[mstack-always-on]]"]
+converges_into: ["[[mstack-principle-attack-the-premise]]", "[[mstack-root-cause-analysis]]", "[[mstack-always-on]]"]
 tags: [skill, principle, pack/pstack, phase/debugging, tier/must]
 updated: 26/11/2026
 ---
@@ -54,7 +54,7 @@ Never from its description (`disable-model-invocation: true`). It is listed in t
 
 What goes where:
 - **Full rule** → [[mstack-principle-attack-the-premise]] (L3 principle file).
-- **Sub-rule of the debug loop** → [[mstack-diagnose]]: after the second failed fix on one premise, the loop must write and test the premise before a third (`00-SYNTHESIS.md` §5 row 8).
+- **Sub-rule of the debug loop** → [[mstack-root-cause-analysis]]: after the second failed fix on one premise, the loop must write and test the premise before a third (`00-SYNTHESIS.md` §5 row 8).
 - **One-line L0 rule + steering handle "attack the premise"** → [[mstack-always-on]] ("Two failed fixes on one premise → test the premise before a third").
 
 Pipeline role ([[mstack-start]]): in [[mstack-flow-bug-fix]] it is not a separate checkbox; it is a gate inside the diagnose step that triggers automatically on the second failed fix.
@@ -64,4 +64,4 @@ Pipeline role ([[mstack-start]]): in [[mstack-flow-bug-fix]] it is not a separat
 - Same pack: [[ps-principle-fix-root-causes]] · [[ps-principle-prove-it-works]] · [[ps-figure-it-out]] · [[ps-playbook-bug-fix]] · [[ps-poteto-mode]] · [[_pstack]]
 - Cluster: [[Cluster - Debugging]]
 - Same job elsewhere: [[mp-diagnosing-bugs]] · [[ao-debugging-and-error-recovery]] · [[ao-doubt-driven-development]]
-- mstack: [[mstack-principle-attack-the-premise]] · [[mstack-diagnose]] · [[mstack-always-on]] · [[mstack-flow-bug-fix]]
+- mstack: [[mstack-principle-attack-the-premise]] · [[mstack-root-cause-analysis]] · [[mstack-always-on]] · [[mstack-flow-bug-fix]]

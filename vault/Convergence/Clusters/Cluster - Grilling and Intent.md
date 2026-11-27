@@ -4,7 +4,7 @@ name: Grilling and Intent
 cluster_no: 1
 members: ["[[mp-grilling]]", "[[mp-grill-me]]", "[[mp-grill-with-docs]]", "[[mp-to-questionnaire]]", "[[ao-interview-me]]", "[[ao-idea-refine]]", "[[ps-sharpen]]", "[[ps-in-your-own-words]]", "[[ps-reframe]]"]
 base: "[[mp-grilling]]"
-target: ["[[mstack-grilling]]", "[[mstack-grill-docs]]", "[[mstack-sharpen]]"]
+target: ["[[mstack-deep-dive]]", "[[mstack-grill-docs]]", "[[mstack-improve-prompt]]"]
 tags: [cluster, cluster/grilling-and-intent, phase/ideation]
 updated: 26/11/2026
 ---
@@ -54,13 +54,13 @@ Direct contradiction: Osmani calls three or more questions per message "batching
 
 | Element | Source | Lands in |
 |---|---|---|
-| Restate block with a mandatory "Out of scope" line, used as grilling's exit artefact | [[ao-interview-me]] | [[mstack-grilling]] close step |
-| Fake-yes list ("Whatever you think is best", "Sounds good", silence) as the definition of "confirmed" | [[ao-interview-me]] | [[mstack-grilling]] close step |
-| Probe "If you didn't have to justify this to anyone, what would you actually want?" for buzzword answers | [[ao-interview-me]] | [[mstack-grilling]] |
-| First-turn HYPOTHESIS + CONFIDENCE line | [[ao-interview-me]] | [[mstack-grilling]] opening |
-| Second checkable stop test ("predict the next three reactions") | [[ao-interview-me]] | [[mstack-grilling]] stop rule, beside empty-frontier |
-| Four "deepen" questions and "prototype what an experiment can settle" | [[ps-sharpen]] | optional deepen round; standalone [[mstack-sharpen]] |
-| Alias shape (thin user wrapper calling two model skills) | [[mp-grill-with-docs]] | [[mstack-grill-docs]] = grilling + [[mstack-domain-model]] |
+| Restate block with a mandatory "Out of scope" line, used as grilling's exit artefact | [[ao-interview-me]] | [[mstack-deep-dive]] close step |
+| Fake-yes list ("Whatever you think is best", "Sounds good", silence) as the definition of "confirmed" | [[ao-interview-me]] | [[mstack-deep-dive]] close step |
+| Probe "If you didn't have to justify this to anyone, what would you actually want?" for buzzword answers | [[ao-interview-me]] | [[mstack-deep-dive]] |
+| First-turn HYPOTHESIS + CONFIDENCE line | [[ao-interview-me]] | [[mstack-deep-dive]] opening |
+| Second checkable stop test ("predict the next three reactions") | [[ao-interview-me]] | [[mstack-deep-dive]] stop rule, beside empty-frontier |
+| Four "deepen" questions and "prototype what an experiment can settle" | [[ps-sharpen]] | optional deepen round; standalone [[mstack-improve-prompt]] |
+| Alias shape (thin user wrapper calling two model skills) | [[mp-grill-with-docs]] | [[mstack-grill-docs]] = grilling + [[mstack-glossary]] |
 | One-line restate | [[ps-in-your-own-words]] | L0 line in [[mstack-always-on]] |
 
 ## Rejected elements and why
@@ -73,9 +73,9 @@ Direct contradiction: Osmani calls three or more questions per message "batching
 
 ## Converges into
 
-- [[mstack-grilling]] (L1, model-invoked): base + Osmani grafts.
-- [[mstack-grill-docs]] (L2 alias): grilling + [[mstack-domain-model]].
-- [[mstack-sharpen]] (L2, optional).
+- [[mstack-deep-dive]] (L1, model-invoked): base + Osmani grafts.
+- [[mstack-grill-docs]] (L2 alias): grilling + [[mstack-glossary]].
+- [[mstack-improve-prompt]] (L2, optional).
 - [[mstack-always-on]]: "Restate the goal and the smallest change" rule.
 
 Initiator role ([[mstack-start]]): this cluster supplies the `- [ ] Grill the intent` step. Draft default: on for [[mstack-flow-feature]] and [[mstack-flow-multi-phase-plan]]; off for [[mstack-flow-bug-fix]] unless the report is ambiguous. The initiator itself should use the restate block as its first output, before proposing the checklist.
@@ -84,7 +84,7 @@ Initiator role ([[mstack-start]]): this cluster supplies the `- [ ] Grill the in
 
 1. Should [[mstack-start]] run a mini-grill (one round, frontier only) before proposing the pipeline, or only after the user ticks the grill step?
 2. Keep both stop tests or only empty-frontier?
-3. Is [[mstack-sharpen]] worth a command, or is it a deepen option inside [[mstack-grilling]]?
+3. Is [[mstack-improve-prompt]] worth a command, or is it a deepen option inside [[mstack-deep-dive]]?
 4. Keep [[mp-to-questionnaire]] as a NICE extra?
 
 ## Related

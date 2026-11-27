@@ -4,7 +4,7 @@ name: Code Review
 cluster_no: 9
 members: ["[[mp-code-review]]", "[[ao-code-review-and-quality]]", "[[ao-command-review]]", "[[ao-agent-code-reviewer]]", "[[ao-doubt-driven-development]]", "[[ao-command-ship]]", "[[ps-interrogate]]", "[[ps-blast-radius]]"]
 base: "[[mp-code-review]]"
-target: ["[[mstack-review-diff]]", "[[mstack-interrogate]]", "[[mstack-blast-radius]]", "[[mstack-ship]]"]
+target: ["[[mstack-review]]", "[[mstack-stress-test]]", "[[mstack-impact-check]]", "[[mstack-release-check]]"]
 tags: [cluster, cluster/code-review, phase/review]
 updated: 26/11/2026
 ---
@@ -55,37 +55,37 @@ Gaps each has alone: Matt runs nothing and has no run-based correctness axis (hi
 
 | Element | Source | Lands in |
 |---|---|---|
-| Third subagent **Correctness**: "Break this change. Prove each finding with a run"; no findings is valid | [[ps-interrogate]] | [[mstack-review-diff]] axis 3 |
+| Third subagent **Correctness**: "Break this change. Prove each finding with a run"; no findings is valid | [[ps-interrogate]] | [[mstack-review]] axis 3 |
 | Mutation probe (invert one condition, run the suite; a mutation that stays green is a finding) | [[ao-code-review-and-quality]] | Correctness axis |
 | False-positive filter (check callers, guards, tests before reporting) | [[ao-code-review-and-quality]] | all three axes |
 | Withhold the author's claim; give intent as a contract | [[ao-doubt-driven-development]] | Correctness brief |
 | Pre-existing vs regression labels and severity prefixes | [[ao-code-review-and-quality]] | all three axes |
-| Clean-checkout check next to the `rev-parse` check | [[ao-code-review-and-quality]] | [[mstack-review-diff]] step 1 |
-| Evidence ladder (1 "You said so. Worthless on its own" ... 5 "You reproduced it in the running app") | [[ps-blast-radius]] | quoted in the Correctness brief; deep mode in [[mstack-blast-radius]] |
+| Clean-checkout check next to the `rev-parse` check | [[ao-code-review-and-quality]] | [[mstack-review]] step 1 |
+| Evidence ladder (1 "You said so. Worthless on its own" ... 5 "You reproduced it in the running app") | [[ps-blast-radius]] | quoted in the Correctness brief; deep mode in [[mstack-impact-check]] |
 | Five bar-lowering moves (threshold moved, test got easier, checker silenced, work unfinished, exception appeared) | Osmani `constraint-driven-development` (see [[Cluster - Retro]]) | Standards axis |
-| Release fan-out with skip heuristic (≤2 files, <50 lines, no auth/payments/data/config) | [[ao-command-ship]] | [[mstack-ship]] only |
+| Release fan-out with skip heuristic (≤2 files, <50 lines, no auth/payments/data/config) | [[ao-command-ship]] | [[mstack-release-check]] only |
 | Security pass on auth/input/secrets/data diffs | Osmani security reference | [[mstack-ref-security]]; trigger delegated to built-in `security-review` ([[Delegated to Built-ins]]) |
 
 ## Rejected elements and why
 
 - One reviewer with five axes ([[ao-code-review-and-quality]]): one axis masks another; Matt's separation wins.
-- Interrogate as the only review ([[ps-interrogate]]): cannot see spec drift or standards. Kept as a standalone adversarial pass, [[mstack-interrogate]].
+- Interrogate as the only review ([[ps-interrogate]]): cannot see spec drift or standards. Kept as a standalone adversarial pass, [[mstack-stress-test]].
 - Name `review` or `code-review`: clashes with the built-in `code-review` description and the installed `mattpocock-skills:code-review` (resolution C8). Name is `review-diff`.
 - Cross-model reviewer by default ([[ao-doubt-driven-development]]): sending code to another vendor is third-party sharing (PDPA review). Optional, read-only via stdin.
-- Fan-out on every review: costly; reserved for release gating in [[mstack-ship]].
+- Fan-out on every review: costly; reserved for release gating in [[mstack-release-check]].
 
 ## Converges into
 
-- [[mstack-review-diff]] (L1, model-invoked): three axes, Standards / Spec / Correctness.
-- [[mstack-interrogate]], [[mstack-blast-radius]] (L2): deep adversarial modes.
-- [[mstack-ship]] (L2): release fan-out + built-in `security-review` + rollback plan.
+- [[mstack-review]] (L1, model-invoked): three axes, Standards / Spec / Correctness.
+- [[mstack-stress-test]], [[mstack-impact-check]] (L2): deep adversarial modes.
+- [[mstack-release-check]] (L2): release fan-out + built-in `security-review` + rollback plan.
 - Doubt-driven "review the decision before commit" folds into the Correctness brief; standalone use goes to [[Dropped]] unless the user wants an in-flight command.
 
 Initiator role ([[mstack-start]]): supplies `- [ ] Review the diff (review-diff)`, pre-ticked in every code-changing flow, and `- [ ] Adversarial pass (interrogate / blast-radius)` unticked unless the change touches auth, payments, data or config. The checkbox label should state the fixed point it will diff against.
 
 ## Open questions
 
-1. Is the description wording enough for [[mstack-review-diff]] to beat built-in `code-review` on "review this diff"? Needs a fires/stays-quiet eval on 2.1.332.
+1. Is the description wording enough for [[mstack-review]] to beat built-in `code-review` on "review this diff"? Needs a fires/stays-quiet eval on 2.1.332.
 2. Should the Correctness axis always run (token cost of executing tests) or only above a diff size?
 3. Keep doubt-driven as its own L2 command for decisions (not diffs)?
 

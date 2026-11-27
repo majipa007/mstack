@@ -100,8 +100,8 @@ Nine files, each one rejected concept with its reason and prior issue numbers, s
 | File | Rejected | mstack stance |
 |---|---|---|
 | `frozen-misc-skills.md` | Maintaining `misc/` | Agree: delete instead of freezing |
-| `harness-name-collisions.md` | Renaming to dodge built-ins | Disagree: mstack picks non-colliding names (`review-diff`, `mstack-ship`) |
-| `lazy-load-writing-for-agents.md` | Lazy load inside `retro` | Note for [[mstack-retro]] |
+| `harness-name-collisions.md` | Renaming to dodge built-ins | Disagree: mstack picks non-colliding names (`review-diff`, `mstack-release-check`) |
+| `lazy-load-writing-for-agents.md` | Lazy load inside `retro` | Note for [[mstack-lessons]] |
 | `mainstream-issue-trackers-only.md` | Jira/Linear/ADO backends | mstack defaults to local markdown; ADO and other trackers are optional adapters in [[mstack-setup]] (Q7 in synthesis) |
 | `native-question-tool.md` | Question pickers for grilling | Agree for grilling; checkboxes are fine for initiator confirmation |
 | `new-skills.md` | New skill proposals | Agree: compose first |
@@ -142,37 +142,37 @@ Source paths are relative to `skills/`. Invocation from frontmatter at `6f7f783`
 | Note | Lines | Phase | Invocation | Tier | Cluster | Converges into |
 |---|---|---|---|---|---|---|
 | [[mp-ask-matt]] | 97 | meta-routing | router | must | [[Cluster - Routing]] | [[mstack-start]] |
-| [[mp-codebase-design]] | 114 | design | model | must | [[Cluster - Architecture]] | [[mstack-domain-model]] |
-| [[mp-code-review]] | 89 | review | model | must | [[Cluster - Code Review]] | [[mstack-review-diff]] |
-| [[mp-diagnosing-bugs]] | 138 | debugging | model | must | [[Cluster - Debugging]] | [[mstack-diagnose]], [[mstack-flow-bug-fix]] |
-| [[mp-domain-modeling]] | 74 | design | model | must | [[Cluster - Architecture]] | [[mstack-domain-model]] |
+| [[mp-codebase-design]] | 114 | design | model | must | [[Cluster - Architecture]] | [[mstack-glossary]] |
+| [[mp-code-review]] | 89 | review | model | must | [[Cluster - Code Review]] | [[mstack-review]] |
+| [[mp-diagnosing-bugs]] | 138 | debugging | model | must | [[Cluster - Debugging]] | [[mstack-root-cause-analysis]], [[mstack-flow-bug-fix]] |
+| [[mp-domain-modeling]] | 74 | design | model | must | [[Cluster - Architecture]] | [[mstack-glossary]] |
 | [[mp-grill-with-docs]] | 7 | ideation | user-only | must | [[Cluster - Grilling and Intent]] | [[mstack-grill-docs]] |
-| [[mp-implement]] | 17 | implementation | user-only | nice | [[Cluster - Implementation]] | [[mstack-implement]] |
-| [[mp-implement-spec]] | 42 | implementation | user-only | nice | [[Cluster - Implementation]] | [[mstack-implement]] |
-| [[mp-improve-codebase-architecture]] | 71 | design | user-only | nice | [[Cluster - Architecture]] | [[mstack-domain-model]] (closest; periodic scan has no own command) |
-| [[mp-prototype]] | 26 | design | model | must | [[Cluster - Prototype]] | [[mstack-prototype]] |
-| [[mp-pr]] | 170 | shipping-ops | model | must | [[Cluster - PR and Commit]] | [[mstack-commit-and-pr]] |
-| [[mp-research]] | 12 | spec-planning | model | nice | [[Cluster - Research]] | [[mstack-source-check]] |
-| [[mp-retro]] | 44 | learning-retro | user-only | must | [[Cluster - Retro]] | [[mstack-retro]] |
+| [[mp-implement]] | 17 | implementation | user-only | nice | [[Cluster - Implementation]] | [[mstack-build]] |
+| [[mp-implement-spec]] | 42 | implementation | user-only | nice | [[Cluster - Implementation]] | [[mstack-build]] |
+| [[mp-improve-codebase-architecture]] | 71 | design | user-only | nice | [[Cluster - Architecture]] | [[mstack-glossary]] (closest; periodic scan has no own command) |
+| [[mp-prototype]] | 26 | design | model | must | [[Cluster - Prototype]] | [[mstack-proof-of-concept]] |
+| [[mp-pr]] | 170 | shipping-ops | model | must | [[Cluster - PR and Commit]] | [[mstack-commit]] |
+| [[mp-research]] | 12 | spec-planning | model | nice | [[Cluster - Research]] | [[mstack-check-docs]] |
+| [[mp-retro]] | 44 | learning-retro | user-only | must | [[Cluster - Retro]] | [[mstack-lessons]] |
 | [[mp-setup-matt-pocock-skills]] | 120 | meta-routing | user-only | nice | none | [[mstack-setup]] |
-| [[mp-tdd]] | 38 | testing-verification | model | must | [[Cluster - TDD]] | [[mstack-tdd]] |
-| [[mp-to-spec]] | 75 | spec-planning | user-only | must | [[Cluster - Spec]] | [[mstack-spec]] |
-| [[mp-to-tickets]] | 105 | spec-planning | user-only | must | [[Cluster - Tickets]] | [[mstack-tickets]] |
-| [[mp-triage]] | 112 | spec-planning | user-only | nice | [[Cluster - Tickets]] | [[mstack-tickets]] (closest; agent-ready brief only) |
-| [[mp-wayfinder]] | 128 | spec-planning | user-only | nice | [[Cluster - Tickets]] | [[mstack-wayfinder]] |
-| [[mp-wizard]] | 44 | shipping-ops | model | nice | none | [[mstack-ship]] (closest; credential stages need human review) |
+| [[mp-tdd]] | 38 | testing-verification | model | must | [[Cluster - TDD]] | [[mstack-test-first]] |
+| [[mp-to-spec]] | 75 | spec-planning | user-only | must | [[Cluster - Spec]] | [[mstack-requirements]] |
+| [[mp-to-tickets]] | 105 | spec-planning | user-only | must | [[Cluster - Tickets]] | [[mstack-task-list]] |
+| [[mp-triage]] | 112 | spec-planning | user-only | nice | [[Cluster - Tickets]] | [[mstack-task-list]] (closest; agent-ready brief only) |
+| [[mp-wayfinder]] | 128 | spec-planning | user-only | nice | [[Cluster - Tickets]] | [[mstack-decision-map]] |
+| [[mp-wizard]] | 44 | shipping-ops | model | nice | none | [[mstack-release-check]] (closest; credential stages need human review) |
 
 ### productivity/ (promoted)
 
 | Note | Lines | Phase | Invocation | Tier | Cluster | Converges into |
 |---|---|---|---|---|---|---|
-| [[mp-grilling]] | 30 | ideation | model | must | [[Cluster - Grilling and Intent]] | [[mstack-grilling]] |
-| [[mp-grill-me]] | 7 | ideation | user-only | must | [[Cluster - Grilling and Intent]] | [[mstack-grilling]] (alias; "grill me" handle in [[mstack-always-on]]) |
+| [[mp-grilling]] | 30 | ideation | model | must | [[Cluster - Grilling and Intent]] | [[mstack-deep-dive]] |
+| [[mp-grill-me]] | 7 | ideation | user-only | must | [[Cluster - Grilling and Intent]] | [[mstack-deep-dive]] (alias; "grill me" handle in [[mstack-always-on]]) |
 | [[mp-handoff]] | 16 | learning-retro | user-only | nice | [[Cluster - Handoff and Resume]] | [[mstack-handoff]] |
 | [[mp-teach]] | 140 | learning-retro | user-only | drop | [[Cluster - Teach]] | [[Dropped]] |
-| [[mp-to-questionnaire]] | 54 | spec-planning | user-only | nice | [[Cluster - Grilling and Intent]] | [[mstack-grilling]] (closest; exit option for decisions owned by someone else) |
-| [[mp-wait-what]] | 7 | writing | user-only | nice | [[Cluster - Writing]] | [[mstack-unslop]] (closest) |
-| [[mp-writing-for-agents]] | 81 | writing | model | nice | [[Cluster - Writing]] | [[mstack-writing-for-agents]] |
+| [[mp-to-questionnaire]] | 54 | spec-planning | user-only | nice | [[Cluster - Grilling and Intent]] | [[mstack-deep-dive]] (closest; exit option for decisions owned by someone else) |
+| [[mp-wait-what]] | 7 | writing | user-only | nice | [[Cluster - Writing]] | [[mstack-humanize]] (closest) |
+| [[mp-writing-for-agents]] | 81 | writing | model | nice | [[Cluster - Writing]] | [[mstack-write-for-ai]] |
 
 ### in-progress/ (beta, not shipped)
 

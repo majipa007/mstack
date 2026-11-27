@@ -9,7 +9,7 @@ lines: 135
 phase: domain-specific
 invocation: user-only
 tier: nice
-converges_into: ["[[mstack-ship]]", "[[mstack-principle-prove-it-works]]"]
+converges_into: ["[[mstack-release-check]]", "[[mstack-principle-prove-it-works]]"]
 tags: [skill, agent, pack/osmani, phase/domain-specific, tier/nice]
 updated: 26/11/2026
 ---
@@ -50,15 +50,15 @@ User-driven via `/a11y` ([[ao-command-a11y]]) or a direct request. Not part of t
 
 ## Convergence
 
-**Decision: NICE, optional web bundle (pending Q8).** No canonical mstack target owns accessibility; closest is an optional a11y leaf offered by [[mstack-ship]] for UI projects.
+**Decision: NICE, optional web bundle (pending Q8).** No canonical mstack target owns accessibility; closest is an optional a11y leaf offered by [[mstack-release-check]] for UI projects.
 
 | Part | Goes into |
 |---|---|
 | "Map to a standard or it's a preference" | Pattern for every mstack audit brief (review severity must cite the rule) |
 | `manual` / never-verified tag | [[mstack-principle-prove-it-works]] |
-| AI-code anti-pattern list, scorecard | Optional web bundle via [[mstack-ship]] |
+| AI-code anti-pattern list, scorecard | Optional web bundle via [[mstack-release-check]] |
 
-**Initiator step:** [[mstack-start]] shows an unticked "a11y leaf" option under [[mstack-ship]] only for repos with a UI.
+**Initiator step:** [[mstack-start]] shows an unticked "a11y leaf" option under [[mstack-release-check]] only for repos with a UI.
 
 ## Related
 

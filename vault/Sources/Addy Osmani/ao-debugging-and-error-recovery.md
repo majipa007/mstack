@@ -10,7 +10,7 @@ phase: debugging
 invocation: model
 tier: nice
 cluster: "[[Cluster - Debugging]]"
-converges_into: ["[[mstack-diagnose]]", "[[mstack-flow-bug-fix]]", "[[mstack-always-on]]", "[[mstack-principle-fix-root-causes]]"]
+converges_into: ["[[mstack-root-cause-analysis]]", "[[mstack-flow-bug-fix]]", "[[mstack-always-on]]", "[[mstack-principle-fix-root-causes]]"]
 tags: [skill, pack/osmani, phase/debugging, tier/nice]
 updated: 26/11/2026
 ---
@@ -55,22 +55,22 @@ Model-invoked. Fires on failing tests, broken builds, regressions, unexpected er
 
 ## Convergence
 
-**Decision:** merge (graft) into [[mstack-diagnose]]. Base is MP [[mp-diagnosing-bugs]] (loop-first gate: "No red-capable command, no Phase 2"); grafts from pstack attack-the-premise and fix-root-causes; this skill supplies four pieces (`00-SYNTHESIS.md` §5 row 8).
+**Decision:** merge (graft) into [[mstack-root-cause-analysis]]. Base is MP [[mp-diagnosing-bugs]] (loop-first gate: "No red-capable command, no Phase 2"); grafts from pstack attack-the-premise and fix-root-causes; this skill supplies four pieces (`00-SYNTHESIS.md` §5 row 8).
 
 What goes where:
-- **Description clause + output contract** (cause, minimal fix, how to confirm) → [[mstack-diagnose]] description and reply format.
-- **Untrusted error output** → [[mstack-always-on]] L0 data-not-instructions line, restated in [[mstack-diagnose]].
-- **Non-reproducible tree + `git bisect run`** → [[mstack-diagnose]] "build a loop" phase, as ways to get a red-capable signal.
+- **Description clause + output contract** (cause, minimal fix, how to confirm) → [[mstack-root-cause-analysis]] description and reply format.
+- **Untrusted error output** → [[mstack-always-on]] L0 data-not-instructions line, restated in [[mstack-root-cause-analysis]].
+- **Non-reproducible tree + `git bisect run`** → [[mstack-root-cause-analysis]] "build a loop" phase, as ways to get a red-capable signal.
 - **Stop-the-Line + GUARD step** → [[mstack-flow-bug-fix]] (failing repro committed first, then fix, then guard).
 - **Symptom-vs-root-cause example** → [[mstack-principle-fix-root-causes]].
-- **Instrumentation policy** (remove temporary logs, always remove sensitive data) → [[mstack-diagnose]] cleanup step; aligns with the PII-redaction rule.
+- **Instrumentation policy** (remove temporary logs, always remove sensitive data) → [[mstack-root-cause-analysis]] cleanup step; aligns with the PII-redaction rule.
 - **Rejected:** "Safe Fallback Patterns", except for legitimate empty/error UI states → [[Dropped]].
 
-Pipeline role ([[mstack-start]]): a "bug fix" task routes to [[mstack-flow-bug-fix]] with `diagnose` checked first; the initiator varies the branch by bug kind (regression → bisect step checked; intermittent → non-repro tree; perf → hand off to [[mstack-measure]]).
+Pipeline role ([[mstack-start]]): a "bug fix" task routes to [[mstack-flow-bug-fix]] with `diagnose` checked first; the initiator varies the branch by bug kind (regression → bisect step checked; intermittent → non-repro tree; perf → hand off to [[mstack-kpi]]).
 
 ## Related
 
 - Same pack: [[ao-test-driven-development]] · [[ao-git-workflow-and-versioning]] · [[ao-browser-testing-with-devtools]] · [[ao-performance-optimization]] · [[_Addy Osmani]]
 - Cluster: [[Cluster - Debugging]]
 - Same job elsewhere: [[mp-diagnosing-bugs]] · [[ps-principle-fix-root-causes]] · [[ps-principle-attack-the-premise]] · [[ps-playbook-bug-fix]] · [[ps-playbook-investigation]] · [[ps-playbook-runtime-forensics]] · [[ps-playbook-trace-forensics]] · [[ps-why]]
-- mstack: [[mstack-diagnose]] · [[mstack-flow-bug-fix]] · [[mstack-principle-fix-root-causes]] · [[mstack-principle-attack-the-premise]]
+- mstack: [[mstack-root-cause-analysis]] · [[mstack-flow-bug-fix]] · [[mstack-principle-fix-root-causes]] · [[mstack-principle-attack-the-premise]]

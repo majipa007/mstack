@@ -9,7 +9,7 @@ lines: 133
 phase: domain-specific
 invocation: model
 tier: nice
-converges_into: ["[[mstack-ship]]", "[[mstack-principle-prove-it-works]]"]
+converges_into: ["[[mstack-release-check]]", "[[mstack-principle-prove-it-works]]"]
 tags: [skill, pack/osmani, phase/domain-specific, tier/nice]
 updated: 26/11/2026
 ---
@@ -50,13 +50,13 @@ Model-invoked for auditing: "Use when auditing a page or component for accessibi
 
 ## Convergence
 
-**Decision: NICE, optional web bundle (user-only), pending open question Q8.** No canonical mstack target owns accessibility; the closest is [[mstack-ship]], which can offer an a11y audit step for web projects only. Skip by default unless InCorp_SG work builds UIs.
+**Decision: NICE, optional web bundle (user-only), pending open question Q8.** No canonical mstack target owns accessibility; the closest is [[mstack-release-check]], which can offer an a11y audit step for web projects only. Skip by default unless InCorp_SG work builds UIs.
 
 | Part | Goes into |
 |---|---|
 | "Never report manual-only checks as verified" | [[mstack-principle-prove-it-works]] (label measured / inferred / untested) |
 | Fail-closed tooling (no total from a partial run) | [[mstack-principle-prove-it-works]] |
-| Audit workflow, pinned tools, WCAG specifics | Optional web bundle, linked from [[mstack-ship]] pre-launch checklist |
+| Audit workflow, pinned tools, WCAG specifics | Optional web bundle, linked from [[mstack-release-check]] pre-launch checklist |
 | Script `audit-a11y.sh` | Not adopted ([[Dropped]] unless the web bundle is built) |
 
 **Initiator step:** [[mstack-start]] offers an unticked "a11y audit" checkbox in [[mstack-flow-feature]] only when the repo has a UI; it never appears for backend or CLI tasks.

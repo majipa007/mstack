@@ -55,14 +55,14 @@ Model-invoked from a wide description: input handlers, auth, sessions, OWASP che
 
 ## Convergence
 
-**Decision: MUST, as a reference file, not an L1 skill.** The trigger moment ("security pass on pending changes") is already covered by the built-in `security-review`, so the model-invoked part goes to [[Delegated to Built-ins]]. The content becomes [[mstack-ref-security]], read by [[mstack-review-diff]] and [[mstack-ship]] whenever a diff touches auth, input, secrets or data storage.
+**Decision: MUST, as a reference file, not an L1 skill.** The trigger moment ("security pass on pending changes") is already covered by the built-in `security-review`, so the model-invoked part goes to [[Delegated to Built-ins]]. The content becomes [[mstack-ref-security]], read by [[mstack-review]] and [[mstack-release-check]] whenever a diff touches auth, input, secrets or data storage.
 
 | Part | Goes into |
 |---|---|
 | Threat model first, STRIDE per boundary, abuse cases as first tests | [[mstack-ref-security]] opening section |
-| Always / Ask First / Never tiers | [[mstack-ref-security]]; "Ask First" also seeds the spec boundaries in [[mstack-spec]] |
+| Always / Ask First / Never tiers | [[mstack-ref-security]]; "Ask First" also seeds the spec boundaries in [[mstack-requirements]] |
 | Trust follows the author; system prompt not a boundary | [[mstack-always-on]] untrusted-content line + [[mstack-ref-security]] |
-| Secret scan by filename only, rotate-then-purge | [[mstack-ref-security]] + [[mstack-commit-and-pr]] pre-commit check |
+| Secret scan by filename only, rotate-then-purge | [[mstack-ref-security]] + [[mstack-commit]] pre-commit check |
 | Destructive operations on derived paths | [[mstack-ref-security]] (also agent `rm -rf` safety) |
 | Privacy minimisation, retention, DPAs | [[mstack-ref-security]] PDPA section, extended by the PDPA gate in [[Gaps]] (G5) |
 | Install-script matrix, Express/helmet code dumps | [[Dropped]] inline; link to official docs instead |

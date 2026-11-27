@@ -56,7 +56,7 @@ Picks up a triaged Slack bug, applies ownership gates, drives the real app throu
 
 **Decision: DROP** as a skill (synthesis §4.2). Listed in [[Dropped]] with "Bug flow already covers it".
 
-- Repro standards ("twice", "no injected symptom", "after-proof on the running build", "inconclusive" label) feed [[mstack-flow-bug-fix]] and [[mstack-diagnose]] as rules, not text.
+- Repro standards ("twice", "no injected symptom", "after-proof on the running build", "inconclusive" label) feed [[mstack-flow-bug-fix]] and [[mstack-root-cause-analysis]] as rules, not text.
 - "A plausible diff is not proof" reinforces [[mstack-principle-prove-it-works]].
 - Ownership / existing-fix check before starting is a candidate step the [[mstack-start]] can propose in the bug-fix pipeline.
 
@@ -66,4 +66,4 @@ Picks up a triaged Slack bug, applies ownership gates, drives the real app throu
 - Matt Pocock: [[mp-diagnosing-bugs]], [[mp-tdd]]
 - Addy Osmani: [[ao-debugging-and-error-recovery]], [[ao-browser-testing-with-devtools]]
 - Cluster: [[Cluster - Debugging]]
-- mstack: [[Dropped]], [[mstack-flow-bug-fix]], [[mstack-diagnose]], [[mstack-principle-prove-it-works]]
+- mstack: [[Dropped]], [[mstack-flow-bug-fix]], [[mstack-root-cause-analysis]], [[mstack-principle-prove-it-works]]

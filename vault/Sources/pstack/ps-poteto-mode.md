@@ -75,7 +75,7 @@ Why: poteto-mode already does "classify the task, pick a step list, put steps in
 | Cite the principle that changed a decision | [[mstack-always-on]] (one-clause light form) |
 | `worker.md` kickoff line | [[mstack-ref-worker]] |
 | Subagent defaults (background, pointers, fresh subagent per retry, "You own every subagent's work") | [[mstack-ref-orchestration]]; model slug tables go to [[Dropped]] |
-| "Prose → unslop", "Docs/PR → technical-writing" | [[mstack-unslop]], [[mstack-commit-and-pr]] |
+| "Prose → unslop", "Docs/PR → technical-writing" | [[mstack-humanize]], [[mstack-commit]] |
 
 ## Related
 

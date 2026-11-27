@@ -10,7 +10,7 @@ phase: testing-verification
 invocation: model
 tier: must
 cluster: "[[Cluster - TDD]]"
-converges_into: ["[[mstack-tdd]]", "[[mstack-principle-test-behavior]]"]
+converges_into: ["[[mstack-test-first]]", "[[mstack-principle-test-behavior]]"]
 tags: [skill, pack/mattpocock, phase/testing-verification, tier/must]
 updated: 26/11/2026
 ---
@@ -53,10 +53,10 @@ Model-invoked. Description: "Use when the user wants to build features or fix bu
 
 ## Convergence
 
-**Decision:** MUST, **body base** for [[mstack-tdd]] (`analysis/06` C7; `00-SYNTHESIS.md` §5 row 7).
+**Decision:** MUST, **body base** for [[mstack-test-first]] (`analysis/06` C7; `00-SYNTHESIS.md` §5 row 7).
 
 What goes where:
-- **Body** (good test, seams, anti-pattern trio, rules of the loop, refactor out of the loop) → [[mstack-tdd]]. Matt's integration-first stance wins over Osmani's 80/15/5 pyramid (lean on Q6).
+- **Body** (good test, seams, anti-pattern trio, rules of the loop, refactor out of the loop) → [[mstack-test-first]]. Matt's integration-first stance wins over Osmani's 80/15/5 pyramid (lean on Q6).
 - **"Test behaviour; expected values come from the requirement"; mock only at boundaries** → [[mstack-principle-test-behavior]] and one L0 line in [[mstack-always-on]].
 - **Seam confirmation** → changed: seams come from the spec/ticket; confirm with the user only when interactive and no spec agreed them.
 - **Grafts from other packs:** Osmani description wording + "Discover the Stack" + Prove-It ([[ao-test-driven-development]]); pstack "fail for the intended reason" and "prefer no new test over a bad test" ([[ps-tdd]], [[ps-principle-test-behavior-not-implementation]]).
@@ -69,4 +69,4 @@ Pipeline role ([[mstack-start]]): default-checked step inside the build stage of
 - Same pack: [[mp-implement]] · [[mp-implement-spec]] · [[mp-diagnosing-bugs]] · [[mp-codebase-design]] · [[mp-code-review]] · [[mp-domain-modeling]] · [[_Matt Pocock]]
 - Cluster: [[Cluster - TDD]]
 - Same job elsewhere: [[ao-test-driven-development]] · [[ao-command-test]] · [[ao-agent-test-engineer]] · [[ao-ref-testing-patterns]] · [[ps-tdd]] · [[ps-principle-test-behavior-not-implementation]] · [[ps-create-verification-skill]]
-- mstack: [[mstack-tdd]] · [[mstack-principle-test-behavior]] · [[mstack-always-on]] · [[mstack-flow-feature]] · [[mstack-flow-bug-fix]]
+- mstack: [[mstack-test-first]] · [[mstack-principle-test-behavior]] · [[mstack-always-on]] · [[mstack-flow-feature]] · [[mstack-flow-bug-fix]]

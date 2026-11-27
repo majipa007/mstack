@@ -10,7 +10,7 @@ phase: learning-retro
 invocation: by-reference
 tier: nice
 cluster: "[[Cluster - Handoff and Resume]]"
-converges_into: ["[[mstack-recall]]"]
+converges_into: ["[[mstack-catch-up]]"]
 tags: [skill, playbook, pack/pstack, phase/learning-retro, tier/nice]
 updated: 26/11/2026
 ---
@@ -51,9 +51,9 @@ Read by path when `/poteto-mode` matches the task to "Session pickup" in its pla
 
 ## Convergence
 
-**Decision: NICE. The "resume (read)" half of synthesis cluster 14. Closest draft target is [[mstack-recall]]** (no separate `resume` target in the draft list).
+**Decision: NICE. The "resume (read)" half of synthesis cluster 14. Closest draft target is [[mstack-catch-up]]** (no separate `resume` target in the draft list).
 
-- Steps 1-3 and 5 → [[mstack-recall]] in a "single session" mode; Osmani's re-verify-when-baseline-missing rule replaces "do not re-run".
+- Steps 1-3 and 5 → [[mstack-catch-up]] in a "single session" mode; Osmani's re-verify-when-baseline-missing rule replaces "do not re-run".
 - Step 4 (route the remainder) → [[mstack-start]], which re-plans the remaining steps as a checkbox flow.
 - Write side lives in [[mstack-handoff]] / [[mstack-flow-pause-safely]].
 - **PDPA flag:** transcript reading is scoped to the current workspace, PII redacted with placeholders (synthesis Q16). Needs compliance review if transcripts hold customer data.
@@ -62,13 +62,13 @@ Read by path when `/poteto-mode` matches the task to "Session pickup" in its pla
 
 Initiator route: **resume prior work**. Cues: "pick up", "continue from yesterday", a handoff note path, a branch name. After step 4 the initiator proposes the matching flow for what is left.
 
-- [x] Locate the trail (handoff note, plan file, branch, current-workspace transcript) → [[mstack-recall]]
-- [x] Reconstruct state: branch, landed commits, unticked plan steps, decisions → [[mstack-recall]]
-- [x] Diff done vs pending; name the resume point → [[mstack-recall]]
+- [x] Locate the trail (handoff note, plan file, branch, current-workspace transcript) → [[mstack-catch-up]]
+- [x] Reconstruct state: branch, landed commits, unticked plan steps, decisions → [[mstack-catch-up]]
+- [x] Diff done vs pending; name the resume point → [[mstack-catch-up]]
 - [x] Re-verify inherited claims on the real artefact → [[mstack-principle-prove-it-works]]
 - [x] Propose the remaining steps as a new checkbox flow → [[mstack-start]]
-- [ ] Cross-session sweep (git, tracker) for wider context → [[mstack-recall]]
-- [ ] Postmortem a failed run instead of continuing → [[mstack-retro]]
+- [ ] Cross-session sweep (git, tracker) for wider context → [[mstack-catch-up]]
+- [ ] Postmortem a failed run instead of continuing → [[mstack-lessons]]
 
 ## Related
 

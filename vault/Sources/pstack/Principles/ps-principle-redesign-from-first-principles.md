@@ -10,7 +10,7 @@ phase: design
 invocation: by-reference
 tier: nice
 cluster: "[[Cluster - Architecture]]"
-converges_into: ["[[mstack-domain-model]]"]
+converges_into: ["[[mstack-glossary]]"]
 tags: [skill, principle, pack/pstack, phase/design, tier/nice]
 updated: 26/11/2026
 ---
@@ -51,7 +51,7 @@ Never from its description (`disable-model-invocation: true`). Core group of the
 **Decision:** graft as guidance, no principle file (not in the synthesis MUST list or §8.5 file list).
 
 What goes where:
-- **The from-scratch question + "propagate through every reference" + "deliver incrementally"** → one section in [[mstack-domain-model]]'s design reference (Matt `codebase-design` vocabulary), used when a new requirement hits an existing module.
+- **The from-scratch question + "propagate through every reference" + "deliver incrementally"** → one section in [[mstack-glossary]]'s design reference (Matt `codebase-design` vocabulary), used when a new requirement hits an existing module.
 - **Tension with subtract-first** → logged in [[Gaps]]: mstack needs one sentence reconciling "redesign" with "smallest diff" (lean: redesign the model, ship the smallest verifiable slices per [[mstack-principle-sequence-verifiable-units]]).
 
 ## Related
@@ -59,4 +59,4 @@ What goes where:
 - Same pack: [[ps-principle-foundational-thinking]] · [[ps-principle-laziness-protocol]] · [[ps-principle-subtract-before-you-add]] · [[ps-architect]] · [[ps-playbook-refactoring]] · [[ps-no-comments]] · [[_pstack]]
 - Cluster: [[Cluster - Architecture]]
 - Same job elsewhere: [[mp-improve-codebase-architecture]] · [[mp-codebase-design]]
-- mstack: [[mstack-domain-model]] · [[mstack-principle-sequence-verifiable-units]] · [[Gaps]]
+- mstack: [[mstack-glossary]] · [[mstack-principle-sequence-verifiable-units]] · [[Gaps]]

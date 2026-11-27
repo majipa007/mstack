@@ -4,7 +4,7 @@ name: Prototype
 cluster_no: 5
 members: ["[[mp-prototype]]", "[[ps-playbook-prototype]]", "[[ps-principle-exhaust-the-design-space]]"]
 base: "[[mp-prototype]]"
-target: ["[[mstack-prototype]]"]
+target: ["[[mstack-proof-of-concept]]"]
 tags: [cluster, cluster/prototype, phase/design]
 updated: 26/11/2026
 ---
@@ -44,21 +44,21 @@ Quotes:
 
 | Element | Source | Lands in |
 |---|---|---|
-| Opening gate: name the decision the prototype exists to make; no decision, no prototype | [[ps-playbook-prototype]] | [[mstack-prototype]] step 0 |
-| "Propose variations the user didn't ask for" | [[ps-playbook-prototype]] | [[mstack-prototype]] UI branch |
-| Reply contract: variants, evidence, trade-offs, recommendation, path, "throwaway" stated plainly | [[ps-playbook-prototype]] | [[mstack-prototype]] close |
-| 2-3 competing builds for novel decisions | [[ps-principle-exhaust-the-design-space]] | [[mstack-prototype]] variants rule (principle not ported separately) |
+| Opening gate: name the decision the prototype exists to make; no decision, no prototype | [[ps-playbook-prototype]] | [[mstack-proof-of-concept]] step 0 |
+| "Propose variations the user didn't ask for" | [[ps-playbook-prototype]] | [[mstack-proof-of-concept]] UI branch |
+| Reply contract: variants, evidence, trade-offs, recommendation, path, "throwaway" stated plainly | [[ps-playbook-prototype]] | [[mstack-proof-of-concept]] close |
+| 2-3 competing builds for novel decisions | [[ps-principle-exhaust-the-design-space]] | [[mstack-proof-of-concept]] variants rule (principle not ported separately) |
 
 Location conflict, resolved by branch: UI variants live next to the target on the real route (Matt), because a UI variant needs the real route. Behavioural or timing probes may use a scratch dir (pstack).
 
 ## Rejected elements and why
 
 - Scratch dir for every prototype (pstack): breaks UI variants that need real routing and data.
-- A separate principle file for exhaust-the-design-space: its rule is only in the description; it fits as one line in [[mstack-prototype]]. See [[Dropped]].
+- A separate principle file for exhaust-the-design-space: its rule is only in the description; it fits as one line in [[mstack-proof-of-concept]]. See [[Dropped]].
 
 ## Converges into
 
-- [[mstack-prototype]] (L1, model-invoked): fires on "sanity-check this state model", "explore what the UI should look like", or a fork that a run can settle.
+- [[mstack-proof-of-concept]] (L1, model-invoked): fires on "sanity-check this state model", "explore what the UI should look like", or a fork that a run can settle.
 - [[mstack-always-on]] line: "A fork you can settle by running something, prototype it instead of asking."
 - A prototype-first route is an allowed alternative to spec-first (synthesis Q4).
 
@@ -67,7 +67,7 @@ Initiator role ([[mstack-start]]): supplies `- [ ] Prototype to decide <X>`. The
 ## Open questions
 
 1. Should a prototype commit to a throwaway branch (Matt) or never be committed (pstack)? Lean: throwaway branch, so the spec can cite it.
-2. Does [[mstack-prototype]] need a separate `visual-parity` hand-off for UI migrations? See [[mstack-flow-visual-parity]].
+2. Does [[mstack-proof-of-concept]] need a separate `visual-parity` hand-off for UI migrations? See [[mstack-flow-visual-parity]].
 
 ## Related
 

@@ -10,7 +10,7 @@ phase: design
 invocation: model
 tier: must
 cluster: "[[Cluster - Prototype]]"
-converges_into: ["[[mstack-prototype]]"]
+converges_into: ["[[mstack-proof-of-concept]]"]
 tags: [skill, pack/mattpocock, phase/design, tier/must]
 updated: 26/11/2026
 ---
@@ -53,11 +53,11 @@ Model-invoked: "Use when the user wants to sanity-check whether a state model or
 
 ## Convergence
 
-**Decision:** MUST. Base of the L1 skill [[mstack-prototype]].
+**Decision:** MUST. Base of the L1 skill [[mstack-proof-of-concept]].
 
 **Why:** The only standalone prototype skill in the three packs; pstack has a prototype playbook, Osmani none.
 
-**What goes where (into [[mstack-prototype]]):**
+**What goes where (into [[mstack-proof-of-concept]]):**
 
 | Kept from Matt | Grafted from pstack |
 |---|---|

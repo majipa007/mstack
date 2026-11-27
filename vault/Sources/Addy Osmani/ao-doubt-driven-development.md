@@ -10,7 +10,7 @@ phase: review
 invocation: model
 tier: must
 cluster: "[[Cluster - Code Review]]"
-converges_into: ["[[mstack-review-diff]]", "[[mstack-ref-orchestration]]", "[[mstack-flow-autonomous-run]]"]
+converges_into: ["[[mstack-review]]", "[[mstack-ref-orchestration]]", "[[mstack-flow-autonomous-run]]"]
 tags: [skill, pack/osmani, phase/review, tier/must]
 updated: 26/11/2026
 ---
@@ -57,7 +57,7 @@ Model-invoked on high stakes: production auth, security logic, migrations, irrev
 **Decision:** MUST, merged into review rather than kept as its own skill (`00-SYNTHESIS.md` §4.3, §5 row 9; `analysis/03`: "merge with interrogate. Withhold the claim, and require a run for each finding").
 
 What goes where:
-- **Withhold the claim; artefact + contract only; contract-misread-first reconcile; doubt-theater flag; 3-cycle cap then decompose** → [[mstack-review-diff]] Correctness axis (with pstack `interrogate` run-proof and the AO mutation probe).
+- **Withhold the claim; artefact + contract only; contract-misread-first reconcile; doubt-theater flag; 3-cycle cap then decompose** → [[mstack-review]] Correctness axis (with pstack `interrogate` run-proof and the AO mutation probe).
 - **Orchestration doctrine** (user is the orchestrator, personas don't call personas, depth ≤ 1, parallel fan-out = several Agent calls in one turn) → [[mstack-ref-orchestration]].
 - **"Can't undo with `git revert`" → doubt before proceeding** → [[mstack-flow-autonomous-run]] stop list, alongside the InCorp_SG pause list.
 - **Cross-model second opinion** → opt-in only, never asked every cycle. Sending code to a non-Claude vendor is **third-party sharing: flag for PDPA / compliance review** (synthesis Q9).
@@ -70,4 +70,4 @@ Pipeline role ([[mstack-start]]): a "doubt this decision" checkbox the initiator
 - Same pack: [[ao-code-review-and-quality]] · [[ao-agent-code-reviewer]] · [[ao-ref-orchestration-patterns]] · [[ao-command-build]] · [[ao-test-driven-development]] · [[ao-constraint-driven-development]] · [[_Addy Osmani]]
 - Cluster: [[Cluster - Code Review]]
 - Same job elsewhere: [[ps-interrogate]] · [[ps-blast-radius]] · [[ps-show-me-your-work]] · [[ps-arena]] · [[mp-code-review]] · [[mp-implement-spec]]
-- mstack: [[mstack-review-diff]] · [[mstack-interrogate]] · [[mstack-ref-orchestration]] · [[mstack-ref-worker]] · [[mstack-flow-autonomous-run]]
+- mstack: [[mstack-review]] · [[mstack-stress-test]] · [[mstack-ref-orchestration]] · [[mstack-ref-worker]] · [[mstack-flow-autonomous-run]]

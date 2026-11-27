@@ -19,7 +19,7 @@ Source: `research/00-SYNTHESIS.md` §8 (reconciled lineup in `analysis/06` §8).
 | L1 | 10 model-invoked disciplines with eval-tuned descriptions | ~750 tokens | Native description routing; also reachable from subagents and L2 |
 | L2 | User-only flows (draft: behind `/mstack`) | 0 | You type them, or the initiator offers them as steps |
 | L3 | Principles, references and flows as plain files | 0 | By pointer from L0, L1, L2 and the initiator |
-| L4 | Hooks and lints | 0 | None by default; [[mstack-retro]] grows them |
+| L4 | Hooks and lints | 0 | None by default; [[mstack-lessons]] grows them |
 
 The always-loaded total is about 1,200 tokens.
 
@@ -48,18 +48,18 @@ The always-loaded total is about 1,200 tokens.
 
 | Skill | Phase | Built from | Fires on | Stays quiet on |
 |---|---|---|---|---|
-| [[mstack-grilling]] | Define | [[mp-grilling]] + [[ao-interview-me]] | "grill me", stress-test, underspecified ask | Clear one-line edits |
-| [[mstack-domain-model]] | Define / design | [[mp-domain-modeling]]; [[mp-codebase-design]] + [[ao-api-and-interface-design]] as references | Glossary terms, ADRs, interface or seam decisions | Passive glossary reading |
-| [[mstack-prototype]] | Design | [[mp-prototype]] + [[ps-playbook-prototype]] | Sanity-check a state model, explore UI variants | Production feature work |
-| [[mstack-source-check]] | Build | [[ao-source-driven-development]] + [[mp-research]] | Version-dependent framework/API code from memory | Version-independent logic |
-| [[mstack-tdd]] | Build / prove | [[mp-tdd]] + [[ao-test-driven-development]] + [[ps-principle-test-behavior-not-implementation]] | Add tests, fix a bug in pasted code, change behaviour | Readability refactor, "what broke" |
-| [[mstack-diagnose]] | Build | [[mp-diagnosing-bugs]] + [[ps-principle-attack-the-premise]], [[ps-principle-fix-root-causes]] + [[ao-debugging-and-error-recovery]] | Pasted error, "what broke", "why does this throw", slow | Review requests |
-| [[mstack-measure]] | Prove | [[ps-benchmark-checklist]] + [[ps-principle-explain-the-number]] + [[ps-playbook-hillclimb]] + [[ao-performance-optimization]] | "X% faster", benchmark, eval number | Unmeasured "make it fast" (→ diagnose) |
-| [[mstack-review-diff]] | Gate | [[mp-code-review]] + [[ps-interrogate]] + [[ao-code-review-and-quality]] + [[ao-doubt-driven-development]] | "review this diff/PR", even pasted | Commit message, simplify |
-| [[mstack-commit-and-pr]] | Ship | [[mp-pr]] + [[ps-playbook-opening-a-pr]] + [[ao-git-workflow-and-versioning]] | Commit message, PR body, split commits | "what broke", review |
-| [[mstack-writing-for-agents]] | Meta | [[mp-writing-for-agents]] | Editing skills, CLAUDE.md, AGENTS.md | Ordinary docs |
+| [[mstack-deep-dive]] | Define | [[mp-grilling]] + [[ao-interview-me]] | "grill me", stress-test, underspecified ask | Clear one-line edits |
+| [[mstack-glossary]] | Define / design | [[mp-domain-modeling]]; [[mp-codebase-design]] + [[ao-api-and-interface-design]] as references | Glossary terms, ADRs, interface or seam decisions | Passive glossary reading |
+| [[mstack-proof-of-concept]] | Design | [[mp-prototype]] + [[ps-playbook-prototype]] | Sanity-check a state model, explore UI variants | Production feature work |
+| [[mstack-check-docs]] | Build | [[ao-source-driven-development]] + [[mp-research]] | Version-dependent framework/API code from memory | Version-independent logic |
+| [[mstack-test-first]] | Build / prove | [[mp-tdd]] + [[ao-test-driven-development]] + [[ps-principle-test-behavior-not-implementation]] | Add tests, fix a bug in pasted code, change behaviour | Readability refactor, "what broke" |
+| [[mstack-root-cause-analysis]] | Build | [[mp-diagnosing-bugs]] + [[ps-principle-attack-the-premise]], [[ps-principle-fix-root-causes]] + [[ao-debugging-and-error-recovery]] | Pasted error, "what broke", "why does this throw", slow | Review requests |
+| [[mstack-kpi]] | Prove | [[ps-benchmark-checklist]] + [[ps-principle-explain-the-number]] + [[ps-playbook-hillclimb]] + [[ao-performance-optimization]] | "X% faster", benchmark, eval number | Unmeasured "make it fast" (→ diagnose) |
+| [[mstack-review]] | Gate | [[mp-code-review]] + [[ps-interrogate]] + [[ao-code-review-and-quality]] + [[ao-doubt-driven-development]] | "review this diff/PR", even pasted | Commit message, simplify |
+| [[mstack-commit]] | Ship | [[mp-pr]] + [[ps-playbook-opening-a-pr]] + [[ao-git-workflow-and-versioning]] | Commit message, PR body, split commits | "what broke", review |
+| [[mstack-write-for-ai]] | Meta | [[mp-writing-for-agents]] | Editing skills, CLAUDE.md, AGENTS.md | Ordinary docs |
 
-Deliberately **not** model-invoked: security, a11y, web performance, observability, deprecation, CI/CD (reached by pointer or from [[mstack-ship]]); prove-it-works (an L0 rule with no distinct trigger moment); simplification ([[Delegated to Built-ins]]).
+Deliberately **not** model-invoked: security, a11y, web performance, observability, deprecation, CI/CD (reached by pointer or from [[mstack-release-check]]); prove-it-works (an L0 rule with no distinct trigger moment); simplification ([[Delegated to Built-ins]]).
 
 Open: whether [[mstack-start]] itself becomes an 11th model-invoked entry ([[Open Questions]] Q17).
 
@@ -68,12 +68,12 @@ Open: whether [[mstack-start]] itself becomes an 11th model-invoked entry ([[Ope
 | Phase | Commands |
 |---|---|
 | Router | [[mstack-start]] (replaces the synthesis `/mstack` router) |
-| Define | [[mstack-grill-docs]], [[mstack-spec]], [[mstack-tickets]], [[mstack-wayfinder]], [[mstack-sharpen]] |
-| Build | [[mstack-implement]] (one-ticket or whole-spec mode), [[mstack-figure-it-out]], [[mstack-arena]], [[mstack-swarm]] |
-| Gate / ship | [[mstack-ship]], [[mstack-interrogate]], [[mstack-blast-radius]], [[mstack-constraints]] |
-| Learn | [[mstack-retro]] (find, then enforce and prove), [[mstack-handoff]] (with `--bg`), [[mstack-recall]] (PDPA-flagged) |
+| Define | [[mstack-grill-docs]], [[mstack-requirements]], [[mstack-task-list]], [[mstack-decision-map]], [[mstack-improve-prompt]] |
+| Build | [[mstack-build]] (one-ticket or whole-spec mode), [[mstack-figure-it-out]], [[mstack-compare-options]], [[mstack-herd]] |
+| Gate / ship | [[mstack-release-check]], [[mstack-stress-test]], [[mstack-impact-check]], [[mstack-quality-bar]] |
+| Learn | [[mstack-lessons]] (find, then enforce and prove), [[mstack-handoff]] (with `--bg`), [[mstack-catch-up]] (PDPA-flagged) |
 | Setup | [[mstack-setup]] |
-| Prose | [[mstack-unslop]] |
+| Prose | [[mstack-humanize]] |
 
 Rule (Matt's invariant): a user-only skill may call model-invoked skills, never another user-only one.
 

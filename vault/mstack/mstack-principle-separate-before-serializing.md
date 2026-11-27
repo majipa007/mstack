@@ -42,7 +42,7 @@ Steering handle: **"separate first"**.
 
 ## Used by
 
-[[mstack-implement]] (whole-spec mode) · [[mstack-swarm]] · [[mstack-flow-feature]] (throughput checkpoint) · [[mstack-flow-hillclimb]] (parallel hypotheses) · [[mstack-flow-visual-parity]] (one owner per component) · [[mstack-ref-orchestration]].
+[[mstack-build]] (whole-spec mode) · [[mstack-herd]] · [[mstack-flow-feature]] (throughput checkpoint) · [[mstack-flow-hillclimb]] (parallel hypotheses) · [[mstack-flow-visual-parity]] (one owner per component) · [[mstack-ref-orchestration]].
 
 ## Related
 

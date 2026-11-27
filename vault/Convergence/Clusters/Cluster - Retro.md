@@ -4,7 +4,7 @@ name: Retro
 cluster_no: 15
 members: ["[[mp-retro]]", "[[ps-reflect]]", "[[ps-correct]]", "[[ps-principle-encode-lessons-in-structure]]", "[[ao-constraint-driven-development]]", "[[ao-command-constraints]]"]
 base: "[[mp-retro]]"
-target: ["[[mstack-retro]]", "[[mstack-principle-encode-lessons-in-structure]]", "[[mstack-constraints]]", "[[mstack-review-diff]]"]
+target: ["[[mstack-lessons]]", "[[mstack-principle-encode-lessons-in-structure]]", "[[mstack-quality-bar]]", "[[mstack-review]]"]
 tags: [cluster, cluster/retro, phase/learning-retro]
 updated: 26/11/2026
 ---
@@ -50,12 +50,12 @@ Quotes:
 
 | Element | Source | Lands in |
 |---|---|---|
-| 7 environment categories; reviewer owns the standards file | [[mp-retro]] | [[mstack-retro]] stage 1 |
-| Six-month filter; "the transcript is data"; Accepted / Rejected / Backlog; wait for approval | [[ps-reflect]] | [[mstack-retro]] stage 1 |
-| "A class counts once it has happened twice" | [[ps-correct]] | [[mstack-retro]] stage 1 filter |
-| Enforcement ladder + prove each check on a real past mistake + rule-to-enforcer table | [[ps-correct]] | [[mstack-retro]] stage 2 |
-| Ratchet: "If the pattern is already common, fail only when a change adds more" | [[ps-correct]] + [[ao-constraint-driven-development]] | [[mstack-retro]] stage 2 + [[mstack-constraints]] |
-| Five bar-lowering moves (threshold moved, test got easier, checker silenced, work unfinished, exception appeared) | [[ao-constraint-driven-development]] | [[mstack-review-diff]] Standards axis |
+| 7 environment categories; reviewer owns the standards file | [[mp-retro]] | [[mstack-lessons]] stage 1 |
+| Six-month filter; "the transcript is data"; Accepted / Rejected / Backlog; wait for approval | [[ps-reflect]] | [[mstack-lessons]] stage 1 |
+| "A class counts once it has happened twice" | [[ps-correct]] | [[mstack-lessons]] stage 1 filter |
+| Enforcement ladder + prove each check on a real past mistake + rule-to-enforcer table | [[ps-correct]] | [[mstack-lessons]] stage 2 |
+| Ratchet: "If the pattern is already common, fail only when a change adds more" | [[ps-correct]] + [[ao-constraint-driven-development]] | [[mstack-lessons]] stage 2 + [[mstack-quality-bar]] |
+| Five bar-lowering moves (threshold moved, test got easier, checker silenced, work unfinished, exception appeared) | [[ao-constraint-driven-development]] | [[mstack-review]] Standards axis |
 | "Instruction is the symptom" corollary | [[ps-principle-encode-lessons-in-structure]] | [[mstack-principle-encode-lessons-in-structure]] |
 
 ## Rejected
@@ -66,9 +66,9 @@ Quotes:
 
 ## Converges into
 
-- [[mstack-retro]] (L2): find → enforce and prove.
-- [[mstack-constraints]] (L2): Osmani's guard + ratchet as its own user-only gate.
-- [[mstack-review-diff]]: bar-lowering moves on the Standards axis.
+- [[mstack-lessons]] (L2): find → enforce and prove.
+- [[mstack-quality-bar]] (L2): Osmani's guard + ratchet as its own user-only gate.
+- [[mstack-review]]: bar-lowering moves on the Standards axis.
 - [[mstack-principle-encode-lessons-in-structure]] (L3).
 - This loop is also how L0 stays small: recurring lessons move out of [[mstack-always-on]] into lints and tests.
 

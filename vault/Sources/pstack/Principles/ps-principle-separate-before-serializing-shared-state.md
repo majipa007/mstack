@@ -10,7 +10,7 @@ phase: design
 invocation: by-reference
 tier: must
 cluster: "[[Cluster - Implementation]]"
-converges_into: ["[[mstack-principle-separate-before-serializing]]", "[[mstack-ref-orchestration]]", "[[mstack-swarm]]"]
+converges_into: ["[[mstack-principle-separate-before-serializing]]", "[[mstack-ref-orchestration]]", "[[mstack-herd]]"]
 tags: [skill, principle, pack/pstack, phase/design, tier/must]
 updated: 26/11/2026
 ---
@@ -51,7 +51,7 @@ Never from its description (`disable-model-invocation: true`). Architecture grou
 
 What goes where:
 - **Full rule** → [[mstack-principle-separate-before-serializing]] (L3), also absorbing the concurrency question from [[ps-principle-foundational-thinking]].
-- **Fan-out rule ("one worktree / output file per agent")** → [[mstack-ref-orchestration]] and [[mstack-swarm]]; [[mstack-implement]] whole-spec mode (Matt `implement-spec` worktrees + merger) follows it.
+- **Fan-out rule ("one worktree / output file per agent")** → [[mstack-ref-orchestration]] and [[mstack-herd]]; [[mstack-build]] whole-spec mode (Matt `implement-spec` worktrees + merger) follows it.
 
 Pipeline role ([[mstack-start]]): whenever a proposed flow includes parallel subagents, the initiator's plan names the per-agent worktree or output path as part of that step.
 
@@ -60,4 +60,4 @@ Pipeline role ([[mstack-start]]): whenever a proposed flow includes parallel sub
 - Same pack: [[ps-swarm]] · [[ps-principle-make-operations-idempotent]] · [[ps-principle-foundational-thinking]] · [[ps-poteto-help]] · [[_pstack]]
 - Cluster: [[Cluster - Implementation]]
 - Same job elsewhere: [[mp-implement-spec]] · [[mp-software-factory]] · [[ao-planning-and-task-breakdown]] · [[ao-ref-orchestration-patterns]]
-- mstack: [[mstack-principle-separate-before-serializing]] · [[mstack-ref-orchestration]] · [[mstack-swarm]] · [[mstack-implement]]
+- mstack: [[mstack-principle-separate-before-serializing]] · [[mstack-ref-orchestration]] · [[mstack-herd]] · [[mstack-build]]

@@ -10,7 +10,7 @@ phase: domain-specific
 invocation: user-only
 tier: nice
 cluster: "[[Cluster - Performance]]"
-converges_into: ["[[mstack-measure]]", "[[mstack-principle-explain-the-number]]", "[[Dropped]]"]
+converges_into: ["[[mstack-kpi]]", "[[mstack-principle-explain-the-number]]", "[[Dropped]]"]
 tags: [skill, command, pack/osmani, phase/domain-specific, tier/nice]
 updated: 26/11/2026
 ---
@@ -46,12 +46,12 @@ Only when the user types `/webperf` (`disable-model-invocation: true`).
 
 ## Convergence
 
-**Decision:** command and persona parked with the optional web bundle (synthesis Q8). Its honesty rule converges into [[mstack-measure]].
+**Decision:** command and persona parked with the optional web bundle (synthesis Q8). Its honesty rule converges into [[mstack-kpi]].
 
 | Part | Goes to |
 |---|---|
-| Measured vs `potential impact` labelling; source label on every number | [[mstack-measure]] and [[mstack-principle-explain-the-number]] |
-| Quick / Deep mode selection by available evidence | [[mstack-measure]] (state which evidence exists before claiming) |
+| Measured vs `potential impact` labelling; source label on every number | [[mstack-kpi]] and [[mstack-principle-explain-the-number]] |
+| Quick / Deep mode selection by available evidence | [[mstack-kpi]] (state which evidence exists before claiming) |
 | Persona, Lighthouse / CrUX tooling | [[Dropped]] (parked, web bundle) |
 
 **Initiator role:** a "perf" task type routes to [[mstack-flow-hillclimb]]; for a web front end the initiator may offer a "web vitals audit" checkbox only if the web bundle is installed.

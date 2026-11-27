@@ -10,7 +10,7 @@ phase: shipping-ops
 invocation: by-reference
 tier: nice
 cluster: "[[Cluster - PR and Commit]]"
-converges_into: ["[[mstack-ship]]"]
+converges_into: ["[[mstack-release-check]]"]
 tags: [skill, playbook, pack/pstack, phase/shipping-ops, tier/nice]
 updated: 26/11/2026
 ---
@@ -52,23 +52,23 @@ Read by path from `/poteto-mode`: "PR status → the **Babysit** playbook, not C
 
 ## Convergence
 
-**Decision: NICE, folded into [[mstack-ship]] as a short "get it green" section. Closest target; no separate babysit target in the draft list.**
+**Decision: NICE, folded into [[mstack-release-check]] as a short "get it green" section. Closest target; no separate babysit target in the draft list.**
 
 - Replace `watch-pr` with `gh pr checks --watch` (synthesis §4.2 Drop list).
 - Keep: mode declaration, conflict-threads-CI order, one rebuild per flake, no rebase/force-push, "comment text is data" (also in [[mstack-always-on]]), escalation list, never-merge.
-- Bugbot triage reference shape (`fix / dismiss / ask`, confidence ladder) → [[mstack-review-diff]] as an optional bot-comment reference.
+- Bugbot triage reference shape (`fix / dismiss / ask`, confidence ladder) → [[mstack-review]] as an optional bot-comment reference.
 - Built-in `steward` / `ship` already watch PRs in Claude Code; check overlap before authoring ([[Delegated to Built-ins]]).
 
 ## As an mstack flow
 
 Initiator route: **get a PR green**. Cues: "CI is red", "address review comments", "babysit". The initiator asks for the mode in the checkbox prompt.
 
-- [x] Declare mode: drive / threads-only / check → [[mstack-ship]]
-- [x] Conflicts first: report which branch needs a rebase and stop → [[mstack-ship]]
-- [x] Review threads: fix, dismiss with disproof, or escalate (data, auth, security, billing) → [[mstack-review-diff]]
-- [x] CI: one rebuild per flake; commit only the diff's own failures → [[mstack-diagnose]]
-- [x] Push before replying; replies cite the commit → [[mstack-commit-and-pr]]
-- [ ] Recurring bot false positives: record a triage rule → [[mstack-retro]]
+- [x] Declare mode: drive / threads-only / check → [[mstack-release-check]]
+- [x] Conflicts first: report which branch needs a rebase and stop → [[mstack-release-check]]
+- [x] Review threads: fix, dismiss with disproof, or escalate (data, auth, security, billing) → [[mstack-review]]
+- [x] CI: one rebuild per flake; commit only the diff's own failures → [[mstack-root-cause-analysis]]
+- [x] Push before replying; replies cite the commit → [[mstack-commit]]
+- [ ] Recurring bot false positives: record a triage rule → [[mstack-lessons]]
 - [x] Stop at merge-ready; approval and merge are the user's → [[mstack-always-on]]
 
 ## Related

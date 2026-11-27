@@ -10,7 +10,7 @@ phase: design
 invocation: model
 tier: must
 cluster: "[[Cluster - Architecture]]"
-converges_into: ["[[mstack-domain-model]]"]
+converges_into: ["[[mstack-glossary]]"]
 tags: [skill, pack/mattpocock, phase/design, tier/must]
 updated: 26/11/2026
 ---
@@ -54,16 +54,16 @@ Model-invoked. Description: "Use when discussing codebase terminology, writing o
 
 ## Convergence
 
-**Decision:** MUST. Base of the L1 skill [[mstack-domain-model]].
+**Decision:** MUST. Base of the L1 skill [[mstack-glossary]].
 
 **Why:** Osmani `documentation-and-adrs` has ADR triggers but no all-three gate and no glossary; pstack has no persistent vocabulary (`reframe` teaches terms per session only).
 
-**What goes where (into [[mstack-domain-model]]):**
+**What goes where (into [[mstack-glossary]]):**
 
 | Part | Placement |
 |---|---|
 | Glossary discipline + `_Avoid_` lists + lazy files | SKILL.md body |
-| Three-part ADR gate + one-paragraph ADR | SKILL.md body (the single ADR rule for mstack; [[mstack-writing-for-agents]] points here) |
+| Three-part ADR gate + one-paragraph ADR | SKILL.md body (the single ADR rule for mstack; [[mstack-write-for-ai]] points here) |
 | Glossary and ADR formats | Reference files |
 | `codebase-design` vocabulary | Reference file in the same skill (see [[mp-codebase-design]]) |
 | Graft: Osmani "match existing convention first", supersede-don't-delete ADRs | SKILL.md body |

@@ -10,7 +10,7 @@ phase: spec-planning
 invocation: user-only
 tier: nice
 cluster: "[[Cluster - Spec]]"
-converges_into: ["[[mstack-spec]]", "[[mstack-flow-feature]]"]
+converges_into: ["[[mstack-requirements]]", "[[mstack-flow-feature]]"]
 tags: [skill, command, pack/osmani, phase/spec-planning, tier/nice]
 updated: 26/11/2026
 ---
@@ -50,14 +50,14 @@ Only when the user types `/spec` (`disable-model-invocation: true`). In Claude C
 
 ## Convergence
 
-**Decision:** graft into [[mstack-spec]] (base is [[mp-to-spec]]); the command itself is not kept.
+**Decision:** graft into [[mstack-requirements]] (base is [[mp-to-spec]]); the command itself is not kept.
 
 | Part | Goes to |
 |---|---|
-| "Spec exists?" → new vs delta branch, `SPEC-<slug>.md` with `Status:` line | [[mstack-spec]] |
-| Capability map for bundled asks | [[mstack-spec]] (Phase 0 option) and [[mstack-start]] (a bundled ask becomes a [[mstack-flow-multi-phase-plan]] proposal) |
-| Always / Ask first / Never boundaries, with "Ask first" seeded with production credentials, API keys, live firewall rules and PDPA data | [[mstack-spec]] |
-| Clarifying-question list | Replaced by [[mstack-grilling]] |
+| "Spec exists?" → new vs delta branch, `SPEC-<slug>.md` with `Status:` line | [[mstack-requirements]] |
+| Capability map for bundled asks | [[mstack-requirements]] (Phase 0 option) and [[mstack-start]] (a bundled ask becomes a [[mstack-flow-multi-phase-plan]] proposal) |
+| Always / Ask first / Never boundaries, with "Ask first" seeded with production credentials, API keys, live firewall rules and PDPA data | [[mstack-requirements]] |
+| Clarifying-question list | Replaced by [[mstack-deep-dive]] |
 | Commands / Structure / Code Style sections | [[Dropped]] (belong in CLAUDE.md) |
 
 **Initiator role:** "spec" is a checkbox step in [[mstack-flow-feature]]. The initiator should default it **on** for new capabilities and **off** for 1-2 file changes, and offer "delta spec" when a spec already exists.

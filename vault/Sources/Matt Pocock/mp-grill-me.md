@@ -10,7 +10,7 @@ phase: ideation
 invocation: user-only
 tier: must
 cluster: "[[Cluster - Grilling and Intent]]"
-converges_into: ["[[mstack-grilling]]"]
+converges_into: ["[[mstack-deep-dive]]"]
 tags: [skill, pack/mattpocock, phase/ideation, tier/must]
 updated: 26/11/2026
 ---
@@ -46,14 +46,14 @@ Gives the user a memorable slash command for `grilling` without duplicating its 
 
 ## Convergence
 
-**Decision: MUST (as a pattern). Folds into [[mstack-grilling]].**
+**Decision: MUST (as a pattern). Folds into [[mstack-deep-dive]].**
 
 | Part | Goes into |
 |---|---|
-| The alias pattern (user-only wrapper → model-invoked body) | mstack authoring rule, applied by [[mstack-writing-for-agents]]; [[mstack-grill-docs]] is the same pattern (grilling + domain-model) |
-| The handle "grill me" | [[mstack-always-on]] steering-handle list, so the user types the phrase and `mstack-grilling` fires on its description; no separate `/grill-me` skill is needed |
+| The alias pattern (user-only wrapper → model-invoked body) | mstack authoring rule, applied by [[mstack-write-for-ai]]; [[mstack-grill-docs]] is the same pattern (grilling + domain-model) |
+| The handle "grill me" | [[mstack-always-on]] steering-handle list, so the user types the phrase and `mstack-deep-dive` fires on its description; no separate `/grill-me` skill is needed |
 
-Open choice for the user: keep a literal `/mstack:grill-me` alias, or rely on the phrase handle only. Lean: phrase handle only, since `mstack-grilling` is model-invoked and the [[mstack-start]] can add a grilling step to any pipeline.
+Open choice for the user: keep a literal `/mstack:grill-me` alias, or rely on the phrase handle only. Lean: phrase handle only, since `mstack-deep-dive` is model-invoked and the [[mstack-start]] can add a grilling step to any pipeline.
 
 ## Related
 

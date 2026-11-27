@@ -10,7 +10,7 @@ phase: spec-planning
 invocation: user-only
 tier: nice
 cluster: "[[Cluster - Grilling and Intent]]"
-converges_into: ["[[mstack-sharpen]]", "[[mstack-grilling]]"]
+converges_into: ["[[mstack-improve-prompt]]", "[[mstack-deep-dive]]"]
 tags: [skill, pack/pstack, phase/spec-planning, tier/nice]
 updated: 26/11/2026
 ---
@@ -53,15 +53,15 @@ User-only: `/sharpen`.
 
 ## Convergence
 
-**Decision: NICE. Keep as user-only [[mstack-sharpen]] (optional). Graft its deepen round into [[mstack-grilling]].**
+**Decision: NICE. Keep as user-only [[mstack-improve-prompt]] (optional). Graft its deepen round into [[mstack-deep-dive]].**
 
 Why: `00-SYNTHESIS.md` §8.4 lists `/sharpen (PS, optional)` under Begin, and §5 row 1 grafts "PS `sharpen` deepen round" into grilling.
 
 What goes where:
 
-- Four questions + rewrite + prototype-instead-of-ask clause → [[mstack-sharpen]]. Add a length cap ("no longer than 1.5x the original") to fix the ballooning weakness.
-- The "outside check" question → [[mstack-grilling]] as a closing question ("what, outside us, proves this is right?"), and into the initiator's intake, which asks for a pass/fail done check.
-- [[ps-reframe]] becomes a second mode of [[mstack-sharpen]].
+- Four questions + rewrite + prototype-instead-of-ask clause → [[mstack-improve-prompt]]. Add a length cap ("no longer than 1.5x the original") to fix the ballooning weakness.
+- The "outside check" question → [[mstack-deep-dive]] as a closing question ("what, outside us, proves this is right?"), and into the initiator's intake, which asks for a pass/fail done check.
+- [[ps-reframe]] becomes a second mode of [[mstack-improve-prompt]].
 
 ## Related
 

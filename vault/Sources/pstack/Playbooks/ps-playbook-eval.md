@@ -9,7 +9,7 @@ lines: 25
 phase: meta-routing
 invocation: by-reference
 tier: nice
-converges_into: ["[[mstack-arena]]"]
+converges_into: ["[[mstack-compare-options]]"]
 tags: [skill, playbook, pack/pstack, phase/meta-routing, tier/nice]
 updated: 26/11/2026
 ---
@@ -54,10 +54,10 @@ Blinding non-negotiables: no `eval`/`test`/`judge`/`rubric`/`benchmark`-style wo
 
 ## Convergence
 
-**Decision: NICE. Closest draft target is [[mstack-arena]]** (it reuses arena's fan-out and judge phases). No `mstack-eval` target exists.
+**Decision: NICE. Closest draft target is [[mstack-compare-options]]** (it reuses arena's fan-out and judge phases). No `mstack-eval` target exists.
 
-- Blinding rules and transcript grading → an "eval mode" section of [[mstack-arena]] for comparing skill variants.
-- mstack's own skill-firing evals follow Osmani's fires / stays-quiet pairs (synthesis §7.2 item 4), authored via [[mstack-writing-for-agents]].
+- Blinding rules and transcript grading → an "eval mode" section of [[mstack-compare-options]] for comparing skill variants.
+- mstack's own skill-firing evals follow Osmani's fires / stays-quiet pairs (synthesis §7.2 item 4), authored via [[mstack-write-for-ai]].
 - **PDPA flag:** a cross-vendor judge sends code and prompts to a third party (synthesis Q9): compliance review before use. Transcript reading stays workspace-scoped with PII redacted.
 - A dedicated behaviour-eval flow is not in the draft; if wanted, log it in [[Gaps]].
 
@@ -65,14 +65,14 @@ Blinding non-negotiables: no `eval`/`test`/`judge`/`rubric`/`benchmark`-style wo
 
 Initiator route: **evaluate a skill or prompt change**. Cues: "does this skill help", "A/B these prompts", "compare variants". Rare; offered only on explicit ask.
 
-- [x] Frame variant, success behaviour, hidden rubric (3-6 criteria) → [[mstack-arena]]
-- [x] Sanitized environments and one organic prompt → [[mstack-arena]]
-- [x] Spawn N candidates in parallel, same prompt → [[mstack-arena]]
-- [ ] Cross-vendor judge (PDPA / third-party sharing review first) → [[mstack-arena]]
-- [x] Blinded Claude judge on sanitized labels → [[mstack-arena]]
-- [x] Grade chain-following from workspace transcripts and code shape → [[mstack-arena]]
-- [x] Read every output; reconcile with judge; recommend promote or not → [[mstack-arena]]
-- [ ] Trigger-firing check (fires / stays-quiet pair) → [[mstack-writing-for-agents]]
+- [x] Frame variant, success behaviour, hidden rubric (3-6 criteria) → [[mstack-compare-options]]
+- [x] Sanitized environments and one organic prompt → [[mstack-compare-options]]
+- [x] Spawn N candidates in parallel, same prompt → [[mstack-compare-options]]
+- [ ] Cross-vendor judge (PDPA / third-party sharing review first) → [[mstack-compare-options]]
+- [x] Blinded Claude judge on sanitized labels → [[mstack-compare-options]]
+- [x] Grade chain-following from workspace transcripts and code shape → [[mstack-compare-options]]
+- [x] Read every output; reconcile with judge; recommend promote or not → [[mstack-compare-options]]
+- [ ] Trigger-firing check (fires / stays-quiet pair) → [[mstack-write-for-ai]]
 
 ## Related
 

@@ -10,7 +10,7 @@ phase: shipping-ops
 invocation: by-reference
 tier: nice
 cluster: "[[Cluster - PR and Commit]]"
-converges_into: ["[[mstack-ship]]"]
+converges_into: ["[[mstack-release-check]]"]
 tags: [skill, playbook, pack/pstack, phase/shipping-ops, tier/nice]
 updated: 26/11/2026
 ---
@@ -53,10 +53,10 @@ Read by path from `/poteto-mode`: "Landing a green stack → the **Shipping** pl
 
 ## Convergence
 
-**Decision: NICE; principles grafted into [[mstack-ship]]** (Osmani `/ship` + `shipping-and-launch` is the base for ship/ops).
+**Decision: NICE; principles grafted into [[mstack-release-check]]** (Osmani `/ship` + `shipping-and-launch` is the base for ship/ops).
 
-- Independent verifier and `PASS / PASS+NOTES / FAIL` vocabulary → [[mstack-ship]] and [[mstack-ref-orchestration]].
-- Patch-id verdict reuse and "read the PR back" → [[mstack-ship]].
+- Independent verifier and `PASS / PASS+NOTES / FAIL` vocabulary → [[mstack-release-check]] and [[mstack-ref-orchestration]].
+- Patch-id verdict reuse and "read the PR back" → [[mstack-release-check]].
 - Contiguous-run landing kept as an optional stacked-PR section only.
 - Merge, force-push and deploy always pause for the user ([[mstack-always-on]]); production deploys and anything touching production credentials need human review (InCorp_SG).
 
@@ -64,16 +64,16 @@ Read by path from `/poteto-mode`: "Landing a green stack → the **Shipping** pl
 
 Initiator route: **ship / release**. Cues: "ship it", "merge and deploy", "release". The initiator adds Osmani's rollout steps by default and the stack steps only when PRs are stacked.
 
-- [x] Restate what ships and the rollback plan → [[mstack-ship]]
-- [x] Independent verifier (did not write the code) runs it as a user would → [[mstack-ship]]
+- [x] Restate what ships and the rollback plan → [[mstack-release-check]]
+- [x] Independent verifier (did not write the code) runs it as a user would → [[mstack-release-check]]
 - [ ] Security pass → built-in security-review + [[mstack-ref-security]] ([[Delegated to Built-ins]])
 - [x] Definition of Done check → [[mstack-ref-definition-of-done]]
-- [ ] Stacked PRs: land contiguous verified run bottom-up; patch-id check after rebase → [[mstack-ship]]
+- [ ] Stacked PRs: land contiguous verified run bottom-up; patch-id check after rebase → [[mstack-release-check]]
 - [x] User confirms merge / deploy (irreversible) → [[mstack-always-on]]
-- [x] Merge and read the PR back (merged, base trunk) → [[mstack-ship]]
-- [ ] Rollout with numeric rollback triggers and monitoring → [[mstack-ship]]
+- [x] Merge and read the PR back (merged, base trunk) → [[mstack-release-check]]
+- [ ] Rollout with numeric rollback triggers and monitoring → [[mstack-release-check]]
 - [x] Tick the ship step in the plan file → [[mstack-start]]
-- [ ] Post-ship retro → [[mstack-retro]]
+- [ ] Post-ship retro → [[mstack-lessons]]
 
 ## Related
 

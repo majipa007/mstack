@@ -4,7 +4,7 @@ name: Performance
 cluster_no: 17
 members: ["[[ps-benchmark-checklist]]", "[[ps-principle-explain-the-number]]", "[[ps-playbook-hillclimb]]", "[[ps-playbook-perf-issue]]", "[[ps-playbook-trace-forensics]]", "[[ps-playbook-runtime-forensics]]", "[[ao-performance-optimization]]", "[[ao-ref-performance-checklist]]", "[[ao-agent-web-performance-auditor]]", "[[ao-command-webperf]]", "[[mp-diagnosing-bugs]]"]
 base: "[[ps-benchmark-checklist]]"
-target: ["[[mstack-measure]]", "[[mstack-flow-hillclimb]]", "[[mstack-principle-explain-the-number]]", "[[mstack-diagnose]]"]
+target: ["[[mstack-kpi]]", "[[mstack-flow-hillclimb]]", "[[mstack-principle-explain-the-number]]", "[[mstack-root-cause-analysis]]"]
 tags: [cluster, cluster/performance, phase/testing-verification]
 updated: 26/11/2026
 ---
@@ -54,28 +54,28 @@ pstack: [[ps-benchmark-checklist]] + [[ps-principle-explain-the-number]] + [[ps-
 
 | Element | Source | Lands in |
 |---|---|---|
-| MEASURE → IDENTIFY → FIX → VERIFY → GUARD as the outer frame | [[ao-performance-optimization]] | [[mstack-measure]] |
-| "Neutral is a revert"; correctness gates the metric | [[ao-performance-optimization]] | [[mstack-measure]] + [[mstack-flow-hillclimb]] |
+| MEASURE → IDENTIFY → FIX → VERIFY → GUARD as the outer frame | [[ao-performance-optimization]] | [[mstack-kpi]] |
+| "Neutral is a revert"; correctness gates the metric | [[ao-performance-optimization]] | [[mstack-kpi]] + [[mstack-flow-hillclimb]] |
 | Keep/revert ledger merged with `decision.tsv` | [[ao-performance-optimization]] + [[ps-playbook-hillclimb]] | [[mstack-flow-hillclimb]] |
-| Seven questions as a required sub-step for every reported number | [[ps-benchmark-checklist]] | [[mstack-measure]] |
+| Seven questions as a required sub-step for every reported number | [[ps-benchmark-checklist]] | [[mstack-kpi]] |
 | Write the decision before running; noise floor | [[ps-principle-explain-the-number]] | [[mstack-principle-explain-the-number]] |
-| Seven mantras, cheapest first, in IDENTIFY | [[ps-playbook-perf-issue]] | [[mstack-measure]] |
-| Trace-as-dataset and live-process forensics | [[ps-playbook-trace-forensics]] · [[ps-playbook-runtime-forensics]] | References from [[mstack-diagnose]] and [[mstack-measure]] |
-| "Measure first, fix second" for perf regressions | [[mp-diagnosing-bugs]] | [[mstack-diagnose]] perf branch, hands off to [[mstack-measure]] |
-| `git add <files>`, never `-A` | [[ps-playbook-hillclimb]] | [[mstack-commit-and-pr]] |
+| Seven mantras, cheapest first, in IDENTIFY | [[ps-playbook-perf-issue]] | [[mstack-kpi]] |
+| Trace-as-dataset and live-process forensics | [[ps-playbook-trace-forensics]] · [[ps-playbook-runtime-forensics]] | References from [[mstack-root-cause-analysis]] and [[mstack-kpi]] |
+| "Measure first, fix second" for perf regressions | [[mp-diagnosing-bugs]] | [[mstack-root-cause-analysis]] perf branch, hands off to [[mstack-kpi]] |
+| `git add <files>`, never `-A` | [[ps-playbook-hillclimb]] | [[mstack-commit]] |
 
 ## Rejected
 
-- Unmeasured "make it fast" inside `measure`: it routes to [[mstack-diagnose]] first to find a repro.
+- Unmeasured "make it fast" inside `measure`: it routes to [[mstack-root-cause-analysis]] first to find a repro.
 - Osmani web-only items in core ([[ao-ref-performance-checklist]], [[ao-agent-web-performance-auditor]], [[ao-command-webperf]]): part of the optional web bundle (synthesis Q8), parked in [[Gaps]].
 - pstack's per-role model slugs for perf runs: Cursor-specific.
 
 ## Converges into
 
-- [[mstack-measure]] (L1, model-invoked): fires on "X% faster", benchmarks, eval numbers, even when the number is pasted and looks obvious. Stays quiet on unmeasured "make it fast".
+- [[mstack-kpi]] (L1, model-invoked): fires on "X% faster", benchmarks, eval numbers, even when the number is pasted and looks obvious. Stays quiet on unmeasured "make it fast".
 - [[mstack-flow-hillclimb]] (L3): the iterative optimisation flow.
 - [[mstack-principle-explain-the-number]] (L3).
-- [[mstack-diagnose]]: perf regressions start here.
+- [[mstack-root-cause-analysis]]: perf regressions start here.
 
 Initiator role ([[mstack-start]]): a "perf" task type. Regression with a known-good commit → `diagnose (perf branch) → measure → review-diff → commit-and-pr`. Open-ended "make X faster" with a target → [[mstack-flow-hillclimb]], and the checklist asks for the metric, direction, target and attempt floor before step 1.
 

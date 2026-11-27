@@ -10,7 +10,7 @@ phase: testing-verification
 invocation: user-only
 tier: nice
 cluster: "[[Cluster - Performance]]"
-converges_into: ["[[mstack-measure]]", "[[mstack-principle-explain-the-number]]"]
+converges_into: ["[[mstack-kpi]]", "[[mstack-principle-explain-the-number]]"]
 tags: [skill, agent, pack/osmani, phase/testing-verification, tier/nice]
 updated: 26/11/2026
 ---
@@ -55,10 +55,10 @@ User-driven via `/webperf` ([[ao-command-webperf]]) or a direct request. Deliber
 
 | Part | Goes into |
 |---|---|
-| Never fabricate metrics; `not measured` / `potential impact` labels | [[mstack-principle-explain-the-number]] + [[mstack-measure]] reply contract |
-| Source-labelled numbers | [[mstack-measure]] (every number names its source) |
-| Quick vs Deep mode by evidence available | [[mstack-measure]] mode switch |
-| Framework detection first | [[mstack-always-on]] spirit ("discover the stack") / [[mstack-tdd]] |
+| Never fabricate metrics; `not measured` / `potential impact` labels | [[mstack-principle-explain-the-number]] + [[mstack-kpi]] reply contract |
+| Source-labelled numbers | [[mstack-kpi]] (every number names its source) |
+| Quick vs Deep mode by evidence available | [[mstack-kpi]] mode switch |
+| Framework detection first | [[mstack-always-on]] spirit ("discover the stack") / [[mstack-test-first]] |
 | Web audit body, modern API list | Optional web bundle (Q8) |
 
 An API key for CrUX is a credential: store it in a secret store, never in prompts or repo files.

@@ -10,7 +10,7 @@ phase: testing-verification
 invocation: user-only
 tier: nice
 cluster: "[[Cluster - Definition of Done]]"
-converges_into: ["[[mstack-principle-prove-it-works]]", "[[mstack-retro]]", "[[mstack-principle-encode-lessons-in-structure]]"]
+converges_into: ["[[mstack-principle-prove-it-works]]", "[[mstack-lessons]]", "[[mstack-principle-encode-lessons-in-structure]]"]
 tags: [skill, pack/pstack, phase/testing-verification, tier/nice]
 updated: 26/11/2026
 ---
@@ -55,7 +55,7 @@ Tool-agnostic formal verification. Chooses a target where a bug costs most and t
 **Decision: NICE, not in the v1 lineup; graft the quality bar.** No mstack skill owns formal verification. The skill itself is logged in [[Gaps]] as an optional later L2 (`/mstack-formal`), and the bundled tool it leans on is in [[Dropped]] (see [[ps-statechart]]).
 
 - Into [[mstack-principle-prove-it-works]]: "a check you have never seen fail proves nothing; show it failing on a deliberate break" (applies to tests, lints and hooks, not only formal checks).
-- Into [[mstack-retro]]: same rule for any new check `/retro` adds (pairs with PS `correct` "prove each new check fails on a real past mistake").
+- Into [[mstack-lessons]]: same rule for any new check `/retro` adds (pairs with PS `correct` "prove each new check fails on a real past mistake").
 - Into [[mstack-principle-encode-lessons-in-structure]]: record which code a check covers plus the commit it was last confirmed against.
 - Initiator: no default step.
 
@@ -65,4 +65,4 @@ Tool-agnostic formal verification. Chooses a target where a bug costs most and t
 - Cluster: [[Cluster - Definition of Done]]
 - Matt Pocock: no equivalent
 - Addy Osmani: no equivalent; nearest [[ao-test-driven-development]]
-- mstack: [[mstack-principle-prove-it-works]], [[mstack-retro]], [[mstack-principle-encode-lessons-in-structure]], [[Gaps]]
+- mstack: [[mstack-principle-prove-it-works]], [[mstack-lessons]], [[mstack-principle-encode-lessons-in-structure]], [[Gaps]]

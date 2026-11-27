@@ -10,7 +10,7 @@ phase: testing-verification
 invocation: model
 tier: must
 cluster: "[[Cluster - Definition of Done]]"
-converges_into: ["[[mstack-constraints]]", "[[mstack-review-diff]]", "[[mstack-flow-autonomous-run]]", "[[mstack-retro]]"]
+converges_into: ["[[mstack-quality-bar]]", "[[mstack-review]]", "[[mstack-flow-autonomous-run]]", "[[mstack-lessons]]"]
 tags: [skill, pack/osmani, phase/testing-verification, tier/must]
 updated: 26/11/2026
 ---
@@ -59,10 +59,10 @@ Model-invoked: no written quality bar; "set up constraints" / "define our standa
 **Decision:** MUST (`00-SYNTHESIS.md` §4.3; `analysis/03` "the guard is cheap and belongs in review and in autonomous runs"). Split into a setup flow and a guard that runs even when no `CONSTRAINTS.md` exists.
 
 What goes where:
-- **Detect → four questions with defaults → `CONSTRAINTS.md` → install and prove gates → ratchet** → [[mstack-constraints]] (user-only `/constraints`, with `check` / `guard` / `ratchet`).
-- **Five bar-lowering moves** → [[mstack-review-diff]] Standards axis (always checked on the diff) and [[mstack-retro]] (recurring moves become lints).
+- **Detect → four questions with defaults → `CONSTRAINTS.md` → install and prove gates → ratchet** → [[mstack-quality-bar]] (user-only `/constraints`, with `check` / `guard` / `ratchet`).
+- **Five bar-lowering moves** → [[mstack-review]] Standards axis (always checked on the diff) and [[mstack-lessons]] (recurring moves become lints).
 - **Guard before and during autonomous loops; "never relax the predicate"** → [[mstack-flow-autonomous-run]] and [[mstack-flow-hillclimb]].
-- **Floor-guard contract** (merge base, untracked files, exit 0/1/2, never print matched text) → [[mstack-constraints]] reference; matched-text redaction also satisfies the InCorp_SG secret/PII rule.
+- **Floor-guard contract** (merge base, untracked files, exit 0/1/2, never print matched text) → [[mstack-quality-bar]] reference; matched-text redaction also satisfies the InCorp_SG secret/PII rule.
 - **External > Project > Suite ranking** → [[mstack-ref-definition-of-done]] note on what counts as evidence.
 - **Gap:** non-JS stacks and Bicep/Terraform gates (e.g. `bicep lint`, `terraform validate`, `tflint`, `checkov`) have no defaults; logged in [[Gaps]] (G2, G9).
 
@@ -73,4 +73,4 @@ Pipeline role ([[mstack-start]]): "guard the bar" is a fixed, non-removable fina
 - Same pack: [[ao-command-constraints]] · [[ao-command-build]] · [[ao-ref-definition-of-done]] · [[ao-code-review-and-quality]] · [[ao-test-driven-development]] · [[_Addy Osmani]]
 - Cluster: [[Cluster - Definition of Done]] · [[Cluster - Code Review]]
 - Same job elsewhere: [[ps-correct]] · [[ps-principle-prove-it-works]] · [[ps-create-verification-skill]] · [[ps-playbook-autonomous-run]] · [[ps-playbook-hillclimb]] · [[mp-retro]] · [[mp-code-review]]
-- mstack: [[mstack-constraints]] · [[mstack-review-diff]] · [[mstack-flow-autonomous-run]] · [[mstack-retro]] · [[mstack-principle-encode-lessons-in-structure]]
+- mstack: [[mstack-quality-bar]] · [[mstack-review]] · [[mstack-flow-autonomous-run]] · [[mstack-lessons]] · [[mstack-principle-encode-lessons-in-structure]]

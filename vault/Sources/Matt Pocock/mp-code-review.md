@@ -10,7 +10,7 @@ phase: review
 invocation: model
 tier: must
 cluster: "[[Cluster - Code Review]]"
-converges_into: ["[[mstack-review-diff]]"]
+converges_into: ["[[mstack-review]]"]
 tags: [skill, pack/mattpocock, phase/review, tier/must]
 updated: 26/11/2026
 ---
@@ -53,11 +53,11 @@ Model-invoked. Description ends "Use when the user wants to review a branch, a P
 
 ## Convergence
 
-**Decision:** MUST, **structural base** for [[mstack-review-diff]] (`00-SYNTHESIS.md` §5 row 9; named `review-diff`, never `review`/`code-review`, per `analysis/06` C8).
+**Decision:** MUST, **structural base** for [[mstack-review]] (`00-SYNTHESIS.md` §5 row 9; named `review-diff`, never `review`/`code-review`, per `analysis/06` C8).
 
 What goes where:
-- **Two-axis structure, fixed-point pinning, spec-source search order, no-rerank aggregation** → [[mstack-review-diff]] as-is.
-- **12-smell baseline with "repo overrides" / "always a judgement call"** → Standards axis of [[mstack-review-diff]]; Osmani's five bar-lowering moves join it (from [[ao-constraint-driven-development]]).
+- **Two-axis structure, fixed-point pinning, spec-source search order, no-rerank aggregation** → [[mstack-review]] as-is.
+- **12-smell baseline with "repo overrides" / "always a judgement call"** → Standards axis of [[mstack-review]]; Osmani's five bar-lowering moves join it (from [[ao-constraint-driven-development]]).
 - **New third axis: Correctness** → from pstack [[ps-interrogate]] ("prove each finding with a run") + Osmani mutation probe and false-positive filter ([[ao-code-review-and-quality]]) + [[ao-doubt-driven-development]] "withhold the claim".
 - **Add:** severity and pre-existing vs regression labels while keeping per-axis grouping; evidence ladder from [[ps-blast-radius]].
 - **Security pass** is not re-implemented → [[Delegated to Built-ins]] (`security-review`); cleanup suggestions → built-in `/simplify`.
@@ -70,4 +70,4 @@ Pipeline role ([[mstack-start]]): default-checked "review" step near the end of 
 - Same pack: [[mp-implement]] · [[mp-implement-spec]] · [[mp-retro]] · [[mp-to-spec]] · [[mp-setup-matt-pocock-skills]] · [[_Matt Pocock]]
 - Cluster: [[Cluster - Code Review]]
 - Same job elsewhere: [[ao-code-review-and-quality]] · [[ao-command-review]] · [[ao-agent-code-reviewer]] · [[ao-doubt-driven-development]] · [[ps-interrogate]] · [[ps-blast-radius]] · [[ps-show-me-your-work]] · [[ps-agent-comment-sicko]]
-- mstack: [[mstack-review-diff]] · [[mstack-interrogate]] · [[mstack-blast-radius]] · [[mstack-constraints]] · [[Delegated to Built-ins]]
+- mstack: [[mstack-review]] · [[mstack-stress-test]] · [[mstack-impact-check]] · [[mstack-quality-bar]] · [[Delegated to Built-ins]]

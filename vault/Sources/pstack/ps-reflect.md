@@ -10,7 +10,7 @@ phase: learning-retro
 invocation: user-only
 tier: nice
 cluster: "[[Cluster - Retro]]"
-converges_into: ["[[mstack-retro]]"]
+converges_into: ["[[mstack-lessons]]"]
 tags: [skill, pack/pstack, phase/learning-retro, tier/nice]
 updated: 26/11/2026
 ---
@@ -54,11 +54,11 @@ User-only: "reflect".
 
 ## Convergence
 
-**Decision: NICE. Becomes stage one of [[mstack-retro]].**
+**Decision: NICE. Becomes stage one of [[mstack-lessons]].**
 
 Why: `analysis/06` §4 C5 resolves to "One `/retro` with two stages (find, then enforce and prove)", and "`reflect`'s six-month filter becomes a step inside it". A user-only skill cannot call another user-only skill, so splitting would force a second command.
 
-What goes into [[mstack-retro]] stage 1 (find):
+What goes into [[mstack-lessons]] stage 1 (find):
 
 - Transcript scan categories (merged with Matt's 7 retro categories), six-month filter, read-the-target-skill-first, drop drifting details, Accepted / Rejected / Backlog with approval.
 - "Misfire → tune the description" → also feeds the fires / stays-quiet eval pairs (`00-SYNTHESIS.md` §7.2 item 4).

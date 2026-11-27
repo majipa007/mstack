@@ -4,7 +4,7 @@ name: Tickets
 cluster_no: 3
 members: ["[[mp-to-tickets]]", "[[ao-planning-and-task-breakdown]]", "[[ao-command-plan]]", "[[ps-playbook-multi-phase-plan]]", "[[mp-wayfinder]]", "[[ao-deprecation-and-migration]]", "[[ps-principle-migrate-callers-then-delete-legacy-apis]]"]
 base: "[[mp-to-tickets]]"
-target: ["[[mstack-tickets]]", "[[mstack-flow-multi-phase-plan]]"]
+target: ["[[mstack-task-list]]", "[[mstack-flow-multi-phase-plan]]"]
 tags: [cluster, cluster/tickets, phase/spec-planning]
 updated: 26/11/2026
 ---
@@ -46,32 +46,32 @@ Quotes:
 
 [[mp-to-tickets]]: expand-contract handling, a blocking-edge DAG that enables parallel agents, frontier vocabulary shared with [[mp-grilling]], and one-context-window sizing.
 
-Direct contradiction, file paths in tickets: Matt bans them, Osmani and pstack require them. Resolution: durable tickets name behaviour and modules (glossary terms from [[mstack-domain-model]]), not paths. A short-lived executor plan generated at [[mstack-implement]] time may list paths, because it is consumed within hours.
+Direct contradiction, file paths in tickets: Matt bans them, Osmani and pstack require them. Resolution: durable tickets name behaviour and modules (glossary terms from [[mstack-glossary]]), not paths. A short-lived executor plan generated at [[mstack-build]] time may list paths, because it is consumed within hours.
 
 ## Grafts
 
 | Element | Source | Lands in |
 |---|---|---|
-| "Never overwrite an incomplete plan", applied to the ticket store | [[ao-planning-and-task-breakdown]] | [[mstack-tickets]] safety rule |
-| Split tests: "and" in the title; cannot state acceptance in 3 or fewer bullets | [[ao-planning-and-task-breakdown]] | [[mstack-tickets]] sizing step |
-| Risk-first ordering ("High-risk tasks are early (fail fast)") and a checkpoint every 2-3 tickets | [[ao-planning-and-task-breakdown]] | [[mstack-tickets]] ordering step |
-| Per-ticket verification boxes: unit / live / perf; "Tests alone are not sufficient verification" | [[ps-playbook-multi-phase-plan]] | [[mstack-tickets]] ticket template |
-| Task-list-target abstraction (write to the project's designated tracker) so local markdown is the default target and GitHub Issues or Azure DevOps Boards are optional adapters, replacing Matt's hard dependency on his setup skill | [[ao-planning-and-task-breakdown]] | [[mstack-tickets]] output step; [[mstack-setup]] records the target |
+| "Never overwrite an incomplete plan", applied to the ticket store | [[ao-planning-and-task-breakdown]] | [[mstack-task-list]] safety rule |
+| Split tests: "and" in the title; cannot state acceptance in 3 or fewer bullets | [[ao-planning-and-task-breakdown]] | [[mstack-task-list]] sizing step |
+| Risk-first ordering ("High-risk tasks are early (fail fast)") and a checkpoint every 2-3 tickets | [[ao-planning-and-task-breakdown]] | [[mstack-task-list]] ordering step |
+| Per-ticket verification boxes: unit / live / perf; "Tests alone are not sufficient verification" | [[ps-playbook-multi-phase-plan]] | [[mstack-task-list]] ticket template |
+| Task-list-target abstraction (write to the project's designated tracker) so local markdown is the default target and GitHub Issues or Azure DevOps Boards are optional adapters, replacing Matt's hard dependency on his setup skill | [[ao-planning-and-task-breakdown]] | [[mstack-task-list]] output step; [[mstack-setup]] records the target |
 | Skip rule for 1-2 obvious files | [[ps-playbook-multi-phase-plan]] | [[mstack-start]] default (no tickets step) |
-| Wide-refactor references | [[ao-deprecation-and-migration]], [[ps-principle-migrate-callers-then-delete-legacy-apis]] | Linked from [[mstack-tickets]]; principle folds into [[mstack-principle-subtract-first]] |
+| Wide-refactor references | [[ao-deprecation-and-migration]], [[ps-principle-migrate-callers-then-delete-legacy-apis]] | Linked from [[mstack-task-list]]; principle folds into [[mstack-principle-subtract-first]] |
 | Multi-PR plan with per-PR boxes and "hand back and stop" | [[ps-playbook-multi-phase-plan]] | [[mstack-flow-multi-phase-plan]] |
 
 ## Rejected elements and why
 
 - File paths in durable tickets: stale within days (Matt's reason). Allowed only in the executor plan.
 - XS-XL size table as a required field: one-context-window sizing plus the two split tests already bound size.
-- Separate `/plan` command: [[mstack-tickets]] is the one entry point; [[mstack-start]] decides whether it runs.
+- Separate `/plan` command: [[mstack-task-list]] is the one entry point; [[mstack-start]] decides whether it runs.
 
 ## Converges into
 
-- [[mstack-tickets]] (L2, user-only): Matt base + grafts, writing local markdown issues (`.scratch/<feature>/issues/NN-slug.md`, blocking and parent-child edges as "Blocked by" lines or frontmatter) by default; external trackers only via an optional adapter set in [[mstack-setup]].
+- [[mstack-task-list]] (L2, user-only): Matt base + grafts, writing local markdown issues (`.scratch/<feature>/issues/NN-slug.md`, blocking and parent-child edges as "Blocked by" lines or frontmatter) by default; external trackers only via an optional adapter set in [[mstack-setup]].
 - [[mstack-flow-multi-phase-plan]] (L3 flow) for work that spans several PRs.
-- [[mp-wayfinder]] stays a separate optional command: [[mstack-wayfinder]].
+- [[mp-wayfinder]] stays a separate optional command: [[mstack-decision-map]].
 - Gap: no shared artefact contract between spec, tickets and implement across packs. Logged in [[Gaps]] (G7).
 
 Initiator role ([[mstack-start]]): supplies `- [ ] Break into tickets`. Draft default: on when the spec has more than one slice; off for 1-2 files. The initiator's own checklist is a lightweight cousin of this cluster: steps are tickets for the session, tickets are steps for the feature.

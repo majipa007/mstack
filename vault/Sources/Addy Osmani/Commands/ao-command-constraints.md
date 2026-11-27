@@ -10,7 +10,7 @@ phase: testing-verification
 invocation: user-only
 tier: must
 cluster: "[[Cluster - Definition of Done]]"
-converges_into: ["[[mstack-constraints]]", "[[mstack-review-diff]]"]
+converges_into: ["[[mstack-quality-bar]]", "[[mstack-review]]"]
 tags: [skill, command, pack/osmani, phase/testing-verification, tier/must]
 updated: 26/11/2026
 ---
@@ -52,13 +52,13 @@ Sub-commands: `check` (run and report), `guard` (lowered thresholds, skipped or 
 
 ## Convergence
 
-**Decision:** MUST, kept as user-only [[mstack-constraints]].
+**Decision:** MUST, kept as user-only [[mstack-quality-bar]].
 
 | Part | Goes to |
 |---|---|
-| Detect → ≤4 defaulted questions → `CONSTRAINTS.md` → install → place by cost → verify | [[mstack-constraints]] |
-| `guard` (five bar-lowering moves) | [[mstack-constraints]] and the Standards axis of [[mstack-review-diff]], run even when no `CONSTRAINTS.md` exists |
-| `ratchet` | [[mstack-constraints]]; principle in [[mstack-principle-encode-lessons-in-structure]] |
+| Detect → ≤4 defaulted questions → `CONSTRAINTS.md` → install → place by cost → verify | [[mstack-quality-bar]] |
+| `guard` (five bar-lowering moves) | [[mstack-quality-bar]] and the Standards axis of [[mstack-review]], run even when no `CONSTRAINTS.md` exists |
+| `ratchet` | [[mstack-quality-bar]]; principle in [[mstack-principle-encode-lessons-in-structure]] |
 | "Number without a tool is an aspiration" | [[mstack-ref-definition-of-done]] |
 | Package.json script names | Adapt per stack (underscore naming for InCorp_SG scripts) |
 

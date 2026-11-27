@@ -10,7 +10,7 @@ phase: review
 invocation: user-only
 tier: nice
 cluster: "[[Cluster - Code Review]]"
-converges_into: ["[[mstack-review-diff]]"]
+converges_into: ["[[mstack-review]]"]
 tags: [skill, command, pack/osmani, phase/review, tier/nice]
 updated: 26/11/2026
 ---
@@ -48,15 +48,15 @@ Only when the user types it (`disable-model-invocation: true`). It collides with
 
 ## Convergence
 
-**Decision:** command not kept; [[mstack-review-diff]] replaces it.
+**Decision:** command not kept; [[mstack-review]] replaces it.
 
 | Part | Goes to |
 |---|---|
-| Severity labels + file:line + fix per finding | [[mstack-review-diff]] output contract |
-| Correctness axis | Third sub-agent in [[mstack-review-diff]], grafted with pstack run-proof ([[ps-interrogate]]) |
-| Readability / architecture axes | Standards axis of [[mstack-review-diff]] (from [[mp-code-review]]) |
+| Severity labels + file:line + fix per finding | [[mstack-review]] output contract |
+| Correctness axis | Third sub-agent in [[mstack-review]], grafted with pstack run-proof ([[ps-interrogate]]) |
+| Readability / architecture axes | Standards axis of [[mstack-review]] (from [[mp-code-review]]) |
 | Security axis | [[mstack-ref-security]] pointer; trigger moment handled by built-in `security-review` ([[Delegated to Built-ins]]) |
-| Performance axis | Pointer to [[mstack-measure]] when a number is claimed |
+| Performance axis | Pointer to [[mstack-kpi]] when a number is claimed |
 | Name `/review` | [[Dropped]]: mstack uses `review-diff` to avoid built-in collision |
 
 **Initiator role:** "review" is a near-always-on checkbox in feature and bug-fix flows. The initiator can default it off only under a skip rule like `/ship`'s (≤2 files, <50 lines, no auth/payments/data/config).

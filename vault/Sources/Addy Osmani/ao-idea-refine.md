@@ -10,7 +10,7 @@ phase: ideation
 invocation: model
 tier: nice
 cluster: "[[Cluster - Grilling and Intent]]"
-converges_into: ["[[mstack-grilling]]", "[[Dropped]]"]
+converges_into: ["[[mstack-deep-dive]]", "[[Dropped]]"]
 tags: [skill, pack/osmani, phase/ideation, tier/nice]
 updated: 26/11/2026
 ---
@@ -54,8 +54,8 @@ Model-invoked from its description; trigger phrases "ideate", "refine this idea"
 **Decision:** graft the diverge half into grilling as a second mode; drop the rest. The synthesis does not tier it separately; this follows the shard merge plan (`research/osmani/01-define-plan.md`, "Merge": interview-me + idea-refine + grilling → one Define skill with two modes) and cluster 1 of `00-SYNTHESIS.md` §5.
 
 What goes where:
-- **Named-lens variations (Inversion, Simplification, 10x...), Not Doing list, Must/Should/Might assumption audit with a test each** → [[mstack-grilling]] "diverge on options" mode, emitted into the single intent artefact (Intent / Not doing / Assumptions to validate) that feeds [[mstack-spec]].
-- **Painkiller/vitamin and differentiation ranking** → [[mstack-grilling]] reference file, loaded only in diverge mode.
+- **Named-lens variations (Inversion, Simplification, 10x...), Not Doing list, Must/Should/Might assumption audit with a test each** → [[mstack-deep-dive]] "diverge on options" mode, emitted into the single intent artefact (Intent / Not doing / Assumptions to validate) that feeds [[mstack-requirements]].
+- **Painkiller/vitamin and differentiation ranking** → [[mstack-deep-dive]] reference file, loaded only in diverge mode.
 - **Dropped** ([[Dropped]]): `scripts/idea-refine.sh`, the Philosophy section, the separate `docs/ideas/` artefact, the `AskUserQuestion` dependency (Claude Code's own question UI is used by [[mstack-start]] instead).
 
 Pipeline role ([[mstack-start]]): an optional "explore options" checkbox the initiator offers (unchecked by default) on new-feature or new-product tasks; never on bug fixes.
@@ -65,4 +65,4 @@ Pipeline role ([[mstack-start]]): an optional "explore options" checkbox the ini
 - Same pack: [[ao-interview-me]] · [[ao-spec-driven-development]] · [[ao-planning-and-task-breakdown]] · [[ao-using-agent-skills]] · [[_Addy Osmani]]
 - Cluster: [[Cluster - Grilling and Intent]]
 - Same job elsewhere: [[mp-grilling]] · [[mp-wayfinder]] · [[mp-to-questionnaire]] · [[ps-sharpen]] · [[ps-reframe]] · [[ps-principle-exhaust-the-design-space]]
-- mstack: [[mstack-grilling]] · [[mstack-spec]] · [[mstack-start]]
+- mstack: [[mstack-deep-dive]] · [[mstack-requirements]] · [[mstack-start]]

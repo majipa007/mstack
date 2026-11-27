@@ -10,7 +10,7 @@ phase: ideation
 invocation: model
 tier: must
 cluster: "[[Cluster - Grilling and Intent]]"
-converges_into: ["[[mstack-grilling]]", "[[mstack-start]]"]
+converges_into: ["[[mstack-deep-dive]]", "[[mstack-start]]"]
 tags: [skill, pack/mattpocock, phase/ideation, tier/must]
 updated: 26/11/2026
 ---
@@ -56,12 +56,12 @@ Interviews the user about a plan, decision or idea until both sides share one un
 
 ## Convergence
 
-**Decision: MUST. Base of [[mstack-grilling]] (L1, model-invoked).** Synthesis §5 row 1 names MP `grilling` as the base for the Grilling and Intent cluster.
+**Decision: MUST. Base of [[mstack-deep-dive]] (L1, model-invoked).** Synthesis §5 row 1 names MP `grilling` as the base for the Grilling and Intent cluster.
 
 | Part | Goes into |
 |---|---|
-| Design tree, frontier rounds, recommended answer per question, yes-accepts wording, facts-vs-decisions split, non-blocking sub-agents, "done when the frontier is empty" | [[mstack-grilling]] body, nearly as-is |
-| Grafts from other packs: AO restate block with mandatory Out-of-scope line, fake-yes list, stop test; PS `sharpen` deepen round | [[mstack-grilling]] (see [[ao-interview-me]], [[ps-sharpen]]) |
+| Design tree, frontier rounds, recommended answer per question, yes-accepts wording, facts-vs-decisions split, non-blocking sub-agents, "done when the frontier is empty" | [[mstack-deep-dive]] body, nearly as-is |
+| Grafts from other packs: AO restate block with mandatory Out-of-scope line, fake-yes list, stop test; PS `sharpen` deepen round | [[mstack-deep-dive]] (see [[ao-interview-me]], [[ps-sharpen]]) |
 | Round format + "yes accepts the recommendation" | [[mstack-start]]: the pipeline proposal is one round. Each proposed step is a pre-ticked checkbox with a one-line reason; the user un-ticks or adds. Steps that depend on an earlier answer (for example "which bug class?") wait for a later round, same frontier rule |
 | Confirm-before-acting exit | [[mstack-start]] and [[mstack-always-on]] ("restate the goal before non-trivial work") |
 

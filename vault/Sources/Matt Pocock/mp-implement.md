@@ -10,7 +10,7 @@ phase: implementation
 invocation: user-only
 tier: nice
 cluster: "[[Cluster - Implementation]]"
-converges_into: ["[[mstack-implement]]", "[[mstack-flow-feature]]"]
+converges_into: ["[[mstack-build]]", "[[mstack-flow-feature]]"]
 tags: [skill, pack/mattpocock, phase/implementation, tier/nice]
 updated: 26/11/2026
 ---
@@ -50,13 +50,13 @@ User only. Frontmatter sets `disable-model-invocation: true` and `agents/openai.
 
 ## Convergence
 
-**Decision:** merge (graft). Not a base. Matt's implementation story is the weakest link in his chain (`00-SYNTHESIS.md` §2.1); [[mstack-implement]] takes its **contract** from Osmani `/build auto` and its **execution discipline** from pstack (`analysis/06` C4).
+**Decision:** merge (graft). Not a base. Matt's implementation story is the weakest link in his chain (`00-SYNTHESIS.md` §2.1); [[mstack-build]] takes its **contract** from Osmani `/build auto` and its **execution discipline** from pstack (`analysis/06` C4).
 
 What goes where:
-- **Cadence line** (typecheck + single test file often, full suite once) → [[mstack-implement]] single-ticket mode, and the "build" step of [[mstack-flow-feature]].
-- **Fetch ticket + state its title, ask if ambiguous** → [[mstack-implement]] step 1, with the task target being local markdown issues by default, or the optional tracker adapter set by [[mstack-setup]].
-- **TDD at pre-agreed seams** → [[mstack-implement]] calls [[mstack-tdd]]; seams come from the spec/ticket and are confirmed only when interactive.
-- **Fixes required in mstack:** commit per slice, then review the range with [[mstack-review-diff]]; fix review findings before the final commit; check against [[mstack-ref-definition-of-done]].
+- **Cadence line** (typecheck + single test file often, full suite once) → [[mstack-build]] single-ticket mode, and the "build" step of [[mstack-flow-feature]].
+- **Fetch ticket + state its title, ask if ambiguous** → [[mstack-build]] step 1, with the task target being local markdown issues by default, or the optional tracker adapter set by [[mstack-setup]].
+- **TDD at pre-agreed seams** → [[mstack-build]] calls [[mstack-test-first]]; seams come from the spec/ticket and are confirmed only when interactive.
+- **Fixes required in mstack:** commit per slice, then review the range with [[mstack-review]]; fix review findings before the final commit; check against [[mstack-ref-definition-of-done]].
 
 Pipeline role ([[mstack-start]]): for a "feature" or "small change" task the initiator proposes `implement (single-ticket)` as a checked step after spec/tickets; the user can untick spec/tickets for a 1-2 file change.
 
@@ -65,4 +65,4 @@ Pipeline role ([[mstack-start]]): for a "feature" or "small change" task the ini
 - Same pack: [[mp-implement-spec]] · [[mp-tdd]] · [[mp-code-review]] · [[mp-ask-matt]] · [[mp-to-tickets]] · [[mp-setup-matt-pocock-skills]] · [[_Matt Pocock]]
 - Cluster: [[Cluster - Implementation]]
 - Same job elsewhere: [[ao-incremental-implementation]] · [[ao-command-build]] · [[ps-playbook-feature]] · [[ps-principle-sequence-verifiable-units]] · [[ps-principle-build-the-lever]]
-- mstack: [[mstack-implement]] · [[mstack-flow-feature]] · [[mstack-ref-worker]] · [[mstack-ref-definition-of-done]]
+- mstack: [[mstack-build]] · [[mstack-flow-feature]] · [[mstack-ref-worker]] · [[mstack-ref-definition-of-done]]

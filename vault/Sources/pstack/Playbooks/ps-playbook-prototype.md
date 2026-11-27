@@ -10,7 +10,7 @@ phase: design
 invocation: by-reference
 tier: must
 cluster: "[[Cluster - Prototype]]"
-converges_into: ["[[mstack-prototype]]"]
+converges_into: ["[[mstack-proof-of-concept]]"]
 tags: [skill, playbook, pack/pstack, phase/design, tier/must]
 updated: 26/11/2026
 ---
@@ -52,7 +52,7 @@ Read by path from `/poteto-mode`, and by the non-negotiable "A fork you could se
 
 ## Convergence
 
-**Decision: MUST as a graft into [[mstack-prototype]]** (Matt `prototype` is the base, synthesis cluster 5).
+**Decision: MUST as a graft into [[mstack-proof-of-concept]]** (Matt `prototype` is the base, synthesis cluster 5).
 
 - Graft: "No decision means no prototype" gate, variant switcher, "observation is the test", unrequested variations.
 - Keep Matt's rules over pstack's where they differ: UI variants on the real route; behavioural probes may use a scratch dir; keep the pure logic module liftable.
@@ -62,13 +62,13 @@ Read by path from `/poteto-mode`, and by the non-negotiable "A fork you could se
 
 Initiator route: **design question / spike**. Cues: "which is better", "not sure how this should feel", "would X be fast enough", any fork settleable by running. Usually inserted as an optional step inside [[mstack-flow-feature]] rather than a flow of its own.
 
-- [x] Name the decision the prototype exists to make (none → route to feature) → [[mstack-prototype]]
-- [ ] Gather prior art / references when the space is open → [[mstack-source-check]]
-- [x] Build throwaway variants (UI on the real route, logic as a pure module) → [[mstack-prototype]]
-- [x] Put variants behind one labelled switcher → [[mstack-prototype]]
+- [x] Name the decision the prototype exists to make (none → route to feature) → [[mstack-proof-of-concept]]
+- [ ] Gather prior art / references when the space is open → [[mstack-check-docs]]
+- [x] Build throwaway variants (UI on the real route, logic as a pure module) → [[mstack-proof-of-concept]]
+- [x] Put variants behind one labelled switcher → [[mstack-proof-of-concept]]
 - [x] Observe: screenshots or logged timing/output → [[mstack-principle-prove-it-works]]
-- [x] Recommend with tradeoffs; say plainly it is throwaway → [[mstack-prototype]]
-- [ ] Record the decision as an ADR → [[mstack-domain-model]]
+- [x] Recommend with tradeoffs; say plainly it is throwaway → [[mstack-proof-of-concept]]
+- [ ] Record the decision as an ADR → [[mstack-glossary]]
 - [ ] Hand the chosen direction to the feature flow → [[mstack-flow-feature]]
 
 ## Related

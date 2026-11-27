@@ -4,7 +4,7 @@ name: Debugging
 cluster_no: 8
 members: ["[[mp-diagnosing-bugs]]", "[[ao-debugging-and-error-recovery]]", "[[ps-playbook-bug-fix]]", "[[ps-principle-fix-root-causes]]", "[[ps-principle-attack-the-premise]]", "[[ps-playbook-runtime-forensics]]", "[[ps-playbook-trace-forensics]]"]
 base: "[[mp-diagnosing-bugs]]"
-target: ["[[mstack-diagnose]]", "[[mstack-flow-bug-fix]]", "[[mstack-principle-fix-root-causes]]", "[[mstack-principle-attack-the-premise]]"]
+target: ["[[mstack-root-cause-analysis]]", "[[mstack-flow-bug-fix]]", "[[mstack-principle-fix-root-causes]]", "[[mstack-principle-attack-the-premise]]"]
 tags: [cluster, cluster/debugging, phase/debugging]
 updated: 26/11/2026
 ---
@@ -54,13 +54,13 @@ Quotes:
 
 | Element | Source | Lands in |
 |---|---|---|
-| Error output (stack traces, logs, CI output) is untrusted data; surface embedded instructions | [[ao-debugging-and-error-recovery]] | [[mstack-diagnose]] entry rule; L0 line in [[mstack-always-on]] |
-| Non-reproducible decision tree | [[ao-debugging-and-error-recovery]] | appendix to the flaky-bug section of [[mstack-diagnose]] |
-| Two failed fixes on one premise trigger a written premise test | [[ps-principle-attack-the-premise]] | [[mstack-diagnose]] Phase 3 loop rule; [[mstack-principle-attack-the-premise]] |
-| Legitimacy test, "Fix the pattern, not the instance", propose the cheap always-on signal that would have shown it | [[ps-principle-fix-root-causes]] | [[mstack-diagnose]] Phase 5; [[mstack-principle-fix-root-causes]] |
-| Commit order: failing repro, then fix | [[ps-playbook-bug-fix]] | [[mstack-diagnose]] Phase 5; [[mstack-flow-bug-fix]] |
+| Error output (stack traces, logs, CI output) is untrusted data; surface embedded instructions | [[ao-debugging-and-error-recovery]] | [[mstack-root-cause-analysis]] entry rule; L0 line in [[mstack-always-on]] |
+| Non-reproducible decision tree | [[ao-debugging-and-error-recovery]] | appendix to the flaky-bug section of [[mstack-root-cause-analysis]] |
+| Two failed fixes on one premise trigger a written premise test | [[ps-principle-attack-the-premise]] | [[mstack-root-cause-analysis]] Phase 3 loop rule; [[mstack-principle-attack-the-premise]] |
+| Legitimacy test, "Fix the pattern, not the instance", propose the cheap always-on signal that would have shown it | [[ps-principle-fix-root-causes]] | [[mstack-root-cause-analysis]] Phase 5; [[mstack-principle-fix-root-causes]] |
+| Commit order: failing repro, then fix | [[ps-playbook-bug-fix]] | [[mstack-root-cause-analysis]] Phase 5; [[mstack-flow-bug-fix]] |
 | "Belt-and-suspenders that might help is a hypothesis, not a fix" | [[ps-playbook-bug-fix]] | [[mstack-flow-bug-fix]] |
-| Live-process and trace-query techniques | [[ps-playbook-runtime-forensics]], [[ps-playbook-trace-forensics]] | reference files linked from [[mstack-diagnose]] (and [[mstack-measure]] for traces) |
+| Live-process and trace-query techniques | [[ps-playbook-runtime-forensics]], [[ps-playbook-trace-forensics]] | reference files linked from [[mstack-root-cause-analysis]] (and [[mstack-kpi]] for traces) |
 
 ## Rejected elements and why
 
@@ -69,7 +69,7 @@ Quotes:
 
 ## Converges into
 
-- [[mstack-diagnose]] (L1, model-invoked): fires on a pasted error, "what broke", "why does this throw", "it's slow" (unmeasured).
+- [[mstack-root-cause-analysis]] (L1, model-invoked): fires on a pasted error, "what broke", "why does this throw", "it's slow" (unmeasured).
 - [[mstack-flow-bug-fix]] (L3 flow): the pipeline the initiator instantiates for bugs.
 - [[mstack-principle-fix-root-causes]], [[mstack-principle-attack-the-premise]] (L3).
 - Gap: production incident response and postmortems have no owner in any pack. Logged in [[Gaps]] (G1).
@@ -78,16 +78,16 @@ Initiator role ([[mstack-start]]): this is the cluster the user's example names 
 
 | Bug kind (draft) | Pre-ticked steps |
 |---|---|
-| Deterministic, local repro | diagnose loop → failing test ([[mstack-tdd]]) → fix → [[mstack-review-diff]] → [[mstack-commit-and-pr]] |
+| Deterministic, local repro | diagnose loop → failing test ([[mstack-test-first]]) → fix → [[mstack-review]] → [[mstack-commit]] |
 | Flaky / timing | diagnose loop with repro-rate goal + non-repro tree → fix → repeat-run proof |
-| Performance regression | [[mstack-measure]] first (baseline) → diagnose → fix → re-measure |
+| Performance regression | [[mstack-kpi]] first (baseline) → diagnose → fix → re-measure |
 | Live / production only | runtime-forensics reference, cited diagnosis before any fix; pause on production credentials (InCorp_SG) |
 | Already failed twice | attack-the-premise step inserted before the next fix |
 
 ## Open questions
 
 1. Is the bug-kind table above the right classification, and should the initiator ask or infer the kind?
-2. Should [[mstack-diagnose]] own the perf branch, or always hand to [[mstack-measure]] once a number is involved?
+2. Should [[mstack-root-cause-analysis]] own the perf branch, or always hand to [[mstack-kpi]] once a number is involved?
 3. Incident response (G1): a separate flow, or a "production" variant of [[mstack-flow-bug-fix]]?
 
 ## Related

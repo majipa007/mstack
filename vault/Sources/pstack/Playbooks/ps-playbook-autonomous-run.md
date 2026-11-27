@@ -54,8 +54,8 @@ Read by path when `/poteto-mode` matches the task to "Autonomous run" in its pla
 
 **Decision: NICE, kept as L3 flow [[mstack-flow-autonomous-run]].**
 
-- Predicate-first, smallest-change, revert, never-relax → [[mstack-flow-autonomous-run]]; "never relax the predicate" also in [[mstack-constraints]].
-- Graft Osmani `/build auto` contract: hedged answers are not approval, never `git add -A`, stop at anything `git revert` cannot undo (via [[mstack-implement]]).
+- Predicate-first, smallest-change, revert, never-relax → [[mstack-flow-autonomous-run]]; "never relax the predicate" also in [[mstack-quality-bar]].
+- Graft Osmani `/build auto` contract: hedged answers are not approval, never `git add -A`, stop at anything `git revert` cannot undo (via [[mstack-build]]).
 - Pause list widened for InCorp_SG in [[mstack-always-on]]: production credentials, API keys, live firewall/network rules and PDPA items always stop the run for human review.
 - Decision trail → per-iteration row in a ledger file in the repo, next to the plan file.
 - Wake mechanism rewritten for Claude Code (`/loop`, background tasks); Cursor specifics dropped.
@@ -66,16 +66,16 @@ Initiator route: **autonomous / overnight run**. Cues: "keep going until", "goin
 
 - [x] Restate goal and write the exit predicate (checkable, not a duration) → [[mstack-always-on]]
 - [x] Confirm the pause list (irreversible + InCorp_SG items) → [[mstack-always-on]]
-- [x] Fresh worktree off trunk → [[mstack-implement]]
-- [ ] Spec at a known path, `Source spec:` stamp → [[mstack-spec]]
+- [x] Fresh worktree off trunk → [[mstack-build]]
+- [ ] Spec at a known path, `Source spec:` stamp → [[mstack-requirements]]
 - [x] Pick wake mechanism (event watcher or heartbeat) → [[mstack-flow-autonomous-run]]
-- [x] Loop: smallest change, verify against predicate, commit or revert → [[mstack-implement]] + [[mstack-principle-sequence-verifiable-units]]
+- [x] Loop: smallest change, verify against predicate, commit or revert → [[mstack-build]] + [[mstack-principle-sequence-verifiable-units]]
 - [x] Checkpoint row per iteration (what changed, did the predicate move) → [[mstack-flow-autonomous-run]]
 - [ ] Metric target: use the frozen-harness loop → [[mstack-flow-hillclimb]]
-- [ ] Parallel independent slices → [[mstack-swarm]]
+- [ ] Parallel independent slices → [[mstack-herd]]
 - [x] Verify final state on the real artefact → [[mstack-principle-prove-it-works]]
-- [x] Review the range → [[mstack-review-diff]]
-- [ ] PRs for landed work → [[mstack-commit-and-pr]]
+- [x] Review the range → [[mstack-review]]
+- [ ] PRs for landed work → [[mstack-commit]]
 - [ ] User needs to stop mid-run → [[mstack-flow-pause-safely]]
 
 ## Related

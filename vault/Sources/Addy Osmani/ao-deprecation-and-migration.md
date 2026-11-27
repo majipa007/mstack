@@ -9,7 +9,7 @@ lines: 252
 phase: shipping-ops
 invocation: model
 tier: nice
-converges_into: ["[[mstack-tickets]]", "[[mstack-principle-subtract-first]]", "[[mstack-ship]]"]
+converges_into: ["[[mstack-task-list]]", "[[mstack-principle-subtract-first]]", "[[mstack-release-check]]"]
 tags: [skill, pack/osmani, phase/shipping-ops, tier/nice]
 updated: 26/11/2026
 ---
@@ -56,10 +56,10 @@ Model-invoked. Fires on removing systems, APIs or features, migrating users, "mi
 **Decision:** keep as reference material, no standalone skill (`analysis/06` §5.4: "Reference from `to-tickets` (wide refactors) together with PS `migrate-callers-then-delete`"). No dedicated migration note exists in the draft target list, so the closest targets are used.
 
 What goes where:
-- **Expand/contract recipe, strangler and adapter patterns** → [[mstack-tickets]] wide-refactor / schema-change section (MP [[mp-to-tickets]] already orders expand-contract tickets); this is also where "fenced breakage only inside expand-contract" from [[mstack-implement]] is defined.
+- **Expand/contract recipe, strangler and adapter patterns** → [[mstack-task-list]] wide-refactor / schema-change section (MP [[mp-to-tickets]] already orders expand-contract tickets); this is also where "fenced breakage only inside expand-contract" from [[mstack-build]] is defined.
 - **Churn Rule + migrate callers then delete** → [[mstack-principle-subtract-first]] (merges pstack [[ps-principle-migrate-callers-then-delete-legacy-apis]]).
-- **Tested down path + "additive first, destructive last and alone"** → [[mstack-ship]] rollback-plan requirement for any deploy carrying a migration. Dropping a column or table in production is a data deletion and stays on the always-pause list in [[mstack-always-on]]; personal-data columns also trigger the PDPA retention flag.
-- **Deprecation decision questions and notice template** → optional appendix of [[mstack-tickets]]; if the user wants a separate `mstack-ref-migration` file, that is new authoring → [[Gaps]].
+- **Tested down path + "additive first, destructive last and alone"** → [[mstack-release-check]] rollback-plan requirement for any deploy carrying a migration. Dropping a column or table in production is a data deletion and stays on the always-pause list in [[mstack-always-on]]; personal-data columns also trigger the PDPA retention flag.
+- **Deprecation decision questions and notice template** → optional appendix of [[mstack-task-list]]; if the user wants a separate `mstack-ref-migration` file, that is new authoring → [[Gaps]].
 - **Zombie-code rule, "Celebrate"** → [[Dropped]].
 
 Pipeline role ([[mstack-start]]): a task classified "schema change" or "API removal" gets a pipeline with checked steps `expand → dual-write → backfill → switch reads → contract (separate deploy)`, each a separate local markdown ticket, with a human-pause before the contract step.
@@ -69,4 +69,4 @@ Pipeline role ([[mstack-start]]): a task classified "schema change" or "API remo
 - Same pack: [[ao-api-and-interface-design]] · [[ao-code-simplification]] · [[ao-incremental-implementation]] · [[ao-shipping-and-launch]] · [[_Addy Osmani]]
 - Cluster: none (single-pack domain skill); closest [[Cluster - Tickets]] and [[Cluster - Architecture]]
 - Same job elsewhere: [[mp-to-tickets]] · [[mp-codebase-design]] · [[ps-principle-migrate-callers-then-delete-legacy-apis]] · [[ps-playbook-refactoring]] · [[ps-principle-subtract-before-you-add]]
-- mstack: [[mstack-tickets]] · [[mstack-principle-subtract-first]] · [[mstack-ship]]
+- mstack: [[mstack-task-list]] · [[mstack-principle-subtract-first]] · [[mstack-release-check]]

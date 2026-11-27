@@ -10,7 +10,7 @@ phase: implementation
 invocation: user-only
 tier: must
 cluster: "[[Cluster - Implementation]]"
-converges_into: ["[[mstack-implement]]", "[[mstack-flow-autonomous-run]]", "[[mstack-start]]"]
+converges_into: ["[[mstack-build]]", "[[mstack-flow-autonomous-run]]", "[[mstack-start]]"]
 tags: [skill, command, pack/osmani, phase/implementation, tier/must]
 updated: 26/11/2026
 ---
@@ -56,14 +56,14 @@ Only when the user types `/build` or `/build auto` (`disable-model-invocation: t
 
 ## Convergence
 
-**Decision:** MUST. The command's **contract** becomes the safety layer of [[mstack-implement]] and [[mstack-flow-autonomous-run]]; pstack supplies the execution discipline (C4 in `analysis/06` §4).
+**Decision:** MUST. The command's **contract** becomes the safety layer of [[mstack-build]] and [[mstack-flow-autonomous-run]]; pstack supplies the execution discipline (C4 in `analysis/06` §4).
 
 | Part | Goes to |
 |---|---|
-| Single-task loop (RED → GREEN → suite → commit → mark done → stop) | [[mstack-implement]] one-ticket mode, with "mark done" = tick the step in the plan file |
-| Spec at a known path, `Source spec:` stamp, mismatch → stop | [[mstack-implement]] whole-spec mode and [[mstack-flow-autonomous-run]] |
+| Single-task loop (RED → GREEN → suite → commit → mark done → stop) | [[mstack-build]] one-ticket mode, with "mark done" = tick the step in the plan file |
+| Spec at a known path, `Source spec:` stamp, mismatch → stop | [[mstack-build]] whole-spec mode and [[mstack-flow-autonomous-run]] |
 | Clean-baseline porcelain check | [[mstack-flow-autonomous-run]] |
-| One commit per task, never `git add -A` | [[mstack-implement]], [[mstack-commit-and-pr]] |
+| One commit per task, never `git add -A` | [[mstack-build]], [[mstack-commit]] |
 | Stop list (irreversible, ambiguous, cannot pass) widened with the InCorp_SG list | [[mstack-always-on]] pause rule, [[mstack-ref-worker]] |
 | Hedged ≠ approved | [[mstack-start]]: a checkbox pipeline is confirmed only by an explicit yes or an edited list, never by "looks fine I guess" |
 

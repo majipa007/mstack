@@ -46,7 +46,7 @@ Note: pstack's leaf states this rule only in its description; the body has just 
 
 ## Used by
 
-[[mstack-retro]] (stage 2: enforce and prove) · [[mstack-constraints]] · optional retro step at the end of every flow · keeps [[mstack-always-on]] small by moving lessons out of L0.
+[[mstack-lessons]] (stage 2: enforce and prove) · [[mstack-quality-bar]] · optional retro step at the end of every flow · keeps [[mstack-always-on]] small by moving lessons out of L0.
 
 ## Related
 

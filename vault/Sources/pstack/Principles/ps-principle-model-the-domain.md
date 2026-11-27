@@ -10,7 +10,7 @@ phase: design
 invocation: by-reference
 tier: must
 cluster: "[[Cluster - Architecture]]"
-converges_into: ["[[mstack-principle-data-shape-and-boundaries]]", "[[mstack-domain-model]]"]
+converges_into: ["[[mstack-principle-data-shape-and-boundaries]]", "[[mstack-glossary]]"]
 tags: [skill, principle, pack/pstack, phase/design, tier/must]
 updated: 26/11/2026
 ---
@@ -52,11 +52,11 @@ Never from its description (`disable-model-invocation: true`). Architecture grou
 
 What goes where:
 - **Substitution catalogue, smell, anti-overuse clause** → lead section of [[mstack-principle-data-shape-and-boundaries]] (merged with foundational-thinking, type-system-discipline, boundary-discipline).
-- **Link to language** → [[mstack-domain-model]] points here: Matt `domain-modeling` covers names (glossary, ADRs); this principle covers data structures. They complement, not compete.
+- **Link to language** → [[mstack-glossary]] points here: Matt `domain-modeling` covers names (glossary, ADRs); this principle covers data structures. They complement, not compete.
 
 ## Related
 
 - Same pack: [[ps-principle-foundational-thinking]] · [[ps-principle-type-system-discipline]] · [[ps-principle-boundary-discipline]] · [[ps-statechart]] · [[ps-playbook-refactoring]] · [[ps-playbook-feature]] · [[_pstack]]
 - Cluster: [[Cluster - Architecture]]
 - Same job elsewhere: [[mp-domain-modeling]] · [[mp-codebase-design]] · [[ao-api-and-interface-design]]
-- mstack: [[mstack-principle-data-shape-and-boundaries]] · [[mstack-domain-model]]
+- mstack: [[mstack-principle-data-shape-and-boundaries]] · [[mstack-glossary]]

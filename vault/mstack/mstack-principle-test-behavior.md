@@ -45,7 +45,7 @@ TDD philosophy (MP integration-first vs AO pyramid) is open question Q6; the lea
 
 ## Used by
 
-[[mstack-tdd]] · [[mstack-review-diff]] (test quality) · [[mstack-flow-feature]] · [[mstack-flow-bug-fix]].
+[[mstack-test-first]] · [[mstack-review]] (test quality) · [[mstack-flow-feature]] · [[mstack-flow-bug-fix]].
 
 ## Related
 

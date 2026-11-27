@@ -60,4 +60,4 @@ What goes where:
 - Same pack: [[ps-principle-model-the-domain]] · [[ps-principle-type-system-discipline]] · [[ps-principle-boundary-discipline]] · [[ps-principle-separate-before-serializing-shared-state]] · [[ps-principle-experience-first]] · [[ps-playbook-refactoring]] · [[_pstack]]
 - Cluster: [[Cluster - Architecture]]
 - Same job elsewhere: [[mp-domain-modeling]] · [[mp-codebase-design]] · [[ao-api-and-interface-design]]
-- mstack: [[mstack-principle-data-shape-and-boundaries]] · [[mstack-principle-separate-before-serializing]] · [[mstack-principle-sequence-verifiable-units]] · [[mstack-domain-model]]
+- mstack: [[mstack-principle-data-shape-and-boundaries]] · [[mstack-principle-separate-before-serializing]] · [[mstack-principle-sequence-verifiable-units]] · [[mstack-glossary]]

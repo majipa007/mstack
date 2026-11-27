@@ -10,7 +10,7 @@ phase: writing
 invocation: by-reference
 tier: nice
 cluster: "[[Cluster - Writing]]"
-converges_into: ["[[mstack-writing-for-agents]]"]
+converges_into: ["[[mstack-write-for-ai]]"]
 tags: [skill, playbook, pack/pstack, phase/writing, tier/nice]
 updated: 26/11/2026
 ---
@@ -52,7 +52,7 @@ Style rules: delete when in doubt, tell it to do the thing, explain only confusi
 
 ## Convergence
 
-**Decision: NICE, grafted into [[mstack-writing-for-agents]]** (Matt `writing-for-agents` is the base, synthesis cluster 11).
+**Decision: NICE, grafted into [[mstack-write-for-ai]]** (Matt `writing-for-agents` is the base, synthesis cluster 11).
 
 - Graft: "Keep only prose that changes a decision", "delegate by path, don't restate", validate frontmatter and links.
 - Add from Osmani: the description template ("even when ... pasted inline") and a fires / stays-quiet eval pair per model-invoked skill (synthesis §7.2).
@@ -62,13 +62,13 @@ Style rules: delete when in doubt, tell it to do the thing, explain only confusi
 
 Initiator route: **write or edit a skill / CLAUDE.md**. Cues: editing `SKILL.md`, `AGENTS.md`, `CLAUDE.md`. Writing to global `~/.claude/CLAUDE.md` or settings is a human-review item.
 
-- [x] Restate what decision the skill should change and who invokes it (model vs user-only) → [[mstack-writing-for-agents]]
-- [x] Draft with the positive, delete prose that changes no decision → [[mstack-writing-for-agents]]
-- [x] Validate frontmatter keys, referenced files, links → [[mstack-writing-for-agents]]
-- [ ] Model-invoked: write fires / stays-quiet eval pair and run it → [[mstack-writing-for-agents]]
-- [ ] Structural change: test cases → [[mstack-tdd]]
+- [x] Restate what decision the skill should change and who invokes it (model vs user-only) → [[mstack-write-for-ai]]
+- [x] Draft with the positive, delete prose that changes no decision → [[mstack-write-for-ai]]
+- [x] Validate frontmatter keys, referenced files, links → [[mstack-write-for-ai]]
+- [ ] Model-invoked: write fires / stays-quiet eval pair and run it → [[mstack-write-for-ai]]
+- [ ] Structural change: test cases → [[mstack-test-first]]
 - [ ] Touches global CLAUDE.md or settings: stop for human review → [[mstack-always-on]]
-- [x] Commit and PR → [[mstack-commit-and-pr]]
+- [x] Commit and PR → [[mstack-commit]]
 
 ## Related
 

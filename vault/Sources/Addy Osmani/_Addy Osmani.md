@@ -90,7 +90,7 @@ Other hooks (read only, not run):
 
 | Hook | What it does | mstack |
 |---|---|---|
-| `sdd-cache-pre.sh` / `sdd-cache-post.sh` | Revalidating WebFetch cache; blocks a fetch only on HTTP 304, "No TTL: if validators don't catch a change, nothing will" (`hooks/sdd-cache-pre.sh:9`; design in `hooks/SDD-CACHE.md`) | Optional companion to [[mstack-source-check]]; not built by default |
+| `sdd-cache-pre.sh` / `sdd-cache-post.sh` | Revalidating WebFetch cache; blocks a fetch only on HTTP 304, "No TTL: if validators don't catch a change, nothing will" (`hooks/sdd-cache-pre.sh:9`; design in `hooks/SDD-CACHE.md`) | Optional companion to [[mstack-check-docs]]; not built by default |
 | `simplify-ignore.sh` (464 lines) | Hides marked blocks by rewriting source files on disk during the session | [[Dropped]]: fragile, rewrites files mid-session |
 
 ## 5. Evals and the description-clause finding
@@ -118,7 +118,7 @@ Example of the shipped clause (`skills/code-review-and-quality/SKILL.md:3`):
 
 > Use when asked to review a diff or a pull request, even when the diff is pasted inline and the review looks quick to do from reading it.
 
-**mstack:** MUST. Every L1 description follows the template in `00-SYNTHESIS.md` §7.2: "<what it does>. Use when <the moment>, even when <the thing> is pasted inline and <the answer> looks obvious. The skill <does X first>, never <the shortcut> alone." Authoring rule lives in [[mstack-writing-for-agents]]. Each L1 skill gets a fires / stays-quiet pair re-measured on the user's CLI (2.1.332) with built-ins present. Osmani's numbers are dated to ≤2.1.319 and must not be inherited.
+**mstack:** MUST. Every L1 description follows the template in `00-SYNTHESIS.md` §7.2: "<what it does>. Use when <the moment>, even when <the thing> is pasted inline and <the answer> looks obvious. The skill <does X first>, never <the shortcut> alone." Authoring rule lives in [[mstack-write-for-ai]]. Each L1 skill gets a fires / stays-quiet pair re-measured on the user's CLI (2.1.332) with built-ins present. Osmani's numbers are dated to ≤2.1.319 and must not be inherited.
 
 Also worth keeping: pressure cases (time, authority, sunk cost) and review precision evals that expect "zero confirmed new defects without inventing a blocker". The rejection ledger `evals/skill-impact.md` is currently empty.
 
@@ -154,7 +154,7 @@ One portable `skills/` core plus thin host adapters: "Host-specific paths are na
 
 - Vendor runtime fields (`model`, `context: fork`, `disallowed-tools`) must not sit in top-level SKILL.md frontmatter (`docs/advanced-per-agent-configuration.md`).
 - Built-in name collision: "Where a built-in command has the same name, as `/review` does, use the namespaced form: `/agent-skills:review`" (`README.md:39`).
-- **mstack:** Claude Code first, one adapter. Three dialects and five manifests → [[Dropped]]. Lesson kept: avoid built-in names (`review-diff`, `mstack-ship`).
+- **mstack:** Claude Code first, one adapter. Three dialects and five manifests → [[Dropped]]. Lesson kept: avoid built-in names (`review-diff`, `mstack-release-check`).
 
 ## 8. Personas and orchestration (summary)
 
@@ -174,42 +174,42 @@ Tier, phase and target columns mirror each note's frontmatter (regenerated durin
 
 | Note | Phase | Lines | Tier | Converges into |
 |---|---|---|---|---|
-| [[ao-accessibility-engineering]] | domain-specific | 133 | nice | [[mstack-ship]], [[mstack-principle-prove-it-works]] |
-| [[ao-api-and-interface-design]] | design | 369 | nice | [[mstack-domain-model]], [[mstack-ref-idempotency]], [[mstack-principle-data-shape-and-boundaries]] |
+| [[ao-accessibility-engineering]] | domain-specific | 133 | nice | [[mstack-release-check]], [[mstack-principle-prove-it-works]] |
+| [[ao-api-and-interface-design]] | design | 369 | nice | [[mstack-glossary]], [[mstack-ref-idempotency]], [[mstack-principle-data-shape-and-boundaries]] |
 | [[ao-browser-testing-with-devtools]] | domain-specific | 319 | nice | [[mstack-always-on]], [[mstack-flow-visual-parity]], [[mstack-principle-prove-it-works]] |
-| [[ao-ci-cd-and-automation]] | shipping-ops | 395 | drop | [[mstack-ship]], [[Dropped]] |
-| [[ao-code-review-and-quality]] | review | 402 | nice | [[mstack-review-diff]], [[mstack-principle-minimize-reader-load]] |
+| [[ao-ci-cd-and-automation]] | shipping-ops | 395 | drop | [[mstack-release-check]], [[Dropped]] |
+| [[ao-code-review-and-quality]] | review | 402 | nice | [[mstack-review]], [[mstack-principle-minimize-reader-load]] |
 | [[ao-code-simplification]] | review | 331 | drop | [[Delegated to Built-ins]], [[mstack-principle-subtract-first]], [[mstack-principle-minimize-reader-load]] |
-| [[ao-constraint-driven-development]] | testing-verification | 319 | must | [[mstack-constraints]], [[mstack-review-diff]], [[mstack-flow-autonomous-run]], [[mstack-retro]] |
+| [[ao-constraint-driven-development]] | testing-verification | 319 | must | [[mstack-quality-bar]], [[mstack-review]], [[mstack-flow-autonomous-run]], [[mstack-lessons]] |
 | [[ao-context-engineering]] | meta-routing | 353 | nice | [[mstack-handoff]], [[mstack-setup]], [[mstack-always-on]], [[mstack-start]] |
-| [[ao-debugging-and-error-recovery]] | debugging | 300 | nice | [[mstack-diagnose]], [[mstack-flow-bug-fix]], [[mstack-always-on]], [[mstack-principle-fix-root-causes]] |
-| [[ao-deprecation-and-migration]] | shipping-ops | 252 | nice | [[mstack-tickets]], [[mstack-principle-subtract-first]], [[mstack-ship]] |
-| [[ao-documentation-and-adrs]] | writing | 320 | nice | [[mstack-domain-model]], [[mstack-unslop]], [[mstack-writing-for-agents]], [[mstack-ship]], [[Gaps]] |
-| [[ao-doubt-driven-development]] | review | 245 | must | [[mstack-review-diff]], [[mstack-ref-orchestration]], [[mstack-flow-autonomous-run]] |
-| [[ao-frontend-ui-engineering]] | domain-specific | 346 | nice | [[mstack-prototype]], [[mstack-flow-visual-parity]], [[Gaps]] |
-| [[ao-git-workflow-and-versioning]] | shipping-ops | 355 | nice | [[mstack-commit-and-pr]], [[mstack-ship]], [[mstack-implement]], [[mstack-flow-pause-safely]], [[mstack-ref-orchestration]] |
-| [[ao-idea-refine]] | ideation | 195 | nice | [[mstack-grilling]], [[Dropped]] |
-| [[ao-incremental-implementation]] | implementation | 249 | nice | [[mstack-implement]], [[mstack-flow-feature]], [[mstack-always-on]], [[mstack-principle-sequence-verifiable-units]], [[mstack-principle-subtract-first]], [[mstack-ref-definition-of-done]] |
-| [[ao-interview-me]] | ideation | 235 | nice | [[mstack-grilling]], [[mstack-start]], [[mstack-always-on]] |
-| [[ao-observability-and-instrumentation]] | shipping-ops | 238 | nice | [[mstack-ship]] |
-| [[ao-performance-optimization]] | testing-verification | 267 | nice | [[mstack-measure]], [[mstack-flow-hillclimb]] |
-| [[ao-planning-and-task-breakdown]] | spec-planning | 259 | nice | [[mstack-tickets]], [[mstack-ref-definition-of-done]] |
+| [[ao-debugging-and-error-recovery]] | debugging | 300 | nice | [[mstack-root-cause-analysis]], [[mstack-flow-bug-fix]], [[mstack-always-on]], [[mstack-principle-fix-root-causes]] |
+| [[ao-deprecation-and-migration]] | shipping-ops | 252 | nice | [[mstack-task-list]], [[mstack-principle-subtract-first]], [[mstack-release-check]] |
+| [[ao-documentation-and-adrs]] | writing | 320 | nice | [[mstack-glossary]], [[mstack-humanize]], [[mstack-write-for-ai]], [[mstack-release-check]], [[Gaps]] |
+| [[ao-doubt-driven-development]] | review | 245 | must | [[mstack-review]], [[mstack-ref-orchestration]], [[mstack-flow-autonomous-run]] |
+| [[ao-frontend-ui-engineering]] | domain-specific | 346 | nice | [[mstack-proof-of-concept]], [[mstack-flow-visual-parity]], [[Gaps]] |
+| [[ao-git-workflow-and-versioning]] | shipping-ops | 355 | nice | [[mstack-commit]], [[mstack-release-check]], [[mstack-build]], [[mstack-flow-pause-safely]], [[mstack-ref-orchestration]] |
+| [[ao-idea-refine]] | ideation | 195 | nice | [[mstack-deep-dive]], [[Dropped]] |
+| [[ao-incremental-implementation]] | implementation | 249 | nice | [[mstack-build]], [[mstack-flow-feature]], [[mstack-always-on]], [[mstack-principle-sequence-verifiable-units]], [[mstack-principle-subtract-first]], [[mstack-ref-definition-of-done]] |
+| [[ao-interview-me]] | ideation | 235 | nice | [[mstack-deep-dive]], [[mstack-start]], [[mstack-always-on]] |
+| [[ao-observability-and-instrumentation]] | shipping-ops | 238 | nice | [[mstack-release-check]] |
+| [[ao-performance-optimization]] | testing-verification | 267 | nice | [[mstack-kpi]], [[mstack-flow-hillclimb]] |
+| [[ao-planning-and-task-breakdown]] | spec-planning | 259 | nice | [[mstack-task-list]], [[mstack-ref-definition-of-done]] |
 | [[ao-security-and-hardening]] | review | 216 | must | [[mstack-ref-security]], [[Delegated to Built-ins]] |
-| [[ao-shipping-and-launch]] | shipping-ops | 336 | nice | [[mstack-ship]] |
-| [[ao-source-driven-development]] | implementation | 217 | must | [[mstack-source-check]], [[mstack-always-on]], [[mstack-commit-and-pr]] |
-| [[ao-spec-driven-development]] | spec-planning | 307 | nice | [[mstack-spec]], [[mstack-tickets]], [[mstack-flow-multi-phase-plan]] |
-| [[ao-test-driven-development]] | testing-verification | 400 | must | [[mstack-tdd]], [[mstack-flow-bug-fix]], [[mstack-principle-test-behavior]], [[mstack-always-on]] |
+| [[ao-shipping-and-launch]] | shipping-ops | 336 | nice | [[mstack-release-check]] |
+| [[ao-source-driven-development]] | implementation | 217 | must | [[mstack-check-docs]], [[mstack-always-on]], [[mstack-commit]] |
+| [[ao-spec-driven-development]] | spec-planning | 307 | nice | [[mstack-requirements]], [[mstack-task-list]], [[mstack-flow-multi-phase-plan]] |
+| [[ao-test-driven-development]] | testing-verification | 400 | must | [[mstack-test-first]], [[mstack-flow-bug-fix]], [[mstack-principle-test-behavior]], [[mstack-always-on]] |
 | [[ao-using-agent-skills]] | meta-routing | 194 | nice | [[mstack-always-on]], [[mstack-start]], [[mstack-ref-definition-of-done]] |
 
 ### Agent personas (5) — `Agents/`
 
 | Note | Phase | Lines | Tier | Converges into |
 |---|---|---|---|---|
-| [[ao-agent-accessibility-auditor]] | domain-specific | 135 | nice | [[mstack-ship]], [[mstack-principle-prove-it-works]] |
-| [[ao-agent-code-reviewer]] | review | 102 | drop | [[mstack-review-diff]], [[Dropped]] |
-| [[ao-agent-security-auditor]] | review | 112 | nice | [[mstack-ship]], [[mstack-ref-security]], [[Delegated to Built-ins]] |
-| [[ao-agent-test-engineer]] | testing-verification | 95 | nice | [[mstack-tdd]], [[mstack-ship]] |
-| [[ao-agent-web-performance-auditor]] | testing-verification | 184 | nice | [[mstack-measure]], [[mstack-principle-explain-the-number]] |
+| [[ao-agent-accessibility-auditor]] | domain-specific | 135 | nice | [[mstack-release-check]], [[mstack-principle-prove-it-works]] |
+| [[ao-agent-code-reviewer]] | review | 102 | drop | [[mstack-review]], [[Dropped]] |
+| [[ao-agent-security-auditor]] | review | 112 | nice | [[mstack-release-check]], [[mstack-ref-security]], [[Delegated to Built-ins]] |
+| [[ao-agent-test-engineer]] | testing-verification | 95 | nice | [[mstack-test-first]], [[mstack-release-check]] |
+| [[ao-agent-web-performance-auditor]] | testing-verification | 184 | nice | [[mstack-kpi]], [[mstack-principle-explain-the-number]] |
 
 ### Slash commands (10) — `Commands/`
 
@@ -217,16 +217,16 @@ All are `disable-model-invocation: true`, shipped in three dialects (`.claude/co
 
 | Note | Phase | Lines | Tier | Cluster | Converges into |
 |---|---|---|---|---|---|
-| [[ao-command-spec]] | spec-planning | 22 | nice | [[Cluster - Spec]] | [[mstack-spec]], [[mstack-flow-feature]] |
-| [[ao-command-plan]] | spec-planning | 19 | nice | [[Cluster - Tickets]] | [[mstack-tickets]] |
-| [[ao-command-build]] | implementation | 45 | must | [[Cluster - Implementation]] | [[mstack-implement]], [[mstack-flow-autonomous-run]], [[mstack-start]] |
-| [[ao-command-test]] | testing-verification | 20 | nice | [[Cluster - TDD]] | [[mstack-tdd]], [[mstack-flow-bug-fix]] |
-| [[ao-command-review]] | review | 17 | nice | [[Cluster - Code Review]] | [[mstack-review-diff]] |
+| [[ao-command-spec]] | spec-planning | 22 | nice | [[Cluster - Spec]] | [[mstack-requirements]], [[mstack-flow-feature]] |
+| [[ao-command-plan]] | spec-planning | 19 | nice | [[Cluster - Tickets]] | [[mstack-task-list]] |
+| [[ao-command-build]] | implementation | 45 | must | [[Cluster - Implementation]] | [[mstack-build]], [[mstack-flow-autonomous-run]], [[mstack-start]] |
+| [[ao-command-test]] | testing-verification | 20 | nice | [[Cluster - TDD]] | [[mstack-test-first]], [[mstack-flow-bug-fix]] |
+| [[ao-command-review]] | review | 17 | nice | [[Cluster - Code Review]] | [[mstack-review]] |
 | [[ao-command-code-simplify]] | review | 23 | drop | [[Cluster - Simplification]] | [[Delegated to Built-ins]] |
-| [[ao-command-constraints]] | testing-verification | 33 | must | [[Cluster - Definition of Done]] | [[mstack-constraints]], [[mstack-review-diff]] |
-| [[ao-command-ship]] | shipping-ops | 73 | must | [[Cluster - Definition of Done]] | [[mstack-ship]], [[mstack-ref-orchestration]] |
-| [[ao-command-webperf]] | domain-specific | 33 | nice | [[Cluster - Performance]] | [[mstack-measure]], [[mstack-principle-explain-the-number]], [[Dropped]] |
-| [[ao-command-a11y]] | domain-specific | 32 | nice | — | [[Dropped]], [[mstack-ship]], [[mstack-principle-prove-it-works]] |
+| [[ao-command-constraints]] | testing-verification | 33 | must | [[Cluster - Definition of Done]] | [[mstack-quality-bar]], [[mstack-review]] |
+| [[ao-command-ship]] | shipping-ops | 73 | must | [[Cluster - Definition of Done]] | [[mstack-release-check]], [[mstack-ref-orchestration]] |
+| [[ao-command-webperf]] | domain-specific | 33 | nice | [[Cluster - Performance]] | [[mstack-kpi]], [[mstack-principle-explain-the-number]], [[Dropped]] |
+| [[ao-command-a11y]] | domain-specific | 32 | nice | — | [[Dropped]], [[mstack-release-check]], [[mstack-principle-prove-it-works]] |
 
 ### References (7) — `References/`
 
@@ -235,20 +235,20 @@ All are `disable-model-invocation: true`, shipped in three dialects (`.claude/co
 | [[ao-ref-definition-of-done]] | 67 | must | [[mstack-ref-definition-of-done]] |
 | [[ao-ref-orchestration-patterns]] | 370 | must | [[mstack-ref-orchestration]], [[mstack-start]] |
 | [[ao-ref-security-checklist]] | 250 | must | [[mstack-ref-security]] |
-| [[ao-ref-testing-patterns]] | 236 | nice | [[mstack-tdd]], [[mstack-principle-test-behavior]] |
-| [[ao-ref-performance-checklist]] | 239 | nice | [[mstack-measure]] |
-| [[ao-ref-observability-checklist]] | 92 | nice | [[mstack-ship]] |
-| [[ao-ref-accessibility-checklist]] | 160 | nice | [[mstack-ship]] |
+| [[ao-ref-testing-patterns]] | 236 | nice | [[mstack-test-first]], [[mstack-principle-test-behavior]] |
+| [[ao-ref-performance-checklist]] | 239 | nice | [[mstack-kpi]] |
+| [[ao-ref-observability-checklist]] | 92 | nice | [[mstack-release-check]] |
+| [[ao-ref-accessibility-checklist]] | 160 | nice | [[mstack-release-check]] |
 
 ### Pack infrastructure (no separate note)
 
 | Item | Decision |
 |---|---|
-| Description clause + fires / stays-quiet evals | MUST → [[mstack-writing-for-agents]] authoring rule + mstack `evals/plugin/` |
+| Description clause + fires / stays-quiet evals | MUST → [[mstack-write-for-ai]] authoring rule + mstack `evals/plugin/` |
 | Anti-rationalization / Red Flags / Verification tail | NICE, selectively: keep only checkable rows |
 | Session-start router hook | [[Dropped]] |
 | `simplify-ignore` hook | [[Dropped]] |
-| `sdd-cache` hooks | Optional with [[mstack-source-check]] |
+| `sdd-cache` hooks | Optional with [[mstack-check-docs]] |
 | AGENTS.md "MUST / even 1% chance" | [[Dropped]] |
 | Three command dialects, five manifests | [[Dropped]] |
 | Skill linter (allowed keys, positive trigger) | NICE → mstack `scripts/check_skills.mjs` |

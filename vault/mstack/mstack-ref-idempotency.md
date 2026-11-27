@@ -52,7 +52,7 @@ Live network changes (NSG, firewall, route tables) stay on the human-review list
 
 ## Used by
 
-[[mstack-implement]] (scripts, migrations) · [[mstack-ship]] (deploy and rollback) · [[mstack-domain-model]] (API design) · [[mstack-flow-autonomous-run]] (resume after crash) · [[mstack-flow-pause-safely]] · data-corruption route in [[mstack-flow-bug-fix]] · [[Gaps]] G2.
+[[mstack-build]] (scripts, migrations) · [[mstack-release-check]] (deploy and rollback) · [[mstack-glossary]] (API design) · [[mstack-flow-autonomous-run]] (resume after crash) · [[mstack-flow-pause-safely]] · data-corruption route in [[mstack-flow-bug-fix]] · [[Gaps]] G2.
 
 ## Related
 

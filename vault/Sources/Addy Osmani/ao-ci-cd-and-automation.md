@@ -9,7 +9,7 @@ lines: 395
 phase: shipping-ops
 invocation: model
 tier: drop
-converges_into: ["[[mstack-ship]]", "[[Dropped]]"]
+converges_into: ["[[mstack-release-check]]", "[[Dropped]]"]
 tags: [skill, pack/osmani, phase/shipping-ops, tier/drop]
 updated: 26/11/2026
 ---
@@ -52,19 +52,19 @@ Model-invoked: "Use when setting up or modifying build and deployment pipelines.
 
 ## Convergence
 
-**Decision: DROP as a skill; fold its few good rules into [[mstack-ship]] as a reference.** Low uniqueness; the base model writes competent GitHub Actions.
+**Decision: DROP as a skill; fold its few good rules into [[mstack-release-check]] as a reference.** Low uniqueness; the base model writes competent GitHub Actions.
 
 | Part | Goes into |
 |---|---|
-| No skipped gates; fix the code, not the test | [[mstack-ship]] + reinforces [[mstack-constraints]] (bar-lowering moves) |
+| No skipped gates; fix the code, not the test | [[mstack-release-check]] + reinforces [[mstack-quality-bar]] (bar-lowering moves) |
 | No production secrets in CI; env-passed inputs | [[mstack-ref-security]] CI section |
-| Feed CI failures back to the agent (automate with `gh run view --log-failed`) | [[mstack-ship]] post-push loop |
+| Feed CI failures back to the agent (automate with `gh run view --log-failed`) | [[mstack-release-check]] post-push loop |
 | Templates, Build Cop, Dependabot YAML, rollout percentages | [[Dropped]] |
 | Azure DevOps Pipelines, Bicep/Terraform, OIDC / workload identity federation, pinned actions | [[Gaps]] (G2, new authoring; prefer IaC per InCorp_SG) |
 
 Any change to live pipelines, service connections or CI secrets touches production credentials: human review before execution.
 
-**Initiator step:** none on its own. [[mstack-start]] surfaces "watch CI and feed failures back" as a checkbox inside [[mstack-ship]].
+**Initiator step:** none on its own. [[mstack-start]] surfaces "watch CI and feed failures back" as a checkbox inside [[mstack-release-check]].
 
 ## Related
 

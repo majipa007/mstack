@@ -9,7 +9,7 @@ lines: 32
 phase: domain-specific
 invocation: user-only
 tier: nice
-converges_into: ["[[Dropped]]", "[[mstack-ship]]", "[[mstack-principle-prove-it-works]]"]
+converges_into: ["[[Dropped]]", "[[mstack-release-check]]", "[[mstack-principle-prove-it-works]]"]
 tags: [skill, command, pack/osmani, phase/domain-specific, tier/nice]
 updated: 26/11/2026
 ---
@@ -50,7 +50,7 @@ Only when the user types `/a11y` (`disable-model-invocation: true`).
 |---|---|
 | Command, persona, axe-core / pa11y workflow | [[Dropped]] (parked) |
 | "Never report a manual check as verified unless performed" | Already covered by [[mstack-principle-prove-it-works]] |
-| Accessibility line in the ship merge | [[mstack-ship]] (one checklist pointer, only for web projects) |
+| Accessibility line in the ship merge | [[mstack-release-check]] (one checklist pointer, only for web projects) |
 
 **Initiator role:** none by default. If the web bundle is adopted, a "UI change" task type gets an optional "a11y audit" checkbox, default off.
 

@@ -10,7 +10,7 @@ phase: debugging
 invocation: by-reference
 tier: must
 cluster: "[[Cluster - Debugging]]"
-converges_into: ["[[mstack-flow-bug-fix]]", "[[mstack-diagnose]]"]
+converges_into: ["[[mstack-flow-bug-fix]]", "[[mstack-root-cause-analysis]]"]
 tags: [skill, playbook, pack/pstack, phase/debugging, tier/must]
 updated: 26/11/2026
 ---
@@ -56,12 +56,12 @@ Reply contract: broken, root cause, fix, verification, failing-then-passing outp
 
 ## Convergence
 
-**Decision: MUST, becomes [[mstack-flow-bug-fix]]; discipline grafted into [[mstack-diagnose]].**
+**Decision: MUST, becomes [[mstack-flow-bug-fix]]; discipline grafted into [[mstack-root-cause-analysis]].**
 
-- Steps 1-2 (reproduce yourself, binary-search, confirm mechanism) graft onto Matt's `diagnosing-bugs` loop-first gate inside [[mstack-diagnose]]. Matt stays the base because his Phase 1 completion criterion is checkable.
+- Steps 1-2 (reproduce yourself, binary-search, confirm mechanism) graft onto Matt's `diagnosing-bugs` loop-first gate inside [[mstack-root-cause-analysis]]. Matt stays the base because his Phase 1 completion criterion is checkable.
 - "Belt-and-suspenders is a hypothesis" and "revert what it motivated" go into [[mstack-principle-fix-root-causes]].
-- Step 5 commit order goes into [[mstack-tdd]] (failing test first) and [[mstack-principle-sequence-verifiable-units]].
-- Step 6 becomes the terminal [[mstack-commit-and-pr]] step.
+- Step 5 commit order goes into [[mstack-test-first]] (failing test first) and [[mstack-principle-sequence-verifiable-units]].
+- Step 6 becomes the terminal [[mstack-commit]] step.
 - Reply contract is kept verbatim in shape for the flow file.
 - Dropped: model slug, Cursor `/loop`, mandatory delegation (made optional in the flow).
 
@@ -70,19 +70,19 @@ Reply contract: broken, root cause, fix, verification, failing-then-passing outp
 Initiator route: **bug fix**. Cues: pasted error or stack trace, "X is broken", "why does this throw", regression after a change. Sub-routes the initiator can propose: *regression* (add history step), *flaky* (add repeat-run step), *perf* (hand to [[ps-playbook-perf-issue]] path), *prod incident* (flag [[Gaps]] G1).
 
 - [x] Restate the symptom and the smallest fix that would meet it → [[mstack-always-on]]
-- [x] Reproduce on the real surface with one red-capable command → [[mstack-diagnose]]
-- [ ] Regression history (git log / PR archaeology) for "it used to work" → [[mstack-diagnose]]
-- [x] Binary-search hypotheses with runtime evidence, confirm the mechanism → [[mstack-diagnose]]
+- [x] Reproduce on the real surface with one red-capable command → [[mstack-root-cause-analysis]]
+- [ ] Regression history (git log / PR archaeology) for "it used to work" → [[mstack-root-cause-analysis]]
+- [x] Binary-search hypotheses with runtime evidence, confirm the mechanism → [[mstack-root-cause-analysis]]
 - [ ] Two failed fixes on one premise: test the premise → [[mstack-principle-attack-the-premise]]
-- [ ] Fix crosses a function boundary: settle the shape first → [[mstack-domain-model]]
-- [x] Write the failing test, commit it before the fix → [[mstack-tdd]]
+- [ ] Fix crosses a function boundary: settle the shape first → [[mstack-glossary]]
+- [x] Write the failing test, commit it before the fix → [[mstack-test-first]]
 - [x] Smallest fix the evidence justifies; revert anything a refuted hypothesis motivated → [[mstack-principle-fix-root-causes]]
 - [x] Verify on the same surface (original repro now passes) → [[mstack-principle-prove-it-works]]
 - [ ] Delegate the fix to a fresh subagent with the worker contract → [[mstack-ref-worker]]
-- [ ] Contested fix: run-proof adversarial review → [[mstack-interrogate]]
-- [x] Review the diff → [[mstack-review-diff]]
-- [x] Commit and PR body (failing-then-passing output in Verification) → [[mstack-commit-and-pr]]
-- [ ] Recurring bug class: turn into a guard → [[mstack-retro]]
+- [ ] Contested fix: run-proof adversarial review → [[mstack-stress-test]]
+- [x] Review the diff → [[mstack-review]]
+- [x] Commit and PR body (failing-then-passing output in Verification) → [[mstack-commit]]
+- [ ] Recurring bug class: turn into a guard → [[mstack-lessons]]
 
 ## Related
 

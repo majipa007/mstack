@@ -9,7 +9,7 @@ lines: 41
 phase: testing-verification
 invocation: user-only
 tier: nice
-converges_into: ["[[mstack-swarm]]"]
+converges_into: ["[[mstack-herd]]"]
 tags: [skill, pack/pstack, phase/testing-verification, tier/nice]
 updated: 26/11/2026
 ---
@@ -52,11 +52,11 @@ User-only: `/swarm`, "swarm this". Routed by [[ps-poteto-mode]].
 
 ## Convergence
 
-**Decision: NICE. Keep as user-only [[mstack-swarm]].**
+**Decision: NICE. Keep as user-only [[mstack-herd]].**
 
 Why: `00-SYNTHESIS.md` §4.2 lists swarm as NICE (strong but costly). It stays user-only because fan-out spends real tokens (§8.4 lists it as "`/swarm` (PS, costly fan-out)"; `pstack/01-workflow-thinking-skills.md` recommends "user-only triggers for costly fan-out").
 
-What goes into [[mstack-swarm]]:
+What goes into [[mstack-herd]]:
 
 - Four-phase shape, race rule declared before spawn, `PASS / ISSUES / BLOCKED`, "a gap does not count as a pass", one consolidated report.
 - Cloud isolation becomes Claude Code `isolation: "worktree"`; model slug lookup becomes the "pick effort by job" line in [[mstack-ref-orchestration]].

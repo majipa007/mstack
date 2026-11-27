@@ -18,7 +18,7 @@ updated: 26/11/2026
 ## How it is reached
 
 - The **trigger moment** belongs to the built-in `security-review` skill ([[Delegated to Built-ins]]). mstack does not ship a competing description.
-- [[mstack-review-diff]] and [[mstack-ship]] read this file whenever a diff touches auth, input handling, secrets, data storage, IaC or network config.
+- [[mstack-review]] and [[mstack-release-check]] read this file whenever a diff touches auth, input handling, secrets, data storage, IaC or network config.
 - Flows add it as a conditional step (security route in [[mstack-flow-bug-fix]]; ship-readiness in [[mstack-ref-definition-of-done]]).
 
 ## Base (from Osmani, summarised)
@@ -56,7 +56,7 @@ az role assignment list --assignee <principal_id> --all --query "[].{role:roleDe
 |---|---|
 | [[ao-security-and-hardening]] (base) | Process, boundaries, hardening controls, rationalizations |
 | [[ao-ref-security-checklist]] | Checklist, OWASP quick references |
-| [[ao-agent-security-auditor]] | Leaf reviewer persona used in the [[mstack-ship]] fan-out |
+| [[ao-agent-security-auditor]] | Leaf reviewer persona used in the [[mstack-release-check]] fan-out |
 
 Gap: Osmani has 0 Azure/Entra content and names only GDPR/CCPA (analysis/06 §5.4); the overlay is new authoring, see [[Gaps]] G2 and G5.
 

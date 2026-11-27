@@ -85,12 +85,12 @@ mattpocock         pstack (discipline)     pstack        osmani              pst
 
 | Phase | mstack targets | Cluster notes |
 |---|---|---|
-| DEFINE | [[mstack-grilling]], [[mstack-grill-docs]], [[mstack-sharpen]], [[mstack-spec]], [[mstack-tickets]], [[mstack-wayfinder]], [[mstack-constraints]], [[mstack-domain-model]], [[mstack-prototype]], [[mstack-arena]] | [[Cluster - Grilling and Intent]], [[Cluster - Spec]], [[Cluster - Tickets]], [[Cluster - Architecture]], [[Cluster - Prototype]] |
-| BUILD | [[mstack-implement]], [[mstack-figure-it-out]], [[mstack-swarm]], [[mstack-source-check]], [[mstack-diagnose]], [[mstack-flow-feature]], [[mstack-flow-bug-fix]], [[mstack-flow-autonomous-run]], [[mstack-flow-multi-phase-plan]] | [[Cluster - Implementation]], [[Cluster - Debugging]], [[Cluster - Research]] |
-| PROVE | [[mstack-tdd]], [[mstack-measure]], [[mstack-flow-hillclimb]], [[mstack-flow-visual-parity]], [[mstack-ref-definition-of-done]], [[mstack-principle-prove-it-works]] | [[Cluster - TDD]], [[Cluster - Performance]], [[Cluster - Definition of Done]] |
-| GATE / SHIP | [[mstack-review-diff]], [[mstack-interrogate]], [[mstack-blast-radius]], [[mstack-ship]], [[mstack-commit-and-pr]], [[mstack-ref-security]] | [[Cluster - Code Review]], [[Cluster - Simplification]], [[Cluster - PR and Commit]] |
-| LEARN | [[mstack-retro]], [[mstack-handoff]], [[mstack-recall]], [[mstack-flow-pause-safely]] | [[Cluster - Retro]], [[Cluster - Handoff and Resume]], [[Cluster - Teach]] |
-| Cross-cutting | [[mstack-always-on]], [[mstack-start]], [[mstack-writing-for-agents]], [[mstack-unslop]], [[mstack-setup]] | [[Cluster - Routing]], [[Cluster - Writing]] |
+| DEFINE | [[mstack-deep-dive]], [[mstack-grill-docs]], [[mstack-improve-prompt]], [[mstack-requirements]], [[mstack-task-list]], [[mstack-decision-map]], [[mstack-quality-bar]], [[mstack-glossary]], [[mstack-proof-of-concept]], [[mstack-compare-options]] | [[Cluster - Grilling and Intent]], [[Cluster - Spec]], [[Cluster - Tickets]], [[Cluster - Architecture]], [[Cluster - Prototype]] |
+| BUILD | [[mstack-build]], [[mstack-figure-it-out]], [[mstack-herd]], [[mstack-check-docs]], [[mstack-root-cause-analysis]], [[mstack-flow-feature]], [[mstack-flow-bug-fix]], [[mstack-flow-autonomous-run]], [[mstack-flow-multi-phase-plan]] | [[Cluster - Implementation]], [[Cluster - Debugging]], [[Cluster - Research]] |
+| PROVE | [[mstack-test-first]], [[mstack-kpi]], [[mstack-flow-hillclimb]], [[mstack-flow-visual-parity]], [[mstack-ref-definition-of-done]], [[mstack-principle-prove-it-works]] | [[Cluster - TDD]], [[Cluster - Performance]], [[Cluster - Definition of Done]] |
+| GATE / SHIP | [[mstack-review]], [[mstack-stress-test]], [[mstack-impact-check]], [[mstack-release-check]], [[mstack-commit]], [[mstack-ref-security]] | [[Cluster - Code Review]], [[Cluster - Simplification]], [[Cluster - PR and Commit]] |
+| LEARN | [[mstack-lessons]], [[mstack-handoff]], [[mstack-catch-up]], [[mstack-flow-pause-safely]] | [[Cluster - Retro]], [[Cluster - Handoff and Resume]], [[Cluster - Teach]] |
+| Cross-cutting | [[mstack-always-on]], [[mstack-start]], [[mstack-write-for-ai]], [[mstack-humanize]], [[mstack-setup]] | [[Cluster - Routing]], [[Cluster - Writing]] |
 
 For an initiator, this model is the backbone of every pipeline: most flows run DEFINE → BUILD → PROVE → GATE/SHIP → LEARN, and what changes per task type is which steps inside each phase are ticked.
 

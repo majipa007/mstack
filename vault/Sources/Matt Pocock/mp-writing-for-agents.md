@@ -10,7 +10,7 @@ phase: meta-routing
 invocation: model
 tier: must
 cluster: "[[Cluster - Writing]]"
-converges_into: ["[[mstack-writing-for-agents]]", "[[mstack-start]]"]
+converges_into: ["[[mstack-write-for-ai]]", "[[mstack-start]]"]
 tags: [skill, pack/mattpocock, phase/meta-routing, tier/must]
 updated: 26/11/2026
 ---
@@ -56,11 +56,11 @@ Reference concepts, applied while writing:
 
 ## Convergence
 
-**Decision: MUST. Base of [[mstack-writing-for-agents]] (L1).** Tier note: synthesis §4.1 lists it NICE, but §8.3 and analysis/06 put it in the L1 lineup (borderline per Q3). This note follows §8.3.
+**Decision: MUST. Base of [[mstack-write-for-ai]] (L1).** Tier note: synthesis §4.1 lists it NICE, but §8.3 and analysis/06 put it in the L1 lineup (borderline per Q3). This note follows §8.3.
 
 | Part | Goes into |
 |---|---|
-| Whole body (pointers, two loads, hierarchy, completion criteria, leading words, positive prompting, pruning) | [[mstack-writing-for-agents]], plus a short lint checklist and one before/after example (new) |
+| Whole body (pointers, two loads, hierarchy, completion criteria, leading words, positive prompting, pruning) | [[mstack-write-for-ai]], plus a short lint checklist and one before/after example (new) |
 | Invocation test and alias pattern | mstack authoring rules; also the lint in mstack `scripts/check_skills.mjs` |
 | Router-skill limit: a user-only router can hint but never fire user-only skills | [[mstack-start]] design constraint. The initiator proposes a pipeline; steps that are L2 user-only skills either run by reading their `SKILL.md` by path (the [[mp-chief-of-staff]] "Procedures" workaround) or are handed back as "type `/mstack:x`". Flows themselves live as plain L3 files ([[mstack-flow-feature]], [[mstack-flow-bug-fix]]) so the initiator can read and edit them |
 | Completion criteria rule | Every [[mstack-start]] pipeline step carries a "Done when" line |

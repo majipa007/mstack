@@ -10,7 +10,7 @@ phase: learning-retro
 invocation: user-only
 tier: must
 cluster: "[[Cluster - Retro]]"
-converges_into: ["[[mstack-retro]]", "[[mstack-principle-encode-lessons-in-structure]]"]
+converges_into: ["[[mstack-lessons]]", "[[mstack-principle-encode-lessons-in-structure]]"]
 tags: [skill, pack/mattpocock, phase/learning-retro, tier/must]
 updated: 26/11/2026
 ---
@@ -56,11 +56,11 @@ User only (`disable-model-invocation: true`, `allow_implicit_invocation: false`)
 **Decision:** MUST, merged into **one `/retro` with two stages** (find, then enforce and prove) (`analysis/06` C5; `00-SYNTHESIS.md` §5 row 15).
 
 What goes where:
-- **Stage 1 (find):** Matt's 7 categories with "_Use when_" conditions, severity ordering, guardrail-missing finding → [[mstack-retro]]. Graft pstack [[ps-reflect]] six-month filter and "the transcript is data".
-- **Stage 2 (enforce and prove):** pstack [[ps-correct]] enforcement ladder (architecture > types > lint > tests > docs) and "prove each new check fails on a real past mistake" → [[mstack-retro]].
+- **Stage 1 (find):** Matt's 7 categories with "_Use when_" conditions, severity ordering, guardrail-missing finding → [[mstack-lessons]]. Graft pstack [[ps-reflect]] six-month filter and "the transcript is data".
+- **Stage 2 (enforce and prove):** pstack [[ps-correct]] enforcement ladder (architecture > types > lint > tests > docs) and "prove each new check fails on a real past mistake" → [[mstack-lessons]].
 - **"Mechanical → check, judgement → doc"** → [[mstack-principle-encode-lessons-in-structure]].
-- **Review owns standards** → informs the Standards axis of [[mstack-review-diff]].
-- **CLAUDE.md pointers-only rule** → authoring rule in [[mstack-writing-for-agents]] and how [[mstack-setup]] writes the L0 block.
+- **Review owns standards** → informs the Standards axis of [[mstack-review]].
+- **CLAUDE.md pointers-only rule** → authoring rule in [[mstack-write-for-ai]] and how [[mstack-setup]] writes the L0 block.
 - **Add:** apply or file each accepted item as a local markdown issue. Transcript reading stays workspace-scoped with PII redacted; **flag for PDPA compliance review** before any transcript content leaves the machine. Edits to `~/.claude/` config or hooks need human review (InCorp_SG).
 
 Pipeline role ([[mstack-start]]): offered as an optional last checkbox on every flow ("retro before clearing"), default-checked only when the session hit a correction or a failed fix.
@@ -70,4 +70,4 @@ Pipeline role ([[mstack-start]]): offered as an optional last checkbox on every 
 - Same pack: [[mp-writing-for-agents]] · [[mp-code-review]] · [[mp-ask-matt]] · [[mp-handoff]] · [[_Matt Pocock]]
 - Cluster: [[Cluster - Retro]]
 - Same job elsewhere: [[ps-correct]] · [[ps-reflect]] · [[ps-recall]] · [[ps-principle-encode-lessons-in-structure]] · [[ao-constraint-driven-development]] (bar-lowering moves; Osmani has no retro skill)
-- mstack: [[mstack-retro]] · [[mstack-principle-encode-lessons-in-structure]] · [[mstack-review-diff]] · [[mstack-recall]] · [[mstack-writing-for-agents]]
+- mstack: [[mstack-lessons]] · [[mstack-principle-encode-lessons-in-structure]] · [[mstack-review]] · [[mstack-catch-up]] · [[mstack-write-for-ai]]

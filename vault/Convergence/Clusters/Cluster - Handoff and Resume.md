@@ -4,7 +4,7 @@ name: Handoff and Resume
 cluster_no: 14
 members: ["[[mp-handoff]]", "[[mp-claude-handoff]]", "[[mp-ask-matt]]", "[[ao-context-engineering]]", "[[ps-playbook-pause-safely]]", "[[ps-playbook-session-pickup]]", "[[ps-recall]]", "[[ps-principle-guard-the-context-window]]"]
 base: "[[mp-handoff]]"
-target: ["[[mstack-handoff]]", "[[mstack-flow-pause-safely]]", "[[mstack-recall]]", "[[mstack-start]]"]
+target: ["[[mstack-handoff]]", "[[mstack-flow-pause-safely]]", "[[mstack-catch-up]]", "[[mstack-start]]"]
 tags: [cluster, cluster/handoff-and-resume, phase/learning-retro]
 updated: 26/11/2026
 ---
@@ -55,7 +55,7 @@ Quotes:
 | `--bg` option: write, then launch a named background session | [[mp-claude-handoff]] | [[mstack-handoff]] |
 | Resume: reconstruct state from git, name the resume point, re-check outcome on the real artefact | [[ps-playbook-session-pickup]] | [[mstack-handoff]] resume mode |
 | Conditional re-verify (replaces pstack's flat "do not re-run") and "do not infer approval from a previous conversation" | [[ao-context-engineering]] | [[mstack-handoff]] resume mode |
-| Status tags (`[merged #N]`, `[in flight <branch>]`, `[planned, not started]`) and "Null results are findings" | [[ps-recall]] | [[mstack-recall]] |
+| Status tags (`[merged #N]`, `[in flight <branch>]`, `[planned, not started]`) and "Null results are findings" | [[ps-recall]] | [[mstack-catch-up]] |
 | Phase-boundary tree (continue → clear → handoff → subagent → compact) | [[mp-ask-matt]] | [[mstack-start]] (asked at each flow checkpoint) |
 | Bulk to subagents, summaries in main thread | [[ps-principle-guard-the-context-window]] | [[mstack-ref-orchestration]] |
 
@@ -69,7 +69,7 @@ Quotes:
 
 - [[mstack-handoff]] (L2): write side + resume side + `--bg`.
 - [[mstack-flow-pause-safely]] (L3 flow): the explicit-pause recipe the initiator can append to any flow.
-- [[mstack-recall]] (L2): **PDPA flag.** It reads chat history that may hold customer personal data. Keep it workspace-scoped, redact PII with placeholders ([Customer Name], [NRIC]), and get compliance review before any transcript content leaves the machine.
+- [[mstack-catch-up]] (L2): **PDPA flag.** It reads chat history that may hold customer personal data. Keep it workspace-scoped, redact PII with placeholders ([Customer Name], [NRIC]), and get compliance review before any transcript content leaves the machine.
 - [[mstack-start]]: owns the phase-boundary decision.
 
 Initiator role ([[mstack-start]]): every confirmed pipeline gets checkpoint rows such as `- [ ] Boundary: continue / clear / handoff / subagent / compact`, and the plan itself (the ticked checklist, stored in the markdown plan file, draft `.mstack/plan.md`) is what a resumed session reads first. That makes the checklist the durable resume artefact G7 asks for.

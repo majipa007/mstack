@@ -10,7 +10,7 @@ phase: design
 invocation: user-only
 tier: nice
 cluster: "[[Cluster - Architecture]]"
-converges_into: ["[[mstack-domain-model]]", "[[mstack-principle-data-shape-and-boundaries]]"]
+converges_into: ["[[mstack-glossary]]", "[[mstack-principle-data-shape-and-boundaries]]"]
 tags: [skill, pack/pstack, phase/design, tier/nice]
 updated: 26/11/2026
 ---
@@ -50,15 +50,15 @@ User-only: `/architect`, "architect this", "design this". Routed by [[ps-poteto-
 
 ## Convergence
 
-**Decision: NICE as a graft, not a standalone skill. Folds into [[mstack-domain-model]].**
+**Decision: NICE as a graft, not a standalone skill. Folds into [[mstack-glossary]].**
 
-Why: `00-SYNTHESIS.md` §5 row 4 makes MP `codebase-design` the base for Architecture and grafts "PS `architect` 3 tie-breakers". [[mstack-domain-model]] carries codebase-design and AO api-design as reference files (§8.3).
+Why: `00-SYNTHESIS.md` §5 row 4 makes MP `codebase-design` the base for Architecture and grafts "PS `architect` 3 tie-breakers". [[mstack-glossary]] carries codebase-design and AO api-design as reference files (§8.3).
 
 What goes where:
 
-- Two shapes minimum + the three tie-breakers → [[mstack-domain-model]] design reference, next to Matt's deletion test and "two adapters means a real one".
+- Two shapes minimum + the three tie-breakers → [[mstack-glossary]] design reference, next to Matt's deletion test and "two adapters means a real one".
 - "Name the data shape first" and one owner per state → [[mstack-principle-data-shape-and-boundaries]].
-- "Large or contested → arena" → [[mstack-domain-model]] points to [[mstack-arena]]; [[mstack-flow-feature]] lists a design step the initiator can toggle.
+- "Large or contested → arena" → [[mstack-glossary]] points to [[mstack-compare-options]]; [[mstack-flow-feature]] lists a design step the initiator can toggle.
 - "Redesign instead of patching if workarounds repeat" → [[mstack-principle-attack-the-premise]] note as a related trigger.
 
 ## Related

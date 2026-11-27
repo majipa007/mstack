@@ -44,7 +44,7 @@ Steering handle: **"explain the number"** (or "why not double?").
 
 ## Used by
 
-[[mstack-measure]] (L1 skill body) · [[mstack-flow-hillclimb]] · [[mstack-flow-bug-fix]] (performance route) · [[mstack-commit-and-pr]] (cite the measurement).
+[[mstack-kpi]] (L1 skill body) · [[mstack-flow-hillclimb]] · [[mstack-flow-bug-fix]] (performance route) · [[mstack-commit]] (cite the measurement).
 
 ## Related
 

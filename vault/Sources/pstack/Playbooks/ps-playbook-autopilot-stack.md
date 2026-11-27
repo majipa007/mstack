@@ -48,8 +48,8 @@ Read by path from `/poteto-mode` when the operator wants an autopilot run withou
 
 **Decision: DROP as written ([[Dropped]]).** Salvaged ideas:
 
-- Stop at verified, hand to the user → default behaviour of [[mstack-ship]] (merge is always user-confirmed under InCorp_SG).
-- Patch-id verdict reuse on restack → [[mstack-ship]].
+- Stop at verified, hand to the user → default behaviour of [[mstack-release-check]] (merge is always user-confirmed under InCorp_SG).
+- Patch-id verdict reuse on restack → [[mstack-release-check]].
 - "Every loop tick re-reads the rule file" → [[mstack-flow-autonomous-run]] (re-read the flow file each wake).
 
 ## As an mstack flow
@@ -57,9 +57,9 @@ Read by path from `/poteto-mode` when the operator wants an autopilot run withou
 **Not offered by the initiator.** The stop-at-verified behaviour is already the mstack default for any multi-PR run:
 
 - [ ] Run each ticket to a verified, green PR → [[mstack-flow-feature]]
-- [ ] Stack only where a PR builds on another → [[mstack-commit-and-pr]]
-- [ ] Restack: keep verdicts only where patch-id is unchanged → [[mstack-ship]]
-- [ ] Hand the verified set to the user; no merge → [[mstack-ship]]
+- [ ] Stack only where a PR builds on another → [[mstack-commit]]
+- [ ] Restack: keep verdicts only where patch-id is unchanged → [[mstack-release-check]]
+- [ ] Hand the verified set to the user; no merge → [[mstack-release-check]]
 
 ## Related
 

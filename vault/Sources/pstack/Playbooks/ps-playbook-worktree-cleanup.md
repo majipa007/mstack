@@ -54,7 +54,7 @@ Read by path when `/poteto-mode` matches the task to "Worktree cleanup" in its p
 **Decision: DROP ([[Dropped]])**: macOS simulator and Cursor cache steps are explicitly dropped in synthesis §4.2; the rest is housekeeping, not engineering workflow.
 
 - "Tool output is advice, not permission" is already covered by [[mstack-always-on]] (pause for data deletion).
-- If worktree sprawl becomes a problem under [[mstack-swarm]] / [[mstack-arena]], a cleanup step can be added to those skills; note in [[Gaps]] only if it recurs.
+- If worktree sprawl becomes a problem under [[mstack-herd]] / [[mstack-compare-options]], a cleanup step can be added to those skills; note in [[Gaps]] only if it recurs.
 - Any deletion step remains a user-confirmed, irreversible action.
 
 ## As an mstack flow

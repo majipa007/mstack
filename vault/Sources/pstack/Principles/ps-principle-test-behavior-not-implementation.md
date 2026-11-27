@@ -10,7 +10,7 @@ phase: testing-verification
 invocation: by-reference
 tier: must
 cluster: "[[Cluster - TDD]]"
-converges_into: ["[[mstack-principle-test-behavior]]", "[[mstack-tdd]]", "[[mstack-always-on]]"]
+converges_into: ["[[mstack-principle-test-behavior]]", "[[mstack-test-first]]", "[[mstack-always-on]]"]
 tags: [skill, principle, pack/pstack, phase/testing-verification, tier/must]
 updated: 26/11/2026
 ---
@@ -54,13 +54,13 @@ Never from its description (`disable-model-invocation: true`). Verification grou
 
 What goes where:
 - **Full rule** → [[mstack-principle-test-behavior]] (L3; common ground with Matt `tdd/mocking.md` and Osmani testing patterns).
-- **Two-imagined-edits gate** → [[mstack-tdd]] step before green is accepted (`00-SYNTHESIS.md` §5 row 7, with "Prefer no new test over a bad test").
+- **Two-imagined-edits gate** → [[mstack-test-first]] step before green is accepted (`00-SYNTHESIS.md` §5 row 7, with "Prefer no new test over a bad test").
 - **L0 line** → [[mstack-always-on]]: "Tests assert observable behaviour; expected values come from the requirement, not the code under test."
-- Mutation-probe idea also feeds the Correctness axis of [[mstack-review-diff]].
+- Mutation-probe idea also feeds the Correctness axis of [[mstack-review]].
 
 ## Related
 
 - Same pack: [[ps-tdd]] · [[ps-principle-prove-it-works]] · [[ps-principle-migrate-callers-then-delete-legacy-apis]] · [[ps-poteto-mode]] · [[_pstack]]
 - Cluster: [[Cluster - TDD]]
 - Same job elsewhere: [[mp-tdd]] · [[ao-test-driven-development]] · [[ao-ref-testing-patterns]]
-- mstack: [[mstack-principle-test-behavior]] · [[mstack-tdd]] · [[mstack-always-on]] · [[mstack-review-diff]]
+- mstack: [[mstack-principle-test-behavior]] · [[mstack-test-first]] · [[mstack-always-on]] · [[mstack-review]]

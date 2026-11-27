@@ -92,7 +92,7 @@ pstack is the closest ancestor of [[mstack-start]]: it already classifies the ta
 | User must type `/poteto-mode` | Every task goes through the initiator (front door plus an L0 pointer in [[mstack-always-on]]) |
 | 22 fixed playbooks, matched silently | Classify task type and sub-type (e.g. bug: regression vs perf vs flaky) and pick a **flow** template ([[mstack-flow-bug-fix]], [[mstack-flow-feature]], ...) |
 | Steps copied verbatim into the todo list | Steps proposed as **checkboxes**; the user adds, removes or reorders before work starts |
-| No planning phase | Planning steps ([[mstack-grilling]], [[mstack-spec]], [[mstack-tickets]]) are optional checkboxes, asked during planning, never during execution |
+| No planning phase | Planning steps ([[mstack-deep-dive]], [[mstack-requirements]], [[mstack-task-list]]) are optional checkboxes, asked during planning, never during execution |
 | Routing pitfall: "don't enumerate skills in your prompt" | Same rule: the user edits the plan, not skill names |
 
 Open design questions live in [[mstack-start]] and [[Gaps]].
@@ -116,7 +116,7 @@ Why it exists: "The operator's rules live in skills that only load from a slash 
 | Agent | Lines | Role | Tier | Converges into |
 |---|---|---|---|---|
 | [[ps-agent-poteto-agent]] | 10 | Delegate wrapper that force-reads the hub | drop | [[Dropped]]; idea kept in [[mstack-ref-worker]] |
-| [[ps-agent-comment-sicko]] | 32 | Comment-killing reviewer (README says "read-only"; it deletes comments, never app code), spawned by [[ps-no-comments]] | drop | [[Dropped]]; keep list as optional rule in [[mstack-review-diff]] |
+| [[ps-agent-comment-sicko]] | 32 | Comment-killing reviewer (README says "read-only"; it deletes comments, never app code), spawned by [[ps-no-comments]] | drop | [[Dropped]]; keep list as optional rule in [[mstack-review]] |
 
 ## Model setup
 
@@ -139,7 +139,7 @@ Why it exists: "The operator's rules live in skills that only load from a slash 
 - Dormant by design: "they do not appear as slash skills." (`automations/benny/README.md:5`). Setup starts from `FOR_AGENTS.md`.
 - Strong ideas: fail closed everywhere ("Prefer no ticket over a guessed or duplicate ticket"), coordinator-only side effects, compensating actions, marker protocol between automations, "The exact discriminating symptom must appear twice through real UI interaction."
 - **PDPA flag (InCorp_SG):** these automations read Slack reports and attachments that can contain customer personal data and copy them into a tracker. Any port needs compliance review for retention, cross-border transfer and third-party sharing before use.
-- **Convergence:** DROP as-is (Cursor + Slack only, work in progress, about 12 required config choices). Repro rigour ideas feed [[mstack-flow-bug-fix]] and [[mstack-diagnose]]; the ops-automation gap (incident response) is in [[Gaps]]. Per-skill notes: [[ps-setup-benny]], [[ps-triage-issue-reports]], [[ps-reproduce-and-fix-issues]].
+- **Convergence:** DROP as-is (Cursor + Slack only, work in progress, about 12 required config choices). Repro rigour ideas feed [[mstack-flow-bug-fix]] and [[mstack-root-cause-analysis]]; the ops-automation gap (incident response) is in [[Gaps]]. Per-skill notes: [[ps-setup-benny]], [[ps-triage-issue-reports]], [[ps-reproduce-and-fix-issues]].
 
 ## Guide (`docs/guide/`)
 
@@ -157,9 +157,9 @@ The hub calls tools from another plugin: `/deslop`, `control-ui` and `control-cl
 | Tiny flows with "**You own X.**", numbered steps, **Reply:** contract | `mstack-flow-*` notes |
 | Lazy principle index + "name the principle and the decision it changed" | [[mstack-always-on]] + L3 principles |
 | `worker.md` delegate contract | [[mstack-ref-worker]] |
-| Proof-by-run review, evidence ladder | [[mstack-interrogate]], [[mstack-blast-radius]], [[mstack-review-diff]] |
-| Measured-number discipline | [[mstack-measure]], [[mstack-flow-hillclimb]] |
-| Correction → structure ladder | [[mstack-retro]] |
+| Proof-by-run review, evidence ladder | [[mstack-stress-test]], [[mstack-impact-check]], [[mstack-review]] |
+| Measured-number discipline | [[mstack-kpi]], [[mstack-flow-hillclimb]] |
+| Correction → structure ladder | [[mstack-lessons]] |
 | Verification as infrastructure (generate a verify skill) | [[mstack-setup]] |
 
 | Change | Why |
@@ -185,91 +185,91 @@ Derived from `timeout 10 find skills agents -name '*.md'` in the clone (59 skill
 
 | Note | Lines | What | Tier | Converges into |
 |---|---|---|---|---|
-| [[ps-architect]] | 11 | Two+ shapes across a function boundary, pick by tie-breakers | nice | [[mstack-domain-model]], [[mstack-principle-data-shape-and-boundaries]] |
-| [[ps-arena]] | 48 | Competing builds, base plus graft | must | [[mstack-arena]], [[mstack-domain-model]] |
+| [[ps-architect]] | 11 | Two+ shapes across a function boundary, pick by tie-breakers | nice | [[mstack-glossary]], [[mstack-principle-data-shape-and-boundaries]] |
+| [[ps-arena]] | 48 | Competing builds, base plus graft | must | [[mstack-compare-options]], [[mstack-glossary]] |
 | [[ps-automate-me]] | 104 | Draft a personal `-mode` skill from transcripts | nice | [[mstack-start]], [[mstack-setup]] |
-| [[ps-benchmark-checklist]] | 39 | Seven questions before trusting a number | must | [[mstack-measure]], [[mstack-principle-explain-the-number]], [[mstack-flow-hillclimb]] |
-| [[ps-blast-radius]] | 50 | Evidence ladder for "is this safe" | must | [[mstack-blast-radius]], [[mstack-review-diff]], [[mstack-principle-prove-it-works]] |
+| [[ps-benchmark-checklist]] | 39 | Seven questions before trusting a number | must | [[mstack-kpi]], [[mstack-principle-explain-the-number]], [[mstack-flow-hillclimb]] |
+| [[ps-blast-radius]] | 50 | Evidence ladder for "is this safe" | must | [[mstack-impact-check]], [[mstack-review]], [[mstack-principle-prove-it-works]] |
 | [[ps-bro]] | 7 | Restate the last message in plain language | drop | [[Dropped]] |
-| [[ps-correct]] | 32 | Turn a correction into enforcement, prove it | must | [[mstack-retro]], [[mstack-principle-encode-lessons-in-structure]] |
+| [[ps-correct]] | 32 | Turn a correction into enforcement, prove it | must | [[mstack-lessons]], [[mstack-principle-encode-lessons-in-structure]] |
 | [[ps-create-formal-verification-skill]] | 43 | Generate a formal-verification skill | nice | [[mstack-principle-prove-it-works]] |
 | [[ps-create-verification-skill]] | 44 | Generate a project verify skill | must | [[mstack-setup]], [[mstack-ref-definition-of-done]], [[mstack-principle-prove-it-works]] |
-| [[ps-how]] | 21 | Explain how code works | nice | [[mstack-source-check]] |
+| [[ps-how]] | 21 | Explain how code works | nice | [[mstack-check-docs]] |
 | [[ps-in-your-own-words]] | 7 | Restate the ask | drop | [[mstack-always-on]], [[mstack-start]] |
-| [[ps-interrogate]] | 31 | Adversarial review, keep only rerun-proven findings | must | [[mstack-interrogate]], [[mstack-review-diff]] |
+| [[ps-interrogate]] | 31 | Adversarial review, keep only rerun-proven findings | must | [[mstack-stress-test]], [[mstack-review]] |
 | [[ps-ketchup]] | 43 | Catch the user up, list decisions waiting on them | nice | [[mstack-handoff]], [[mstack-flow-autonomous-run]] |
 | [[ps-ketchup-video]] | 29 | Video catch-up | drop | [[Dropped]] |
-| [[ps-maintain-formal-verification-skill]] | 58 | Keep the formal skill honest | nice | [[mstack-principle-prove-it-works]], [[mstack-diagnose]] |
+| [[ps-maintain-formal-verification-skill]] | 58 | Keep the formal skill honest | nice | [[mstack-principle-prove-it-works]], [[mstack-root-cause-analysis]] |
 | [[ps-maintain-verification-skill]] | 39 | Keep the verify skill and feature map honest | nice | [[mstack-setup]], [[mstack-ref-orchestration]] |
 | [[ps-make-bot-ui]] | 115 | Cursor bot UI | drop | [[Dropped]] |
-| [[ps-no-comments]] | 24 | Spawn Comment Sicko, act on findings | drop | [[mstack-review-diff]], [[mstack-principle-encode-lessons-in-structure]] |
-| [[ps-recall]] | 35 | Search past transcripts (PDPA-flagged) | nice | [[mstack-recall]] |
-| [[ps-reflect]] | 17 | Session lessons, six-month filter | nice | [[mstack-retro]] |
-| [[ps-reframe]] | 16 | Vocabulary and neighbouring-field reframing | nice | [[mstack-sharpen]], [[mstack-domain-model]] |
-| [[ps-sharpen]] | 16 | Four questions to sharpen an ask | nice | [[mstack-sharpen]], [[mstack-grilling]] |
+| [[ps-no-comments]] | 24 | Spawn Comment Sicko, act on findings | drop | [[mstack-review]], [[mstack-principle-encode-lessons-in-structure]] |
+| [[ps-recall]] | 35 | Search past transcripts (PDPA-flagged) | nice | [[mstack-catch-up]] |
+| [[ps-reflect]] | 17 | Session lessons, six-month filter | nice | [[mstack-lessons]] |
+| [[ps-reframe]] | 16 | Vocabulary and neighbouring-field reframing | nice | [[mstack-improve-prompt]], [[mstack-glossary]] |
+| [[ps-sharpen]] | 16 | Four questions to sharpen an ask | nice | [[mstack-improve-prompt]], [[mstack-deep-dive]] |
 | [[ps-show-me-your-work]] | 82 | Decision log for long or unattended work | nice | [[mstack-flow-autonomous-run]], [[mstack-flow-hillclimb]] |
-| [[ps-statechart]] | 82 | Model behaviour as a statechart | nice | [[mstack-prototype]], [[mstack-diagnose]] |
-| [[ps-swarm]] | 41 | Parallel fan-out workers | nice | [[mstack-swarm]] |
-| [[ps-tdd]] | 42 | Light TDD, real command over forced test | must | [[mstack-tdd]], [[mstack-flow-bug-fix]] |
-| [[ps-teach]] | 21 | Explain this code with diagrams | nice | [[mstack-source-check]], [[mstack-unslop]] |
-| [[ps-technical-writing]] | 70 | Docs, PR and commit prose | nice | [[mstack-unslop]], [[mstack-commit-and-pr]] |
+| [[ps-statechart]] | 82 | Model behaviour as a statechart | nice | [[mstack-proof-of-concept]], [[mstack-root-cause-analysis]] |
+| [[ps-swarm]] | 41 | Parallel fan-out workers | nice | [[mstack-herd]] |
+| [[ps-tdd]] | 42 | Light TDD, real command over forced test | must | [[mstack-test-first]], [[mstack-flow-bug-fix]] |
+| [[ps-teach]] | 21 | Explain this code with diagrams | nice | [[mstack-check-docs]], [[mstack-humanize]] |
+| [[ps-technical-writing]] | 70 | Docs, PR and commit prose | nice | [[mstack-humanize]], [[mstack-commit]] |
 | [[ps-typescript-best-practices]] | 31 | TS rules | drop | [[mstack-principle-data-shape-and-boundaries]] |
-| [[ps-unslop]] | 40 | Remove AI-slop prose | nice | [[mstack-unslop]] |
-| [[ps-why]] | 9 | Why does this code exist (history, inference labels) | nice | [[mstack-source-check]], [[mstack-diagnose]] |
+| [[ps-unslop]] | 40 | Remove AI-slop prose | nice | [[mstack-humanize]] |
+| [[ps-why]] | 9 | Why does this code exist (history, inference labels) | nice | [[mstack-check-docs]], [[mstack-root-cause-analysis]] |
 
 ### Principles (Principles/)
 
 | Note | Lines | Tier | Converges into |
 |---|---|---|---|
-| [[ps-principle-attack-the-premise]] | 15 | must | [[mstack-principle-attack-the-premise]], [[mstack-diagnose]], [[mstack-always-on]] |
+| [[ps-principle-attack-the-premise]] | 15 | must | [[mstack-principle-attack-the-premise]], [[mstack-root-cause-analysis]], [[mstack-always-on]] |
 | [[ps-principle-boundary-discipline]] | 11 | nice | [[mstack-principle-data-shape-and-boundaries]], [[mstack-ref-security]] |
-| [[ps-principle-build-the-lever]] | 14 | must | [[mstack-ref-worker]], [[mstack-principle-prove-it-works]], [[mstack-implement]] |
-| [[ps-principle-encode-lessons-in-structure]] | 11 | must | [[mstack-principle-encode-lessons-in-structure]], [[mstack-retro]], [[mstack-writing-for-agents]] |
-| [[ps-principle-exhaust-the-design-space]] | 9 | nice | [[mstack-arena]], [[mstack-prototype]], [[mstack-always-on]] |
-| [[ps-principle-experience-first]] | 19 | nice | [[mstack-spec]], [[mstack-prototype]] |
-| [[ps-principle-explain-the-number]] | 14 | must | [[mstack-principle-explain-the-number]], [[mstack-measure]], [[mstack-flow-hillclimb]] |
-| [[ps-principle-fix-root-causes]] | 14 | must | [[mstack-principle-fix-root-causes]], [[mstack-diagnose]], [[mstack-always-on]] |
+| [[ps-principle-build-the-lever]] | 14 | must | [[mstack-ref-worker]], [[mstack-principle-prove-it-works]], [[mstack-build]] |
+| [[ps-principle-encode-lessons-in-structure]] | 11 | must | [[mstack-principle-encode-lessons-in-structure]], [[mstack-lessons]], [[mstack-write-for-ai]] |
+| [[ps-principle-exhaust-the-design-space]] | 9 | nice | [[mstack-compare-options]], [[mstack-proof-of-concept]], [[mstack-always-on]] |
+| [[ps-principle-experience-first]] | 19 | nice | [[mstack-requirements]], [[mstack-proof-of-concept]] |
+| [[ps-principle-explain-the-number]] | 14 | must | [[mstack-principle-explain-the-number]], [[mstack-kpi]], [[mstack-flow-hillclimb]] |
+| [[ps-principle-fix-root-causes]] | 14 | must | [[mstack-principle-fix-root-causes]], [[mstack-root-cause-analysis]], [[mstack-always-on]] |
 | [[ps-principle-foundational-thinking]] | 13 | nice | [[mstack-principle-data-shape-and-boundaries]], [[mstack-principle-separate-before-serializing]], [[mstack-principle-sequence-verifiable-units]] |
 | [[ps-principle-guard-the-context-window]] | 12 | nice | [[mstack-ref-orchestration]], [[mstack-handoff]] |
 | [[ps-principle-laziness-protocol]] | 10 | nice | [[mstack-principle-subtract-first]], [[mstack-always-on]] |
 | [[ps-principle-make-operations-idempotent]] | 15 | nice | [[mstack-ref-idempotency]] |
-| [[ps-principle-migrate-callers-then-delete-legacy-apis]] | 14 | nice | [[mstack-principle-subtract-first]], [[mstack-tickets]] |
-| [[ps-principle-minimize-reader-load]] | 15 | must | [[mstack-principle-minimize-reader-load]], [[mstack-review-diff]] |
-| [[ps-principle-model-the-domain]] | 15 | must | [[mstack-principle-data-shape-and-boundaries]], [[mstack-domain-model]] |
+| [[ps-principle-migrate-callers-then-delete-legacy-apis]] | 14 | nice | [[mstack-principle-subtract-first]], [[mstack-task-list]] |
+| [[ps-principle-minimize-reader-load]] | 15 | must | [[mstack-principle-minimize-reader-load]], [[mstack-review]] |
+| [[ps-principle-model-the-domain]] | 15 | must | [[mstack-principle-data-shape-and-boundaries]], [[mstack-glossary]] |
 | [[ps-principle-never-block-on-the-human]] | 15 | nice | [[mstack-always-on]], [[mstack-ref-worker]], [[mstack-flow-autonomous-run]] |
 | [[ps-principle-outcome-oriented-execution]] | 21 | nice | [[mstack-principle-sequence-verifiable-units]], [[mstack-flow-multi-phase-plan]] |
 | [[ps-principle-prove-it-works]] | 11 | must | [[mstack-principle-prove-it-works]], [[mstack-always-on]], [[mstack-ref-definition-of-done]] |
-| [[ps-principle-redesign-from-first-principles]] | 16 | nice | [[mstack-domain-model]] |
-| [[ps-principle-separate-before-serializing-shared-state]] | 11 | must | [[mstack-principle-separate-before-serializing]], [[mstack-ref-orchestration]], [[mstack-swarm]] |
-| [[ps-principle-sequence-verifiable-units]] | 13 | must | [[mstack-principle-sequence-verifiable-units]], [[mstack-implement]], [[mstack-commit-and-pr]] |
+| [[ps-principle-redesign-from-first-principles]] | 16 | nice | [[mstack-glossary]] |
+| [[ps-principle-separate-before-serializing-shared-state]] | 11 | must | [[mstack-principle-separate-before-serializing]], [[mstack-ref-orchestration]], [[mstack-herd]] |
+| [[ps-principle-sequence-verifiable-units]] | 13 | must | [[mstack-principle-sequence-verifiable-units]], [[mstack-build]], [[mstack-commit]] |
 | [[ps-principle-subtract-before-you-add]] | 18 | must | [[mstack-principle-subtract-first]], [[mstack-always-on]] |
-| [[ps-principle-test-behavior-not-implementation]] | 16 | must | [[mstack-principle-test-behavior]], [[mstack-tdd]], [[mstack-always-on]] |
+| [[ps-principle-test-behavior-not-implementation]] | 16 | must | [[mstack-principle-test-behavior]], [[mstack-test-first]], [[mstack-always-on]] |
 | [[ps-principle-type-system-discipline]] | 15 | nice | [[mstack-principle-data-shape-and-boundaries]] |
 
 ### Playbooks (Playbooks/)
 
 | Note | Lines | Owns | Tier | Converges into |
 |---|---|---|---|---|
-| [[ps-playbook-authoring-a-skill]] | 12 | the skill's voice | nice | [[mstack-writing-for-agents]] |
+| [[ps-playbook-authoring-a-skill]] | 12 | the skill's voice | nice | [[mstack-write-for-ai]] |
 | [[ps-playbook-autonomous-run]] | 13 | the exit condition | nice | [[mstack-flow-autonomous-run]] |
 | [[ps-playbook-autopilot-full]] | 25 | the verdicts, never the PRs | drop | [[Dropped]] |
 | [[ps-playbook-autopilot-stack]] | 8 | per-PR verdicts, no merge | drop | [[Dropped]] |
-| [[ps-playbook-babysit]] | 10 | the merge frontier | nice | [[mstack-ship]] |
-| [[ps-playbook-bug-fix]] | 15 | the task | must | [[mstack-flow-bug-fix]], [[mstack-diagnose]] |
-| [[ps-playbook-eval]] | 25 | the experiment design | nice | [[mstack-arena]] |
-| [[ps-playbook-feature]] | 21 | the design | must | [[mstack-flow-feature]], [[mstack-implement]] |
-| [[ps-playbook-hillclimb]] | 21 | the metric and experiment integrity | must | [[mstack-flow-hillclimb]], [[mstack-measure]] |
+| [[ps-playbook-babysit]] | 10 | the merge frontier | nice | [[mstack-release-check]] |
+| [[ps-playbook-bug-fix]] | 15 | the task | must | [[mstack-flow-bug-fix]], [[mstack-root-cause-analysis]] |
+| [[ps-playbook-eval]] | 25 | the experiment design | nice | [[mstack-compare-options]] |
+| [[ps-playbook-feature]] | 21 | the design | must | [[mstack-flow-feature]], [[mstack-build]] |
+| [[ps-playbook-hillclimb]] | 21 | the metric and experiment integrity | must | [[mstack-flow-hillclimb]], [[mstack-kpi]] |
 | [[ps-playbook-investigation]] | 14 | the answer | nice | [[mstack-start]], [[Gaps]] |
-| [[ps-playbook-multi-phase-plan]] | 11 | the plan, not the code | nice | [[mstack-flow-multi-phase-plan]], [[mstack-tickets]] |
-| [[ps-playbook-opening-a-pr]] | 9 | terminal step of the code-changing playbooks | must | [[mstack-commit-and-pr]] |
+| [[ps-playbook-multi-phase-plan]] | 11 | the plan, not the code | nice | [[mstack-flow-multi-phase-plan]], [[mstack-task-list]] |
+| [[ps-playbook-opening-a-pr]] | 9 | terminal step of the code-changing playbooks | must | [[mstack-commit]] |
 | [[ps-playbook-pause-safely]] | 10 | a clean stop | nice | [[mstack-flow-pause-safely]], [[mstack-handoff]] |
-| [[ps-playbook-perf-issue]] | 25 | the measurement story | nice | [[mstack-measure]] |
-| [[ps-playbook-prototype]] | 14 | the design decision, not the code | must | [[mstack-prototype]] |
+| [[ps-playbook-perf-issue]] | 25 | the measurement story | nice | [[mstack-kpi]] |
+| [[ps-playbook-prototype]] | 14 | the design decision, not the code | must | [[mstack-proof-of-concept]] |
 | [[ps-playbook-refactoring]] | 16 | the contract | nice | [[mstack-principle-subtract-first]], [[mstack-principle-minimize-reader-load]], [[Gaps]] |
-| [[ps-playbook-runtime-forensics]] | 11 | the diagnosis | nice | [[mstack-diagnose]] |
-| [[ps-playbook-session-pickup]] | 11 | the resume point | nice | [[mstack-recall]] |
-| [[ps-playbook-shipping]] | 12 | what lands | nice | [[mstack-ship]] |
-| [[ps-playbook-trace-forensics]] | 14 | the diagnosis from the artifact | nice | [[mstack-diagnose]], [[mstack-measure]] |
+| [[ps-playbook-runtime-forensics]] | 11 | the diagnosis | nice | [[mstack-root-cause-analysis]] |
+| [[ps-playbook-session-pickup]] | 11 | the resume point | nice | [[mstack-catch-up]] |
+| [[ps-playbook-shipping]] | 12 | what lands | nice | [[mstack-release-check]] |
+| [[ps-playbook-trace-forensics]] | 14 | the diagnosis from the artifact | nice | [[mstack-root-cause-analysis]], [[mstack-kpi]] |
 | [[ps-playbook-visual-parity]] | 11 | pixel-exact equivalence | nice | [[mstack-flow-visual-parity]] |
 | [[ps-playbook-worktree-cleanup]] | 12 | disk reclaim | drop | [[Dropped]] |
 
@@ -278,7 +278,7 @@ Derived from `timeout 10 find skills agents -name '*.md'` in the clone (59 skill
 | Note | Lines | Tier | Converges into |
 |---|---|---|---|
 | [[ps-agent-poteto-agent]] | 10 | drop | [[Dropped]], [[mstack-ref-worker]] |
-| [[ps-agent-comment-sicko]] | 32 | drop | [[Dropped]], [[mstack-review-diff]] |
+| [[ps-agent-comment-sicko]] | 32 | drop | [[Dropped]], [[mstack-review]] |
 
 ### Live view (optional, needs the Dataview plugin)
 

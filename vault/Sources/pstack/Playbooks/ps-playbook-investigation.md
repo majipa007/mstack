@@ -55,9 +55,9 @@ Reply: the output; for "are we sure?" give real judgment and push back on a wron
 **Decision: NICE. The route belongs to [[mstack-start]]; the "understand" skill is an open gap ([[Gaps]] G8).**
 
 - The read-only route, five-part output and "re-route if a change follows" go into the initiator's route table.
-- Synthesis cluster 12 merges `how` + `why` + `teach` + Matt `research` into a possible "understand" skill; it is not in the draft target list. Nearest existing target for external facts is [[mstack-source-check]].
+- Synthesis cluster 12 merges `how` + `why` + `teach` + Matt `research` into a possible "understand" skill; it is not in the draft target list. Nearest existing target for external facts is [[mstack-check-docs]].
 - `why`'s inference labels ("mark your own inferences") align with the L0 measured / inferred / guess rule in [[mstack-always-on]].
-- `unslop` pass → [[mstack-unslop]] (user-only, optional).
+- `unslop` pass → [[mstack-humanize]] (user-only, optional).
 
 ## As an mstack flow
 
@@ -66,10 +66,10 @@ Initiator route: **question / investigation** (read-only). Cues: "how does", "wh
 - [x] Restate the question; confirm read-only → [[mstack-always-on]]
 - [x] Trace the code (subagent for bulk reading) → [[mstack-start]] (gap: understand skill, see [[Gaps]])
 - [ ] History: commits and PRs behind the shape, inferences labelled → `why` mode of the missing understand skill ([[Gaps]])
-- [ ] External docs or API facts, cited → [[mstack-source-check]]
-- [ ] Domain terms: check or add to glossary → [[mstack-domain-model]]
+- [ ] External docs or API facts, cited → [[mstack-check-docs]]
+- [ ] Domain terms: check or add to glossary → [[mstack-glossary]]
 - [x] Answer: Overview / Key Concepts / How It Works / Where Things Live / Gotchas, or tradeoffs table → [[mstack-start]]
-- [ ] Plain-prose pass → [[mstack-unslop]]
+- [ ] Plain-prose pass → [[mstack-humanize]]
 - [ ] A change follows: re-route to bug-fix or feature flow → [[mstack-start]]
 
 ## Related

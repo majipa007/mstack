@@ -9,7 +9,7 @@ lines: 336
 phase: shipping-ops
 invocation: model
 tier: nice
-converges_into: ["[[mstack-ship]]"]
+converges_into: ["[[mstack-release-check]]"]
 tags: [skill, pack/osmani, phase/shipping-ops, tier/nice]
 updated: 26/11/2026
 ---
@@ -56,21 +56,21 @@ Model-invoked: "Use when preparing to deploy to production, or when asking what 
 
 ## Convergence
 
-**Decision: NICE, base of [[mstack-ship]]** (user-only; name avoids the built-in `ship`).
+**Decision: NICE, base of [[mstack-release-check]]** (user-only; name avoids the built-in `ship`).
 
 | Part | Goes into |
 |---|---|
-| GO/NO-GO merge, rollback plan before GO, Critical = NO-GO | [[mstack-ship]] core contract |
-| Skip heuristic (≤2 files, <50 lines, no auth/payments/data/config) | [[mstack-ship]] + used by [[mstack-start]] to size the flow |
-| Rollout thresholds, error-budget gate | [[mstack-ship]] "full" mode reference |
-| First-hour checks, rollback dry run | [[mstack-ship]] post-deploy steps |
+| GO/NO-GO merge, rollback plan before GO, Critical = NO-GO | [[mstack-release-check]] core contract |
+| Skip heuristic (≤2 files, <50 lines, no auth/payments/data/config) | [[mstack-release-check]] + used by [[mstack-start]] to size the flow |
+| Rollout thresholds, error-budget gate | [[mstack-release-check]] "full" mode reference |
+| First-hour checks, rollback dry run | [[mstack-release-check]] post-deploy steps |
 | Pre-launch checklist | Replaced by [[mstack-ref-definition-of-done]] + [[mstack-ref-security]] + observability Pre-Launch Gate |
-| Fan-out personas | [[mstack-ship]] leaf reviewers; security pass delegated to built-in `security-review` ([[Delegated to Built-ins]]) |
+| Fan-out personas | [[mstack-release-check]] leaf reviewers; security pass delegated to built-in `security-review` ([[Delegated to Built-ins]]) |
 | 24-48 h canaries, team notifications as defaults | [[Dropped]]; add a "solo / lightweight" mode instead |
 
 Deploys are irreversible actions under [[mstack-always-on]]: always pause. Anything touching production credentials or live network rules goes to human review. Replace the `userId` example with a placeholder such as `[Customer ID]`.
 
-**Initiator step:** [[mstack-start]] appends [[mstack-ship]] as the last step of [[mstack-flow-feature]]; the skip heuristic decides whether the fan-out sub-step is pre-ticked or shown unticked.
+**Initiator step:** [[mstack-start]] appends [[mstack-release-check]] as the last step of [[mstack-flow-feature]]; the skip heuristic decides whether the fan-out sub-step is pre-ticked or shown unticked.
 
 ## Related
 

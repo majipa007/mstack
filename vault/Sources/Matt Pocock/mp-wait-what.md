@@ -51,7 +51,7 @@ One prompt that asks the agent to restate its last message so it lands: a little
 | Part | Goes into |
 |---|---|
 | Handle "wait what" → re-pitch with context, plain technical English, glossary terms; fallback when no glossary: define each term on first use | [[mstack-always-on]] handle list |
-| Glossary source | [[mstack-domain-model]] (`GLOSSARY.md` with `_Avoid_` lists) |
+| Glossary source | [[mstack-glossary]] (`GLOSSARY.md` with `_Avoid_` lists) |
 | Reader-load idea | [[mstack-principle-minimize-reader-load]] |
 
 If the user prefers a literal slash command, it is a one-line L2 alias; lean is the handle only (no extra name to remember).

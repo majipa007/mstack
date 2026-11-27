@@ -10,7 +10,7 @@ phase: implementation
 invocation: by-reference
 tier: must
 cluster: "[[Cluster - Implementation]]"
-converges_into: ["[[mstack-ref-worker]]", "[[mstack-ref-orchestration]]", "[[mstack-principle-prove-it-works]]", "[[mstack-implement]]"]
+converges_into: ["[[mstack-ref-worker]]", "[[mstack-ref-orchestration]]", "[[mstack-principle-prove-it-works]]", "[[mstack-build]]"]
 tags: [skill, principle, pack/pstack, phase/implementation, tier/must]
 updated: 26/11/2026
 ---
@@ -55,7 +55,7 @@ Never from its description (`disable-model-invocation: true`). Core group of the
 What goes where (current draft):
 - **Fan-out recipe + verification contract + fences as one read-only file** → [[mstack-ref-worker]] (the delegate contract) and [[mstack-ref-orchestration]].
 - **"Script the check, rerun it"** → [[mstack-principle-prove-it-works]], which already says to script the check.
-- **"First unit by hand, then build the tool"** → [[mstack-implement]] guidance for sweeps and migrations, alongside [[mstack-principle-sequence-verifiable-units]].
+- **"First unit by hand, then build the tool"** → [[mstack-build]] guidance for sweeps and migrations, alongside [[mstack-principle-sequence-verifiable-units]].
 - Narrow the trigger in mstack: "more than a handful of similar edits, or a check you will run again".
 
 ## Related
@@ -63,4 +63,4 @@ What goes where (current draft):
 - Same pack: [[ps-principle-prove-it-works]] · [[ps-principle-sequence-verifiable-units]] · [[ps-principle-encode-lessons-in-structure]] · [[ps-playbook-worktree-cleanup]] · [[ps-create-verification-skill]] · [[ps-poteto-mode]] · [[_pstack]]
 - Cluster: [[Cluster - Implementation]]
 - Same job elsewhere: [[ao-ci-cd-and-automation]] · [[mp-implement-spec]]
-- mstack: [[mstack-ref-worker]] · [[mstack-ref-orchestration]] · [[mstack-principle-prove-it-works]] · [[mstack-implement]] · [[Gaps]]
+- mstack: [[mstack-ref-worker]] · [[mstack-ref-orchestration]] · [[mstack-principle-prove-it-works]] · [[mstack-build]] · [[Gaps]]

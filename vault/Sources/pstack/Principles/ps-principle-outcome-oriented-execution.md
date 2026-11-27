@@ -53,11 +53,11 @@ Never from its description (`disable-model-invocation: true`). Core group of the
 What goes where:
 - **Carve-out** → [[mstack-principle-sequence-verifiable-units]]: green per unit by default; declared, fenced breakage only inside a planned migration (expand-contract); full verification at the end.
 - **Phase-boundary guardrails** → [[mstack-flow-multi-phase-plan]] (declare breakage fences per phase; final phase runs full static + runtime checks against [[mstack-ref-definition-of-done]]).
-- [[mstack-implement]] default stays "keep it compilable".
+- [[mstack-build]] default stays "keep it compilable".
 
 ## Related
 
 - Same pack: [[ps-principle-sequence-verifiable-units]] · [[ps-principle-migrate-callers-then-delete-legacy-apis]] · [[ps-playbook-multi-phase-plan]] · [[ps-playbook-refactoring]] · [[_pstack]]
 - Cluster: [[Cluster - Implementation]]
 - Same job elsewhere (opposite default): [[ao-incremental-implementation]] · [[ao-deprecation-and-migration]] · [[mp-to-tickets]]
-- mstack: [[mstack-principle-sequence-verifiable-units]] · [[mstack-flow-multi-phase-plan]] · [[mstack-implement]]
+- mstack: [[mstack-principle-sequence-verifiable-units]] · [[mstack-flow-multi-phase-plan]] · [[mstack-build]]

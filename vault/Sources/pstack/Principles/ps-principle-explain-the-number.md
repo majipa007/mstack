@@ -10,7 +10,7 @@ phase: testing-verification
 invocation: by-reference
 tier: must
 cluster: "[[Cluster - Performance]]"
-converges_into: ["[[mstack-principle-explain-the-number]]", "[[mstack-measure]]", "[[mstack-flow-hillclimb]]"]
+converges_into: ["[[mstack-principle-explain-the-number]]", "[[mstack-kpi]]", "[[mstack-flow-hillclimb]]"]
 tags: [skill, principle, pack/pstack, phase/testing-verification, tier/must]
 updated: 26/11/2026
 ---
@@ -53,7 +53,7 @@ Never from its description (`disable-model-invocation: true`). Verification grou
 
 What goes where:
 - **Full rule** → [[mstack-principle-explain-the-number]] (L3).
-- **Procedure** → [[mstack-measure]] (L1): pstack `benchmark-checklist` + this principle + Osmani MEASURE → IDENTIFY → FIX → VERIFY → GUARD, keep/revert ledger, "Neutral is a revert" (`00-SYNTHESIS.md` §5 row 17).
+- **Procedure** → [[mstack-kpi]] (L1): pstack `benchmark-checklist` + this principle + Osmani MEASURE → IDENTIFY → FIX → VERIFY → GUARD, keep/revert ledger, "Neutral is a revert" (`00-SYNTHESIS.md` §5 row 17).
 - **Loop** → [[mstack-flow-hillclimb]] (each iteration reports run count, spread, limiter).
 - **Eval clause** → also used when re-measuring mstack trigger fire rates (`00-SYNTHESIS.md` §7.2 item 4).
 
@@ -64,4 +64,4 @@ Pipeline role ([[mstack-start]]): for a "performance" task type the initiator pr
 - Same pack: [[ps-benchmark-checklist]] · [[ps-playbook-hillclimb]] · [[ps-playbook-perf-issue]] · [[ps-principle-prove-it-works]] · [[ps-poteto-mode]] · [[_pstack]]
 - Cluster: [[Cluster - Performance]]
 - Same job elsewhere: [[ao-performance-optimization]] · [[ao-ref-performance-checklist]] · [[mp-diagnosing-bugs]]
-- mstack: [[mstack-principle-explain-the-number]] · [[mstack-measure]] · [[mstack-flow-hillclimb]]
+- mstack: [[mstack-principle-explain-the-number]] · [[mstack-kpi]] · [[mstack-flow-hillclimb]]

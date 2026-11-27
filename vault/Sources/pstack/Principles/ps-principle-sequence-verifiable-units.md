@@ -10,7 +10,7 @@ phase: implementation
 invocation: by-reference
 tier: must
 cluster: "[[Cluster - Implementation]]"
-converges_into: ["[[mstack-principle-sequence-verifiable-units]]", "[[mstack-implement]]", "[[mstack-commit-and-pr]]"]
+converges_into: ["[[mstack-principle-sequence-verifiable-units]]", "[[mstack-build]]", "[[mstack-commit]]"]
 tags: [skill, principle, pack/pstack, phase/implementation, tier/must]
 updated: 26/11/2026
 ---
@@ -52,9 +52,9 @@ Never from its description (`disable-model-invocation: true`). Verification grou
 
 What goes where:
 - **Rule + proof-order + carve-out** → [[mstack-principle-sequence-verifiable-units]]: green per unit by default; fenced breakage only inside a planned migration; full verification at the end. Also absorbs "scaffold first" from [[ps-principle-foundational-thinking]].
-- **Commit per slice, then review the range** → [[mstack-implement]] (`00-SYNTHESIS.md` §5 row 6).
-- **Proof-ordered commit stacks** → [[mstack-commit-and-pr]] (failing-test commit before fix commit).
-- Common-ground line "vertical slices, not horizontal layers" → [[mstack-tickets]].
+- **Commit per slice, then review the range** → [[mstack-build]] (`00-SYNTHESIS.md` §5 row 6).
+- **Proof-ordered commit stacks** → [[mstack-commit]] (failing-test commit before fix commit).
+- Common-ground line "vertical slices, not horizontal layers" → [[mstack-task-list]].
 
 Pipeline role ([[mstack-start]]): the initiator's plan is itself a sequence of verifiable units; each step it proposes names its check.
 
@@ -63,4 +63,4 @@ Pipeline role ([[mstack-start]]): the initiator's plan is itself a sequence of v
 - Same pack: [[ps-principle-outcome-oriented-execution]] · [[ps-principle-build-the-lever]] · [[ps-principle-prove-it-works]] · [[ps-playbook-multi-phase-plan]] · [[ps-poteto-mode]] · [[_pstack]]
 - Cluster: [[Cluster - Implementation]]
 - Same job elsewhere: [[ao-incremental-implementation]] · [[ao-git-workflow-and-versioning]] · [[mp-to-tickets]] · [[mp-tdd]] · [[mp-implement]]
-- mstack: [[mstack-principle-sequence-verifiable-units]] · [[mstack-implement]] · [[mstack-commit-and-pr]] · [[mstack-tickets]] · [[mstack-start]]
+- mstack: [[mstack-principle-sequence-verifiable-units]] · [[mstack-build]] · [[mstack-commit]] · [[mstack-task-list]] · [[mstack-start]]

@@ -9,7 +9,7 @@ lines: 238
 phase: shipping-ops
 invocation: model
 tier: nice
-converges_into: ["[[mstack-ship]]"]
+converges_into: ["[[mstack-release-check]]"]
 tags: [skill, pack/osmani, phase/shipping-ops, tier/nice]
 updated: 26/11/2026
 ---
@@ -55,13 +55,13 @@ Model-invoked: "Use when adding logging, metrics, tracing, or alerting. Use when
 
 ## Convergence
 
-**Decision: NICE, reference used by [[mstack-ship]].** Not model-invoked in mstack (synthesis §8.3).
+**Decision: NICE, reference used by [[mstack-release-check]].** Not model-invoked in mstack (synthesis §8.3).
 
 | Part | Goes into |
 |---|---|
-| On-call questions first, induced-failure check | [[mstack-ship]] pre-launch gate (via [[ao-ref-observability-checklist]] Pre-Launch Gate) |
+| On-call questions first, induced-failure check | [[mstack-release-check]] pre-launch gate (via [[ao-ref-observability-checklist]] Pre-Launch Gate) |
 | Cardinality list (no user ID, email, request ID as labels) | [[mstack-ref-security]] PDPA / PII section and [[mstack-always-on]] redaction line |
-| Entry-point attribution, runbook template | [[mstack-ship]] reference file |
+| Entry-point attribution, runbook template | [[mstack-release-check]] reference file |
 | Spec success criteria linked to production telemetry | [[Gaps]] (G6: no pack links the two; this skill is the anchor) |
 | Node / Prometheus code | [[Dropped]] inline; Azure Monitor / Application Insights equivalents are new authoring |
 

@@ -4,7 +4,7 @@ name: Architecture
 cluster_no: 4
 members: ["[[mp-codebase-design]]", "[[mp-improve-codebase-architecture]]", "[[ps-architect]]", "[[ps-arena]]", "[[ao-api-and-interface-design]]", "[[ps-principle-model-the-domain]]", "[[ps-principle-boundary-discipline]]", "[[ps-principle-type-system-discipline]]", "[[ps-principle-foundational-thinking]]", "[[ps-principle-make-operations-idempotent]]", "[[ps-principle-minimize-reader-load]]"]
 base: "[[mp-codebase-design]]"
-target: ["[[mstack-domain-model]]", "[[mstack-arena]]", "[[mstack-principle-data-shape-and-boundaries]]", "[[mstack-ref-idempotency]]"]
+target: ["[[mstack-glossary]]", "[[mstack-compare-options]]", "[[mstack-principle-data-shape-and-boundaries]]", "[[mstack-ref-idempotency]]"]
 tags: [cluster, cluster/architecture, phase/design]
 updated: 26/11/2026
 ---
@@ -48,16 +48,16 @@ Supposed tension that is not one: [[ps-principle-minimize-reader-load]] ("adapte
 
 ## Best base
 
-[[mp-codebase-design]] as a vocabulary reference that [[mstack-domain-model]] loads. It is concrete, testable and already shared by Matt's other skills (code-review smells, to-tickets, improve-codebase-architecture).
+[[mp-codebase-design]] as a vocabulary reference that [[mstack-glossary]] loads. It is concrete, testable and already shared by Matt's other skills (code-review smells, to-tickets, improve-codebase-architecture).
 
 ## Grafts
 
 | Element | Source | Lands in |
 |---|---|---|
-| Three selection criteria as the tie-breaker in design-it-twice | [[ps-architect]] | codebase-design reference inside [[mstack-domain-model]] |
-| Base + graft synthesis (pick by rubric, port one or two parts per loser, divergence means re-frame) replacing "propose a hybrid" | [[ps-arena]] | design-it-twice step; full bake-off in [[mstack-arena]] |
-| Hidden rubric and convergence signal | [[ps-arena]] | [[mstack-arena]] |
-| Hyrum's Law, contract first, addition over modification | [[ao-api-and-interface-design]] | reference file linked from [[mstack-domain-model]] for public/HTTP APIs |
+| Three selection criteria as the tie-breaker in design-it-twice | [[ps-architect]] | codebase-design reference inside [[mstack-glossary]] |
+| Base + graft synthesis (pick by rubric, port one or two parts per loser, divergence means re-frame) replacing "propose a hybrid" | [[ps-arena]] | design-it-twice step; full bake-off in [[mstack-compare-options]] |
+| Hidden rubric and convergence signal | [[ps-arena]] | [[mstack-compare-options]] |
+| Hyrum's Law, contract first, addition over modification | [[ao-api-and-interface-design]] | reference file linked from [[mstack-glossary]] for public/HTTP APIs |
 | Idempotency section (check-then-act is a race; timestamps are not keys) | [[ao-api-and-interface-design]] + [[ps-principle-make-operations-idempotent]] | [[mstack-ref-idempotency]] |
 | Smell: an if/else chain grows by one branch, or a second boolean must stay in sync | [[ps-principle-model-the-domain]] | [[mstack-principle-data-shape-and-boundaries]] |
 | Boundary, type-system and foundational-thinking rules merged | [[ps-principle-boundary-discipline]], [[ps-principle-type-system-discipline]], [[ps-principle-foundational-thinking]] | [[mstack-principle-data-shape-and-boundaries]] |
@@ -68,12 +68,12 @@ Supposed tension that is not one: [[ps-principle-minimize-reader-load]] ("adapte
 - Cross-vendor judging in [[ps-arena]] as a default: Claude Code drops non-Claude model slugs (`docs/harness/claude-code.md`, pstack). Sending code to another vendor is third-party sharing and needs PDPA / compliance review. Optional only.
 - "Propose a hybrid" (Matt): too loose; averaging designs produces neither. Replaced by base + graft.
 - [[mp-improve-codebase-architecture]] as a core command: NICE. Its scan-and-report is useful occasionally; decision recorded in [[Dropped]] unless the user wants it as an optional L2.
-- A separate L1 `codebase-design` skill: folded into [[mstack-domain-model]] as a reference to save always-loaded description tokens.
+- A separate L1 `codebase-design` skill: folded into [[mstack-glossary]] as a reference to save always-loaded description tokens.
 
 ## Converges into
 
-- [[mstack-domain-model]] (L1): glossary + ADR gate, with codebase-design and API design as reference files.
-- [[mstack-arena]] (L2): bake-offs when a design fork is contested.
+- [[mstack-glossary]] (L1): glossary + ADR gate, with codebase-design and API design as reference files.
+- [[mstack-compare-options]] (L2): bake-offs when a design fork is contested.
 - [[mstack-principle-data-shape-and-boundaries]], [[mstack-principle-minimize-reader-load]] (L3).
 - [[mstack-ref-idempotency]] (L3 reference).
 
@@ -82,7 +82,7 @@ Initiator role ([[mstack-start]]): supplies `- [ ] Design the shape (domain-mode
 ## Open questions
 
 1. Does a test double count as the second adapter? Matt says yes; pstack is silent. Pick one and write it into the reference.
-2. Should `codebase-design` stay a separate model-invoked skill (as in Matt) instead of a reference under [[mstack-domain-model]]? Q3 in the synthesis lists it as borderline.
+2. Should `codebase-design` stay a separate model-invoked skill (as in Matt) instead of a reference under [[mstack-glossary]]? Q3 in the synthesis lists it as borderline.
 3. Keep [[mp-improve-codebase-architecture]] as an optional L2?
 
 ## Related

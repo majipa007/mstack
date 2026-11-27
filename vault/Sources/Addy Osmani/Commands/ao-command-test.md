@@ -10,7 +10,7 @@ phase: testing-verification
 invocation: user-only
 tier: nice
 cluster: "[[Cluster - TDD]]"
-converges_into: ["[[mstack-tdd]]", "[[mstack-flow-bug-fix]]"]
+converges_into: ["[[mstack-test-first]]", "[[mstack-flow-bug-fix]]"]
 tags: [skill, command, pack/osmani, phase/testing-verification, tier/nice]
 updated: 26/11/2026
 ---
@@ -55,8 +55,8 @@ Only when the user types `/test` (`disable-model-invocation: true`). The underly
 
 | Part | Goes to |
 |---|---|
-| Prove-It five steps | [[mstack-tdd]] and as the "reproduce" step of [[mstack-flow-bug-fix]] |
-| "Confirm it fails" | Strengthened to "fails for the intended reason" in [[mstack-tdd]] |
+| Prove-It five steps | [[mstack-test-first]] and as the "reproduce" step of [[mstack-flow-bug-fix]] |
+| "Confirm it fails" | Strengthened to "fails for the intended reason" in [[mstack-test-first]] |
 | Refactor inside the loop | [[Dropped]] (MP philosophy kept; refactor is a separate step) |
 | Browser-issue hand-off | Optional web bundle, parked ([[Dropped]], Q8) |
 

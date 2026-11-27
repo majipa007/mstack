@@ -10,7 +10,7 @@ phase: spec-planning
 invocation: user-only
 tier: nice
 cluster: "[[Cluster - Tickets]]"
-converges_into: ["[[mstack-tickets]]"]
+converges_into: ["[[mstack-task-list]]"]
 tags: [skill, command, pack/osmani, phase/spec-planning, tier/nice]
 updated: 26/11/2026
 ---
@@ -50,16 +50,16 @@ Only when the user types `/plan` (`disable-model-invocation: true`).
 
 ## Convergence
 
-**Decision:** graft into [[mstack-tickets]] (base is [[mp-to-tickets]]).
+**Decision:** graft into [[mstack-task-list]] (base is [[mp-to-tickets]]).
 
 | Part | Goes to |
 |---|---|
-| Tracker-target abstraction (one item per task, plan keeps an ordered index of IDs) | [[mstack-tickets]], with local markdown as the default target and trackers as optional adapters |
-| Never overwrite an incomplete plan | [[mstack-tickets]] |
-| Read-only plan mode, checkpoints between phases | [[mstack-tickets]]; checkpoints also become boundaries in [[mstack-flow-multi-phase-plan]] |
+| Tracker-target abstraction (one item per task, plan keeps an ordered index of IDs) | [[mstack-task-list]], with local markdown as the default target and trackers as optional adapters |
+| Never overwrite an incomplete plan | [[mstack-task-list]] |
+| Read-only plan mode, checkpoints between phases | [[mstack-task-list]]; checkpoints also become boundaries in [[mstack-flow-multi-phase-plan]] |
 | `tasks/plan.md` / `tasks/todo.md` paths | Replaced by `.scratch/<feature>/issues/NN-slug.md` (see `00-SYNTHESIS.md` Q7) |
 
-**Initiator role:** "tickets" is an optional checkbox in [[mstack-flow-feature]]. Default on when the spec has more than one vertical slice; off for a single-slice change, where [[mstack-implement]] runs directly.
+**Initiator role:** "tickets" is an optional checkbox in [[mstack-flow-feature]]. Default on when the spec has more than one vertical slice; off for a single-slice change, where [[mstack-build]] runs directly.
 
 ## Related
 

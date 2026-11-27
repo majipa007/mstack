@@ -10,7 +10,7 @@ phase: debugging
 invocation: by-reference
 tier: nice
 cluster: "[[Cluster - Debugging]]"
-converges_into: ["[[mstack-diagnose]]", "[[mstack-measure]]"]
+converges_into: ["[[mstack-root-cause-analysis]]", "[[mstack-kpi]]"]
 tags: [skill, playbook, pack/pstack, phase/debugging, tier/nice]
 updated: 26/11/2026
 ---
@@ -52,7 +52,7 @@ Read by path from `/poteto-mode` when the user hands over a trace or profile.
 
 ## Convergence
 
-**Decision: NICE, reference file under [[mstack-diagnose]] and [[mstack-measure]]** (analysis/06 §5.3).
+**Decision: NICE, reference file under [[mstack-root-cause-analysis]] and [[mstack-kpi]]** (analysis/06 §5.3).
 
 - Whole recipe → `diagnose/references/trace-forensics.md`, linked from `measure` for perf traces.
 - Confidence label aligns with L0 measured / inferred / guess ([[mstack-always-on]]).
@@ -62,13 +62,13 @@ Read by path from `/poteto-mode` when the user hands over a trace or profile.
 
 Not a standalone route: an optional **sub-path inside bug-fix or perf** when the user supplies an artefact.
 
-- [x] Identify format, load with the right tool (subagent for large files) → [[mstack-diagnose]]
-- [x] Dump into a queryable shape (sqlite) → [[mstack-diagnose]]
-- [x] Query to hot path / retainer chain / stuck thread → [[mstack-diagnose]]
-- [x] Map to source; unmapped means not yet diagnosed → [[mstack-diagnose]]
-- [ ] Paired capture: diff before vs after to confirm → [[mstack-measure]]
+- [x] Identify format, load with the right tool (subagent for large files) → [[mstack-root-cause-analysis]]
+- [x] Dump into a queryable shape (sqlite) → [[mstack-root-cause-analysis]]
+- [x] Query to hot path / retainer chain / stuck thread → [[mstack-root-cause-analysis]]
+- [x] Map to source; unmapped means not yet diagnosed → [[mstack-root-cause-analysis]]
+- [ ] Paired capture: diff before vs after to confirm → [[mstack-kpi]]
 - [x] Label confidence (confirmed vs strongest hypothesis) → [[mstack-always-on]]
-- [x] Hand back to bug-fix or perf path → [[mstack-flow-bug-fix]] / [[mstack-measure]]
+- [x] Hand back to bug-fix or perf path → [[mstack-flow-bug-fix]] / [[mstack-kpi]]
 
 ## Related
 

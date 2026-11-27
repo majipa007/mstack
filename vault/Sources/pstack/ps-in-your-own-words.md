@@ -52,8 +52,8 @@ What goes where:
 
 - "Restate the goal and the smallest change that meets it" → first line of [[mstack-always-on]].
 - Initiator step 1: restate the task, its type and a pass/fail done check, then show the proposed pipeline as checkboxes → [[mstack-start]].
-- Grilling confirmation step → [[mstack-grilling]].
-- Intent framing inside adversarial review → [[mstack-interrogate]].
+- Grilling confirmation step → [[mstack-deep-dive]].
+- Intent framing inside adversarial review → [[mstack-stress-test]].
 
 ## Related
 

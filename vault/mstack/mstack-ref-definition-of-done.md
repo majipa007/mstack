@@ -32,18 +32,18 @@ Tailor once per repo in [[mstack-setup]], then reuse unchanged. Every flow ends 
 - [ ] Scoped to the task; out-of-scope findings listed under "Noticed, not touching"
 - [ ] No dead code, debug output or commented-out blocks
 - [ ] Lint and format pass
-- [ ] Review findings fixed before the final commit ([[mstack-review-diff]])
+- [ ] Review findings fixed before the final commit ([[mstack-review]])
 
 **Integration and docs (per feature)**
 - [ ] Works with the rest of the system, not only in isolation
 - [ ] Migrations, config, feature flags accounted for
 - [ ] Public interface changes: backward compatibility or expand/contract
-- [ ] Decisions worth keeping recorded as ADRs ([[mstack-domain-model]])
+- [ ] Decisions worth keeping recorded as ADRs ([[mstack-glossary]])
 
 **Ship-readiness (per release)**
 - [ ] Security reviewed for untrusted input, auth, secrets, data handling ([[mstack-ref-security]], built-in `security-review`)
 - [ ] Observability on new critical paths
-- [ ] Rollback path exists for anything risky ([[mstack-ship]])
+- [ ] Rollback path exists for anything risky ([[mstack-release-check]])
 - [ ] Human reviewed and approved before merge or deploy
 
 **InCorp_SG additions (always)**
@@ -63,7 +63,7 @@ Tailor once per repo in [[mstack-setup]], then reuse unchanged. Every flow ends 
 
 ## Used by
 
-Final gate in every flow ([[mstack-flow-feature]], [[mstack-flow-bug-fix]], [[mstack-flow-hillclimb]], [[mstack-flow-autonomous-run]], [[mstack-flow-multi-phase-plan]], [[mstack-flow-visual-parity]]) · [[mstack-implement]] · [[mstack-ship]].
+Final gate in every flow ([[mstack-flow-feature]], [[mstack-flow-bug-fix]], [[mstack-flow-hillclimb]], [[mstack-flow-autonomous-run]], [[mstack-flow-multi-phase-plan]], [[mstack-flow-visual-parity]]) · [[mstack-build]] · [[mstack-release-check]].
 
 ## Open
 

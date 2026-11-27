@@ -53,7 +53,7 @@ Reads a raw-material file (read-only) and grows a separate article file one agre
 
 **Decision: DROP** (synthesis §4.1). Listed in [[Dropped]]. The 03 shard doc suggested merging the three writing skills into one explore/exploit skill; synthesis overrides that with DROP.
 
-Reusable idea: the Grounding rule (no block leans on an unintroduced concept) is a candidate line for [[mstack-principle-minimize-reader-load]] and for [[mstack-unslop]].
+Reusable idea: the Grounding rule (no block leans on an unintroduced concept) is a candidate line for [[mstack-principle-minimize-reader-load]] and for [[mstack-humanize]].
 
 ## Related
 

@@ -41,7 +41,7 @@ Other skills say "publish to the tracker" or "run the verify command". Setup rec
 2. Task target: local markdown in `.scratch/<feature>/issues/` (default); optional tracker adapter: GitHub Issues or Azure DevOps Boards.
 3. Draft the L0 block and a short repo pointer block (tracker, glossary, verify command, flow override path).
 4. Show every write as a diff; wait for approval (human review for global files).
-5. Offer: `verify-<app>` skill (must be executed once), [[mstack-constraints]], optional git guardrail hook.
+5. Offer: `verify-<app>` skill (must be executed once), [[mstack-quality-bar]], optional git guardrail hook.
 6. Record decisions; re-runs update in place (idempotent).
 
 ## Open questions
@@ -52,4 +52,4 @@ Other skills say "publish to the tracker" or "run the verify command". Setup rec
 
 ## Related
 
-[[Cluster - Routing]] · [[mstack-always-on]] · [[mstack-start]] · [[mstack-constraints]] · [[mstack-writing-for-agents]] · [[ps-setup-pstack]]
+[[Cluster - Routing]] · [[mstack-always-on]] · [[mstack-start]] · [[mstack-quality-bar]] · [[mstack-write-for-ai]] · [[ps-setup-pstack]]

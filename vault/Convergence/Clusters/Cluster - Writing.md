@@ -4,7 +4,7 @@ name: Writing
 cluster_no: 11
 members: ["[[mp-writing-for-agents]]", "[[ps-technical-writing]]", "[[ps-unslop]]", "[[ao-documentation-and-adrs]]", "[[mp-domain-modeling]]", "[[ps-playbook-authoring-a-skill]]", "[[mp-wait-what]]", "[[ps-bro]]", "[[mp-writing-fragments]]", "[[mp-writing-shape]]", "[[mp-writing-beats]]"]
 base: "[[mp-writing-for-agents]]"
-target: ["[[mstack-writing-for-agents]]", "[[mstack-unslop]]", "[[mstack-domain-model]]"]
+target: ["[[mstack-write-for-ai]]", "[[mstack-humanize]]", "[[mstack-glossary]]"]
 tags: [cluster, cluster/writing, phase/writing]
 updated: 26/11/2026
 ---
@@ -57,13 +57,13 @@ Quotes:
 
 | Element | Source | Lands in |
 |---|---|---|
-| "When in doubt, delete. Keep only prose that changes a decision" as the pruning tie-breaker | [[ps-playbook-authoring-a-skill]] | [[mstack-writing-for-agents]] |
-| Token-conscious test ("if removing it wouldn't change agent behaviour, remove it") and progressive disclosure | Osmani `docs/skill-anatomy.md` | [[mstack-writing-for-agents]] |
-| Diátaxis one-mode rule + STE sentence limits as the structure layer | [[ps-technical-writing]] | [[mstack-unslop]] |
-| Stable rule ids so reviewers can cite "unslop 13" | [[ps-unslop]] | [[mstack-unslop]] |
-| ADR 3-part gate (hard to reverse, surprising without context, real trade-off) | [[mp-domain-modeling]] | [[mstack-domain-model]] |
-| "Match the existing convention first", default `docs/adr/`, supersede-don't-delete lifecycle | [[ao-documentation-and-adrs]] | [[mstack-domain-model]] |
-| Osmani Verification checklists (positive, checkable) kept; Rationalization tables rewritten as positive targets, keeping only checkable red flags | [[ao-documentation-and-adrs]] style | mstack authoring lint (see [[mstack-writing-for-agents]]) |
+| "When in doubt, delete. Keep only prose that changes a decision" as the pruning tie-breaker | [[ps-playbook-authoring-a-skill]] | [[mstack-write-for-ai]] |
+| Token-conscious test ("if removing it wouldn't change agent behaviour, remove it") and progressive disclosure | Osmani `docs/skill-anatomy.md` | [[mstack-write-for-ai]] |
+| Diátaxis one-mode rule + STE sentence limits as the structure layer | [[ps-technical-writing]] | [[mstack-humanize]] |
+| Stable rule ids so reviewers can cite "unslop 13" | [[ps-unslop]] | [[mstack-humanize]] |
+| ADR 3-part gate (hard to reverse, surprising without context, real trade-off) | [[mp-domain-modeling]] | [[mstack-glossary]] |
+| "Match the existing convention first", default `docs/adr/`, supersede-don't-delete lifecycle | [[ao-documentation-and-adrs]] | [[mstack-glossary]] |
+| Osmani Verification checklists (positive, checkable) kept; Rationalization tables rewritten as positive targets, keeping only checkable red flags | [[ao-documentation-and-adrs]] style | mstack authoring lint (see [[mstack-write-for-ai]]) |
 | "wait what" re-pitch as a typed steering handle | [[mp-wait-what]] | [[mstack-always-on]] (handle list) |
 
 ## Rejected
@@ -75,11 +75,11 @@ Quotes:
 
 ## Converges into
 
-- [[mstack-writing-for-agents]] (L1, model-invoked): fires when editing skills, CLAUDE.md, AGENTS.md. Stays quiet on ordinary docs.
-- [[mstack-unslop]] (L2, user-only): human-facing prose standard, technical-writing folded in.
-- [[mstack-domain-model]]: owns the ADR rule.
+- [[mstack-write-for-ai]] (L1, model-invoked): fires when editing skills, CLAUDE.md, AGENTS.md. Stays quiet on ordinary docs.
+- [[mstack-humanize]] (L2, user-only): human-facing prose standard, technical-writing folded in.
+- [[mstack-glossary]]: owns the ADR rule.
 - [[mstack-principle-minimize-reader-load]]: the reader-load test applies to docs as well as code.
-- [[mstack-commit-and-pr]] reuses the human-facing standard for PR bodies (see [[Cluster - PR and Commit]]).
+- [[mstack-commit]] reuses the human-facing standard for PR bodies (see [[Cluster - PR and Commit]]).
 
 Initiator role ([[mstack-start]]): proposes `- [ ] Run /unslop on docs and PR body` as an optional final step in [[mstack-flow-feature]], and `- [ ] Update ADR` only when the plan records a decision that passes the 3-part gate.
 

@@ -88,4 +88,4 @@ What goes where:
 - Clusters: [[Cluster - Implementation]], [[Cluster - Routing]]
 - Matt Pocock: [[mp-implement-spec]] (implementer sub-agents), [[mp-code-review]] (parallel sub-agents per axis), [[mp-research]] (background agent with a fresh context)
 - Osmani: [[ao-ref-orchestration-patterns]] (depth at most 1, no router persona), [[ao-agent-code-reviewer]], [[ao-command-build]]
-- mstack: [[mstack-ref-worker]], [[mstack-ref-orchestration]], [[mstack-always-on]], [[mstack-implement]], [[Dropped]]
+- mstack: [[mstack-ref-worker]], [[mstack-ref-orchestration]], [[mstack-always-on]], [[mstack-build]], [[Dropped]]

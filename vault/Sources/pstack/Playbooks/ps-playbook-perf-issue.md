@@ -10,7 +10,7 @@ phase: debugging
 invocation: by-reference
 tier: nice
 cluster: "[[Cluster - Performance]]"
-converges_into: ["[[mstack-measure]]"]
+converges_into: ["[[mstack-kpi]]"]
 tags: [skill, playbook, pack/pstack, phase/debugging, tier/nice]
 updated: 26/11/2026
 ---
@@ -54,10 +54,10 @@ Reply: baseline, post-fix, delta, artifact path.
 
 ## Convergence
 
-**Decision: NICE; folded into [[mstack-measure]]. No dedicated flow file in the draft list.**
+**Decision: NICE; folded into [[mstack-kpi]]. No dedicated flow file in the draft list.**
 
-- The seven mantras (ordered) → [[mstack-measure]] as the hypothesis order.
-- Baseline/post-fix/delta reply → [[mstack-measure]] and [[mstack-principle-explain-the-number]].
+- The seven mantras (ordered) → [[mstack-kpi]] as the hypothesis order.
+- Baseline/post-fix/delta reply → [[mstack-kpi]] and [[mstack-principle-explain-the-number]].
 - Osmani's MEASURE → IDENTIFY → FIX → VERIFY → GUARD adds the missing guard step.
 - The initiator composes a "perf fix" path from existing skills; if the user wants it as a named flow file, log it in [[Gaps]] (candidate `mstack-flow-perf-fix`).
 
@@ -66,16 +66,16 @@ Reply: baseline, post-fix, delta, artifact path.
 Initiator route: **perf fix** (one-off). Cues: "slow", "janky", "takes N seconds", a profile attached. If the user names a target to keep chasing, the initiator proposes [[mstack-flow-hillclimb]] instead.
 
 - [x] Restate the symptom as a number and the target → [[mstack-always-on]]
-- [x] Capture and vet a baseline on the real surface → [[mstack-measure]]
-- [ ] Existing trace or profile: read it, don't re-run → [[mstack-diagnose]] (trace-forensics reference)
-- [ ] Live process: instrument it → [[mstack-diagnose]] (runtime-forensics reference)
-- [x] Hypotheses in mantra order, cheapest first → [[mstack-measure]]
-- [ ] Fix crosses a function boundary: settle shape → [[mstack-domain-model]]
-- [x] Implement the smallest fix → [[mstack-implement]]
+- [x] Capture and vet a baseline on the real surface → [[mstack-kpi]]
+- [ ] Existing trace or profile: read it, don't re-run → [[mstack-root-cause-analysis]] (trace-forensics reference)
+- [ ] Live process: instrument it → [[mstack-root-cause-analysis]] (runtime-forensics reference)
+- [x] Hypotheses in mantra order, cheapest first → [[mstack-kpi]]
+- [ ] Fix crosses a function boundary: settle shape → [[mstack-glossary]]
+- [x] Implement the smallest fix → [[mstack-build]]
 - [x] Post-fix measurement and delta, explain the number → [[mstack-principle-explain-the-number]]
-- [ ] Add a regression guard (perf budget or test) → [[mstack-constraints]]
-- [x] Review the diff → [[mstack-review-diff]]
-- [x] PR with baseline, post-fix, delta, artifact path → [[mstack-commit-and-pr]]
+- [ ] Add a regression guard (perf budget or test) → [[mstack-quality-bar]]
+- [x] Review the diff → [[mstack-review]]
+- [x] PR with baseline, post-fix, delta, artifact path → [[mstack-commit]]
 
 ## Related
 

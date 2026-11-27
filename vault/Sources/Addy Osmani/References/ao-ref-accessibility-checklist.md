@@ -9,7 +9,7 @@ lines: 160
 phase: domain-specific
 invocation: by-reference
 tier: nice
-converges_into: ["[[mstack-ship]]", "[[mstack-principle-explain-the-number]]"]
+converges_into: ["[[mstack-release-check]]", "[[mstack-principle-explain-the-number]]"]
 tags: [skill, reference, pack/osmani, phase/domain-specific, tier/nice]
 updated: 26/11/2026
 ---
@@ -48,11 +48,11 @@ By reference, during an a11y audit or a pre-launch check of a UI.
 
 ## Convergence
 
-**Decision: NICE, optional web bundle (Q8).** Closest canonical target: [[mstack-ship]], which links it as an optional pre-launch item for UI projects. No other mstack target owns accessibility.
+**Decision: NICE, optional web bundle (Q8).** Closest canonical target: [[mstack-release-check]], which links it as an optional pre-launch item for UI projects. No other mstack target owns accessibility.
 
 | Part | Goes into |
 |---|---|
-| Whole checklist | Optional web bundle, linked from [[mstack-ship]] |
+| Whole checklist | Optional web bundle, linked from [[mstack-release-check]] |
 | "Don't round a failing number up" | [[mstack-principle-explain-the-number]] (generalised) |
 
 **Initiator step:** only offered (unticked) for repos with a UI.

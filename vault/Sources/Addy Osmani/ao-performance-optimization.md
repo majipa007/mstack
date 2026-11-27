@@ -10,7 +10,7 @@ phase: testing-verification
 invocation: model
 tier: nice
 cluster: "[[Cluster - Performance]]"
-converges_into: ["[[mstack-measure]]", "[[mstack-flow-hillclimb]]"]
+converges_into: ["[[mstack-kpi]]", "[[mstack-flow-hillclimb]]"]
 tags: [skill, pack/osmani, phase/testing-verification, tier/nice]
 updated: 26/11/2026
 ---
@@ -54,16 +54,16 @@ Model-invoked: "when performance requirements exist, when you suspect performanc
 
 ## Convergence
 
-**Decision: NICE, grafted into [[mstack-measure]].** Base is pstack's [[ps-benchmark-checklist]] + [[ps-principle-explain-the-number]] + [[ps-playbook-hillclimb]]; this skill supplies the loop and the ledger.
+**Decision: NICE, grafted into [[mstack-kpi]].** Base is pstack's [[ps-benchmark-checklist]] + [[ps-principle-explain-the-number]] + [[ps-playbook-hillclimb]]; this skill supplies the loop and the ledger.
 
 | Part | Goes into |
 |---|---|
-| MEASURE → IDENTIFY → FIX → VERIFY → GUARD loop | [[mstack-measure]] procedure |
-| Keep/revert table, "Neutral is a revert", correctness gates the metric | [[mstack-measure]] decision rule + [[mstack-flow-hillclimb]] |
+| MEASURE → IDENTIFY → FIX → VERIFY → GUARD loop | [[mstack-kpi]] procedure |
+| Keep/revert table, "Neutral is a revert", correctness gates the metric | [[mstack-kpi]] decision rule + [[mstack-flow-hillclimb]] |
 | Beat the noise (variance vs delta) | [[mstack-principle-explain-the-number]] |
-| Attempt ledger (PR or `PERF.md`) | [[mstack-measure]] reply contract |
-| "No evidence, no optimisation" | [[mstack-measure]] stays-quiet case (unmeasured "make it fast" routes to [[mstack-diagnose]]) |
-| Anti-pattern signatures, `EXPLAIN ANALYZE`, pool and cache rules | Lazy reference behind [[mstack-measure]] (from [[ao-ref-performance-checklist]]) |
+| Attempt ledger (PR or `PERF.md`) | [[mstack-kpi]] reply contract |
+| "No evidence, no optimisation" | [[mstack-kpi]] stays-quiet case (unmeasured "make it fast" routes to [[mstack-root-cause-analysis]]) |
+| Anti-pattern signatures, `EXPLAIN ANALYZE`, pool and cache rules | Lazy reference behind [[mstack-kpi]] (from [[ao-ref-performance-checklist]]) |
 | CWV budgets and Lighthouse CI guard | Optional web bundle, pending Q8 |
 
 **Initiator step:** for a task classified as "performance", [[mstack-start]] instantiates [[mstack-flow-hillclimb]] with the baseline step pre-ticked and non-removable without an explicit user override.

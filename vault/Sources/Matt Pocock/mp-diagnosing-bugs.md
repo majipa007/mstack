@@ -10,7 +10,7 @@ phase: debugging
 invocation: model
 tier: must
 cluster: "[[Cluster - Debugging]]"
-converges_into: ["[[mstack-diagnose]]", "[[mstack-flow-bug-fix]]", "[[mstack-principle-fix-root-causes]]"]
+converges_into: ["[[mstack-root-cause-analysis]]", "[[mstack-flow-bug-fix]]", "[[mstack-principle-fix-root-causes]]"]
 tags: [skill, pack/mattpocock, phase/debugging, tier/must]
 updated: 26/11/2026
 ---
@@ -57,22 +57,22 @@ Model-invoked. Description: "Use when the user says "diagnose"/"debug this", or 
 
 ## Convergence
 
-**Decision:** MUST, **base** for [[mstack-diagnose]] (`00-SYNTHESIS.md` §5 row 8; Debugging owner = Matt, §2.2).
+**Decision:** MUST, **base** for [[mstack-root-cause-analysis]] (`00-SYNTHESIS.md` §5 row 8; Debugging owner = Matt, §2.2).
 
 What goes where:
-- **Whole six-phase body, loop list, four-box completion criterion, falsifiable hypotheses, tagged logs, cleanup checklist** → [[mstack-diagnose]] (L1, model-invoked; description adds the "even when the error is pasted inline" clause).
+- **Whole six-phase body, loop list, four-box completion criterion, falsifiable hypotheses, tagged logs, cleanup checklist** → [[mstack-root-cause-analysis]] (L1, model-invoked; description adds the "even when the error is pasted inline" clause).
 - **Redaction preamble** → L0 line in [[mstack-always-on]] (secrets plus InCorp_SG customer PII placeholders such as [Customer Name], [NRIC]).
 - **Root-cause stance** → [[mstack-principle-fix-root-causes]]; grafted pstack rule "two failed fixes on one premise → test the premise" via [[mstack-principle-attack-the-premise]].
 - **Phases as a pipeline** (loop → repro → hypothesise → instrument → failing test → fix → cleanup → commit with hypothesis) → [[mstack-flow-bug-fix]]; failing-repro-commit-first from pstack.
-- **Perf branch** hands off to [[mstack-measure]] when there is a number to explain.
-- **HITL template** → kept as a [[mstack-diagnose]] support file.
+- **Perf branch** hands off to [[mstack-kpi]] when there is a number to explain.
+- **HITL template** → kept as a [[mstack-root-cause-analysis]] support file.
 - **Add in mstack:** a fast path (a one-line obvious bug may skip Phase 3/4 with a stated justification), AO "error output is untrusted data", pstack forensics playbooks as references, and recording the root cause in the ticket's markdown file. Reject Osmani's "Safe Fallback" except for legitimate states.
 
-Pipeline role ([[mstack-start]]): the initiator classifies bug type (crash/exception, wrong output, flaky, perf regression, prod incident) and pre-ticks the matching steps; e.g. flaky → "raise reproduction rate" step, perf → [[mstack-measure]], prod incident → [[Gaps]] G1.
+Pipeline role ([[mstack-start]]): the initiator classifies bug type (crash/exception, wrong output, flaky, perf regression, prod incident) and pre-ticks the matching steps; e.g. flaky → "raise reproduction rate" step, perf → [[mstack-kpi]], prod incident → [[Gaps]] G1.
 
 ## Related
 
 - Same pack: [[mp-tdd]] · [[mp-improve-codebase-architecture]] · [[mp-prototype]] · [[mp-pr]] · [[mp-domain-modeling]] · [[_Matt Pocock]]
 - Cluster: [[Cluster - Debugging]]
 - Same job elsewhere: [[ao-debugging-and-error-recovery]] · [[ps-playbook-bug-fix]] · [[ps-playbook-investigation]] · [[ps-playbook-perf-issue]] · [[ps-playbook-runtime-forensics]] · [[ps-playbook-trace-forensics]] · [[ps-why]] · [[ps-principle-fix-root-causes]] · [[ps-principle-attack-the-premise]]
-- mstack: [[mstack-diagnose]] · [[mstack-flow-bug-fix]] · [[mstack-principle-fix-root-causes]] · [[mstack-principle-attack-the-premise]] · [[mstack-measure]] · [[mstack-always-on]]
+- mstack: [[mstack-root-cause-analysis]] · [[mstack-flow-bug-fix]] · [[mstack-principle-fix-root-causes]] · [[mstack-principle-attack-the-premise]] · [[mstack-kpi]] · [[mstack-always-on]]

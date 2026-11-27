@@ -10,7 +10,7 @@ phase: writing
 invocation: user-only
 tier: nice
 cluster: "[[Cluster - Writing]]"
-converges_into: ["[[mstack-unslop]]", "[[mstack-commit-and-pr]]", "[[mstack-principle-minimize-reader-load]]"]
+converges_into: ["[[mstack-humanize]]", "[[mstack-commit]]", "[[mstack-principle-minimize-reader-load]]"]
 tags: [skill, pack/pstack, phase/writing, tier/nice]
 updated: 26/11/2026
 ---
@@ -53,10 +53,10 @@ Owns structure and syntax of human-facing docs, RFCs, readmes, PR descriptions a
 
 ## Convergence
 
-**Decision: NICE, merge with `unslop` into the single human-facing writing skill [[mstack-unslop]] (L2).** Synthesis cluster 11 splits writing into two jobs: agent-facing ([[mstack-writing-for-agents]], Matt) and human-facing (this skill plus unslop).
+**Decision: NICE, merge with `unslop` into the single human-facing writing skill [[mstack-humanize]] (L2).** Synthesis cluster 11 splits writing into two jobs: agent-facing ([[mstack-write-for-ai]], Matt) and human-facing (this skill plus unslop).
 
-- Into [[mstack-unslop]]: the four layers as the "structure" half (Diátaxis one-mode rule, Google sentence rules, STE length limits, Global English ambiguity rules) and the release valve. Catalogue half comes from [[ps-unslop]].
-- Into [[mstack-commit-and-pr]]: the PR-body-as-one-minute-briefing rule, "link logs, don't paste them", and "counts true at the landing commit with the regenerating command".
+- Into [[mstack-humanize]]: the four layers as the "structure" half (Diátaxis one-mode rule, Google sentence rules, STE length limits, Global English ambiguity rules) and the release valve. Catalogue half comes from [[ps-unslop]].
+- Into [[mstack-commit]]: the PR-body-as-one-minute-briefing rule, "link logs, don't paste them", and "counts true at the landing commit with the regenerating command".
 - Into [[mstack-principle-minimize-reader-load]]: "tired engineer, first read" as the test sentence.
 - Not kept: tabs-for-code-snippets house rule.
 - Initiator: "doc mode chosen (Diátaxis)" as a checkbox on docs tasks; PR-body rules ride along with the commit-and-pr step in every code flow.
@@ -67,4 +67,4 @@ Owns structure and syntax of human-facing docs, RFCs, readmes, PR descriptions a
 - Cluster: [[Cluster - Writing]], [[Cluster - PR and Commit]]
 - Matt Pocock: [[mp-writing-for-agents]], [[mp-pr]], [[mp-wait-what]], [[mp-domain-modeling]] (ADR gate)
 - Addy Osmani: [[ao-documentation-and-adrs]], [[ao-git-workflow-and-versioning]]
-- mstack: [[mstack-unslop]], [[mstack-commit-and-pr]], [[mstack-writing-for-agents]], [[mstack-principle-minimize-reader-load]]
+- mstack: [[mstack-humanize]], [[mstack-commit]], [[mstack-write-for-ai]], [[mstack-principle-minimize-reader-load]]

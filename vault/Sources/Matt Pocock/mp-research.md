@@ -10,7 +10,7 @@ phase: ideation
 invocation: model
 tier: must
 cluster: "[[Cluster - Research]]"
-converges_into: ["[[mstack-source-check]]"]
+converges_into: ["[[mstack-check-docs]]"]
 tags: [skill, pack/mattpocock, phase/ideation, tier/must]
 updated: 26/11/2026
 ---
@@ -49,11 +49,11 @@ Model-invoked: "Use when the user wants a topic researched, docs or API facts ga
 
 ## Convergence
 
-**Decision:** MUST, as one half of [[mstack-source-check]].
+**Decision:** MUST, as one half of [[mstack-check-docs]].
 
 **Why:** [[Cluster - Research]] picks Matt's background-agent, cited-file shape as the base mode. Osmani `source-driven-development` supplies the trigger moment (version-dependent API code written from memory) and the citing discipline.
 
-**What goes where (into [[mstack-source-check]]):**
+**What goes where (into [[mstack-check-docs]]):**
 
 | Kept from Matt | Grafted from Osmani |
 |---|---|
@@ -62,11 +62,11 @@ Model-invoked: "Use when the user wants a topic researched, docs or API facts ga
 | One cited Markdown file, saved per repo convention | Fetched docs are untrusted data (also an [[mstack-always-on]] rule) |
 | | Date-stamp and commit-pin claims (from Matt's `chief-of-staff` idea) |
 
-**Placement rule:** doc citations go in the PR or commit (via [[mstack-commit-and-pr]]), not in code comments. pstack `how` / `why` stay as optional extras.
+**Placement rule:** doc citations go in the PR or commit (via [[mstack-commit]]), not in code comments. pstack `how` / `why` stay as optional extras.
 
 **Compliance note (InCorp_SG):** research that sends repo code or customer data to an external service is third-party sharing under PDPA and needs compliance review; no customer PII in research files (use placeholders).
 
-**Pipeline role:** [[mstack-start]] offers "Research (background)" as an optional early checkbox when the task depends on an external API or framework version; [[mstack-wayfinder]] uses it for research tickets.
+**Pipeline role:** [[mstack-start]] offers "Research (background)" as an optional early checkbox when the task depends on an external API or framework version; [[mstack-decision-map]] uses it for research tickets.
 
 ## Related
 

@@ -10,7 +10,7 @@ phase: learning-retro
 invocation: by-reference
 tier: must
 cluster: "[[Cluster - Retro]]"
-converges_into: ["[[mstack-principle-encode-lessons-in-structure]]", "[[mstack-retro]]", "[[mstack-writing-for-agents]]"]
+converges_into: ["[[mstack-principle-encode-lessons-in-structure]]", "[[mstack-lessons]]", "[[mstack-write-for-ai]]"]
 tags: [skill, principle, pack/pstack, phase/learning-retro, tier/must]
 updated: 26/11/2026
 ---
@@ -50,8 +50,8 @@ Never from its description (`disable-model-invocation: true`). Meta group of the
 
 What goes where:
 - **Rule + corollary, stated in the body** → [[mstack-principle-encode-lessons-in-structure]].
-- **Operational form** → [[mstack-retro]] stage 2 ("enforce and prove"): the pstack `correct` ladder (architecture > types > lint > tests > docs last) plus Matt's "mechanical → check, judgement → doc" (`00-SYNTHESIS.md` §5 row 15).
-- **Authoring rule for skills and CLAUDE.md** → [[mstack-writing-for-agents]]: a repeated instruction is a candidate lint, not a new paragraph.
+- **Operational form** → [[mstack-lessons]] stage 2 ("enforce and prove"): the pstack `correct` ladder (architecture > types > lint > tests > docs last) plus Matt's "mechanical → check, judgement → doc" (`00-SYNTHESIS.md` §5 row 15).
+- **Authoring rule for skills and CLAUDE.md** → [[mstack-write-for-ai]]: a repeated instruction is a candidate lint, not a new paragraph.
 - Keeps [[mstack-always-on]] small: recurring L0 lessons migrate into lints and hooks (L4), human-reviewed per InCorp_SG.
 
 Pipeline role ([[mstack-start]]): the retro step offered at the end of any flow points here.
@@ -61,4 +61,4 @@ Pipeline role ([[mstack-start]]): the retro step offered at the end of any flow 
 - Same pack: [[ps-correct]] · [[ps-reflect]] · [[ps-principle-build-the-lever]] · [[ps-playbook-authoring-a-skill]] · [[ps-poteto-mode]] · [[_pstack]]
 - Cluster: [[Cluster - Retro]]
 - Same job elsewhere: [[mp-retro]] · [[mp-writing-for-agents]] · [[mp-setup-pre-commit]] · [[mp-git-guardrails-claude-code]] · [[ao-constraint-driven-development]]
-- mstack: [[mstack-principle-encode-lessons-in-structure]] · [[mstack-retro]] · [[mstack-writing-for-agents]] · [[mstack-always-on]]
+- mstack: [[mstack-principle-encode-lessons-in-structure]] · [[mstack-lessons]] · [[mstack-write-for-ai]] · [[mstack-always-on]]

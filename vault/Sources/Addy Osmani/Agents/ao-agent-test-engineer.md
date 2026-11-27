@@ -10,7 +10,7 @@ phase: testing-verification
 invocation: user-only
 tier: nice
 cluster: "[[Cluster - TDD]]"
-converges_into: ["[[mstack-tdd]]", "[[mstack-ship]]"]
+converges_into: ["[[mstack-test-first]]", "[[mstack-release-check]]"]
 tags: [skill, agent, pack/osmani, phase/testing-verification, tier/nice]
 updated: 26/11/2026
 ---
@@ -56,11 +56,11 @@ User-driven. Spawned by `/ship` ([[ao-command-ship]]) for coverage-gap analysis,
 
 | Part | Goes into |
 |---|---|
-| Prove-It, fix-blind reproduction sub-agent | [[mstack-tdd]] and [[mstack-diagnose]] (repro before fix) |
-| Scenario matrix incl. concurrency | [[mstack-tdd]] checklist |
+| Prove-It, fix-blind reproduction sub-agent | [[mstack-test-first]] and [[mstack-root-cause-analysis]] (repro before fix) |
+| Scenario matrix incl. concurrency | [[mstack-test-first]] checklist |
 | "Never fails = useless" | [[mstack-principle-test-behavior]] (fail for the intended reason) |
-| Coverage-gap leaf in the fan-out | [[mstack-ship]] (only when the skip heuristic says non-trivial) |
-| Test-level ladder | [[mstack-tdd]], subordinate to MP's integration-first stance |
+| Coverage-gap leaf in the fan-out | [[mstack-release-check]] (only when the skip heuristic says non-trivial) |
+| Test-level ladder | [[mstack-test-first]], subordinate to MP's integration-first stance |
 
 **Initiator step:** in [[mstack-flow-bug-fix]], [[mstack-start]] pre-ticks "failing repro test first (fix-blind)" before the fix step.
 

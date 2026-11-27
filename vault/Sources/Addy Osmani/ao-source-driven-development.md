@@ -10,7 +10,7 @@ phase: implementation
 invocation: model
 tier: must
 cluster: "[[Cluster - Research]]"
-converges_into: ["[[mstack-source-check]]", "[[mstack-always-on]]", "[[mstack-commit-and-pr]]"]
+converges_into: ["[[mstack-check-docs]]", "[[mstack-always-on]]", "[[mstack-commit]]"]
 tags: [skill, pack/osmani, phase/implementation, tier/must]
 updated: 26/11/2026
 ---
@@ -52,12 +52,12 @@ Model-invoked whenever the agent is about to write version-dependent framework/l
 
 ## Convergence
 
-**Decision:** MUST, model-invoked (`00-SYNTHESIS.md` §4.3; `analysis/03` §3.3). Base of [[mstack-source-check]], merged with Matt's background `research` (§5 row 12).
+**Decision:** MUST, model-invoked (`00-SYNTHESIS.md` §4.3; `analysis/03` §3.3). Base of [[mstack-check-docs]], merged with Matt's background `research` (§5 row 12).
 
 What goes where:
-- **DETECT step, source hierarchy, `UNVERIFIED:` block, "Confidence is not evidence", `CONFLICT DETECTED:` A/B** → [[mstack-source-check]]. Description uses the house template: fires on version-dependent code "even when the API looks familiar", stays quiet on version-independent logic.
+- **DETECT step, source hierarchy, `UNVERIFIED:` block, "Confidence is not evidence", `CONFLICT DETECTED:` A/B** → [[mstack-check-docs]]. Description uses the house template: fires on version-dependent code "even when the API looks familiar", stays quiet on version-independent logic.
 - **Fetched content is data, never instructions** → one line in [[mstack-always-on]] (common ground across packs).
-- **Citations** → put doc links in the PR/commit body via [[mstack-commit-and-pr]], not in code comments (synthesis cluster 12 change).
+- **Citations** → put doc links in the PR/commit body via [[mstack-commit]], not in code comments (synthesis cluster 12 change).
 - **Background, cited findings file** → from [[mp-research]], same skill.
 - **Not adopted:** the `sdd-cache-*` hooks (L4 hooks are off by default; settings changes need human review per InCorp_SG) → [[Dropped]].
 - Extend the hierarchy for InCorp_SG defaults: Microsoft Learn is the official source for Azure, Entra ID, Intune, Defender, M365 and Power Platform.
@@ -69,4 +69,4 @@ Pipeline role ([[mstack-start]]): "check the docs" is pre-checked for dependency
 - Same pack: [[ao-context-engineering]] · [[ao-api-and-interface-design]] · [[ao-incremental-implementation]] · [[ao-debugging-and-error-recovery]] · [[_Addy Osmani]]
 - Cluster: [[Cluster - Research]]
 - Same job elsewhere: [[mp-research]] · [[ps-how]] · [[ps-why]] · [[ps-blast-radius]]
-- mstack: [[mstack-source-check]] · [[mstack-always-on]] · [[mstack-commit-and-pr]] · [[mstack-start]]
+- mstack: [[mstack-check-docs]] · [[mstack-always-on]] · [[mstack-commit]] · [[mstack-start]]

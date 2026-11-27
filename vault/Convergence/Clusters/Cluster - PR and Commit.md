@@ -4,7 +4,7 @@ name: PR and Commit
 cluster_no: 18
 members: ["[[mp-pr]]", "[[ps-playbook-opening-a-pr]]", "[[ao-git-workflow-and-versioning]]", "[[ao-code-review-and-quality]]", "[[ps-playbook-shipping]]", "[[mp-setup-pre-commit]]", "[[mp-git-guardrails-claude-code]]"]
 base: "[[mp-pr]]"
-target: ["[[mstack-commit-and-pr]]", "[[mstack-ship]]", "[[mstack-ref-worker]]"]
+target: ["[[mstack-commit]]", "[[mstack-release-check]]", "[[mstack-ref-worker]]"]
 tags: [cluster, cluster/pr-and-commit, phase/shipping-ops]
 updated: 26/11/2026
 ---
@@ -56,15 +56,15 @@ Quotes:
 
 | Element | Source | Lands in |
 |---|---|---|
-| Title `type(scope): subject` | [[ps-playbook-opening-a-pr]] | [[mstack-commit-and-pr]] |
-| `## Why` first; heading order; 40-line cap; link logs, don't paste | [[ps-playbook-opening-a-pr]] | [[mstack-commit-and-pr]] PR template |
-| "Didn't touch" list under Scope | [[ao-git-workflow-and-versioning]] | [[mstack-commit-and-pr]] |
-| Atomic commits; split a messy tree; stage only touched files, never `git add -A` | [[ao-git-workflow-and-versioning]] | [[mstack-commit-and-pr]] commit half |
-| Filename-only staged secret scan (prints names, not values) | [[ao-git-workflow-and-versioning]] | [[mstack-commit-and-pr]]; extend pattern for InCorp_SG (connection strings, SAS tokens) and customer PII |
-| Description clause "even when the diff is pasted inline and the message seems easy" | [[ao-git-workflow-and-versioning]] | [[mstack-commit-and-pr]] description |
-| Doc citations go in the commit/PR, not code comments | [[Cluster - Research]] resolution | [[mstack-commit-and-pr]] |
-| Failing-repro commit before fix commit | [[ps-playbook-bug-fix]] | [[mstack-commit-and-pr]] + [[mstack-flow-bug-fix]] |
-| Bottom-up landing of a verified stack | [[ps-playbook-shipping]] | [[mstack-ship]] |
+| Title `type(scope): subject` | [[ps-playbook-opening-a-pr]] | [[mstack-commit]] |
+| `## Why` first; heading order; 40-line cap; link logs, don't paste | [[ps-playbook-opening-a-pr]] | [[mstack-commit]] PR template |
+| "Didn't touch" list under Scope | [[ao-git-workflow-and-versioning]] | [[mstack-commit]] |
+| Atomic commits; split a messy tree; stage only touched files, never `git add -A` | [[ao-git-workflow-and-versioning]] | [[mstack-commit]] commit half |
+| Filename-only staged secret scan (prints names, not values) | [[ao-git-workflow-and-versioning]] | [[mstack-commit]]; extend pattern for InCorp_SG (connection strings, SAS tokens) and customer PII |
+| Description clause "even when the diff is pasted inline and the message seems easy" | [[ao-git-workflow-and-versioning]] | [[mstack-commit]] description |
+| Doc citations go in the commit/PR, not code comments | [[Cluster - Research]] resolution | [[mstack-commit]] |
+| Failing-repro commit before fix commit | [[ps-playbook-bug-fix]] | [[mstack-commit]] + [[mstack-flow-bug-fix]] |
+| Bottom-up landing of a verified stack | [[ps-playbook-shipping]] | [[mstack-release-check]] |
 | PR rules repeated for subagents | pstack `worker.md` | [[mstack-ref-worker]] |
 
 ## Rejected
@@ -73,12 +73,12 @@ Quotes:
 - Osmani's changelog/semver depth in the default skill: keep as a reference section; most InCorp_SG repos are not versioned libraries.
 - [[mp-setup-pre-commit]]: JS-only Husky setup. [[Dropped]].
 - [[mp-git-guardrails-claude-code]] as a default: it is a hook and edits harness settings. Optional, offered by [[mstack-setup]] only after **human review** (InCorp_SG).
-- Built-in `ship` overlap: mstack names its release command `mstack-ship`, never bare `ship`.
+- Built-in `ship` overlap: mstack names its release command `mstack-release-check`, never bare `ship`.
 
 ## Converges into
 
-- [[mstack-commit-and-pr]] (L1, model-invoked): fires on commit message, PR body, split commits, even when the diff is pasted. Stays quiet on "what broke" and review requests.
-- [[mstack-ship]] (L2): stack landing, release gate.
+- [[mstack-commit]] (L1, model-invoked): fires on commit message, PR body, split commits, even when the diff is pasted. Stays quiet on "what broke" and review requests.
+- [[mstack-release-check]] (L2): stack landing, release gate.
 - [[mstack-ref-worker]] (L3): the subagent copy of the PR rules.
 
 Initiator role ([[mstack-start]]): every code flow ends `- [ ] commit-and-pr` before `- [ ] /retro`. The checklist row shows the chosen defaults (draft or ready, title type) so the user can flip them per task.

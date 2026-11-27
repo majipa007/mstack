@@ -10,7 +10,7 @@ phase: spec-planning
 invocation: model
 tier: nice
 cluster: "[[Cluster - Spec]]"
-converges_into: ["[[mstack-spec]]", "[[mstack-tickets]]", "[[mstack-flow-multi-phase-plan]]"]
+converges_into: ["[[mstack-requirements]]", "[[mstack-task-list]]", "[[mstack-flow-multi-phase-plan]]"]
 tags: [skill, pack/osmani, phase/spec-planning, tier/nice]
 updated: 26/11/2026
 ---
@@ -56,11 +56,11 @@ Model-invoked. The description covers: a new project, feature or significant cha
 **Decision:** graft onto Matt's `to-spec` base (`00-SYNTHESIS.md` §5 row 2).
 
 What goes where:
-- **Assumptions block, Always / Ask first / Never boundaries, Out of Scope (Deferred), delta specs with Status, success-criteria reframing, version label** → [[mstack-spec]]. Seed "Ask first" with the InCorp_SG list: production credentials, API keys, live firewall/network rules, PDPA personal-data handling (retention, cross-border transfer, third-party sharing).
-- **Capability map (Phase 0)** → [[mstack-spec]] scope-check step, and the opening of [[mstack-flow-multi-phase-plan]] when the initiator classifies a task as multi-capability.
-- **Phases 2-3 (plan, tasks)** → [[mstack-tickets]] only; not repeated in the spec skill.
+- **Assumptions block, Always / Ask first / Never boundaries, Out of Scope (Deferred), delta specs with Status, success-criteria reframing, version label** → [[mstack-requirements]]. Seed "Ask first" with the InCorp_SG list: production credentials, API keys, live firewall/network rules, PDPA personal-data handling (retention, cross-border transfer, third-party sharing).
+- **Capability map (Phase 0)** → [[mstack-requirements]] scope-check step, and the opening of [[mstack-flow-multi-phase-plan]] when the initiator classifies a task as multi-capability.
+- **Phases 2-3 (plan, tasks)** → [[mstack-task-list]] only; not repeated in the spec skill.
 - **Rejected:** Commands, Project Structure and Code Style sections (they belong in CLAUDE.md, set up by [[mstack-setup]]); per-phase human gates for every change (the initiator's one confirmation covers the pipeline; spec approval stays a gate).
-- Input contract: [[mstack-spec]] reads the intent artefact from [[mstack-grilling]].
+- Input contract: [[mstack-requirements]] reads the intent artefact from [[mstack-deep-dive]].
 
 Pipeline role ([[mstack-start]]): "write spec" is pre-checked for feature tasks above a few files, offered as "delta spec" when a shipped spec exists, and unchecked for 1-2 file changes and most bug fixes.
 
@@ -69,4 +69,4 @@ Pipeline role ([[mstack-start]]): "write spec" is pre-checked for feature tasks 
 - Same pack: [[ao-command-spec]] · [[ao-command-build]] · [[ao-planning-and-task-breakdown]] · [[ao-interview-me]] · [[ao-idea-refine]] · [[ao-context-engineering]] · [[_Addy Osmani]]
 - Cluster: [[Cluster - Spec]]
 - Same job elsewhere: [[mp-to-spec]] · [[mp-grill-with-docs]] · [[mp-wayfinder]] · [[ps-playbook-multi-phase-plan]] · [[ps-playbook-feature]]
-- mstack: [[mstack-spec]] · [[mstack-tickets]] · [[mstack-flow-feature]] · [[mstack-flow-multi-phase-plan]] · [[mstack-start]]
+- mstack: [[mstack-requirements]] · [[mstack-task-list]] · [[mstack-flow-feature]] · [[mstack-flow-multi-phase-plan]] · [[mstack-start]]

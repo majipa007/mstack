@@ -10,7 +10,7 @@ phase: shipping-ops
 invocation: by-reference
 tier: must
 cluster: "[[Cluster - PR and Commit]]"
-converges_into: ["[[mstack-commit-and-pr]]"]
+converges_into: ["[[mstack-commit]]"]
 tags: [skill, playbook, pack/pstack, phase/shipping-ops, tier/must]
 updated: 26/11/2026
 ---
@@ -51,25 +51,25 @@ Read by path as the last step of Bug fix, Feature, Refactoring, Perf issue, Hill
 
 ## Convergence
 
-**Decision: MUST as a graft into [[mstack-commit-and-pr]]** (Matt `pr` is the base, synthesis cluster 18).
+**Decision: MUST as a graft into [[mstack-commit]]** (Matt `pr` is the base, synthesis cluster 18).
 
 - Graft: title format, 40-line cap, heading order with Why first, Tradeoffs restricted to rejected alternatives, Blast Radius heading.
 - Matt adds evidence tiers and one-way/two-way door; Osmani adds commit discipline, "DIDN'T TOUCH" list and filename-only secret scan.
-- `/deslop` replaced by optional [[mstack-unslop]] for prose and built-in `/simplify` for code ([[Delegated to Built-ins]]).
+- `/deslop` replaced by optional [[mstack-humanize]] for prose and built-in `/simplify` for code ([[Delegated to Built-ins]]).
 - Draft vs ready left to the user (Q15).
 
 ## As an mstack flow
 
 Not a route on its own: it is the **terminal block** the initiator appends to every code-changing flow. Cues if asked directly: "open a PR", "write the PR body".
 
-- [x] Confirm worktree/branch off trunk with no unrelated changes → [[mstack-commit-and-pr]]
-- [x] Small landable commits, staged by file (never `git add -A`) → [[mstack-commit-and-pr]]
+- [x] Confirm worktree/branch off trunk with no unrelated changes → [[mstack-commit]]
+- [x] Small landable commits, staged by file (never `git add -A`) → [[mstack-commit]]
 - [ ] Code cleanup pass → built-in `/simplify` ([[Delegated to Built-ins]])
-- [x] Secret / PII scan on the diff (placeholders only) → [[mstack-commit-and-pr]]
-- [x] Title `type(scope): subject` → [[mstack-commit-and-pr]]
-- [x] Body: Why, What changed, Scope, Tradeoffs, Blast Radius, Verification (≤40 lines) → [[mstack-commit-and-pr]]
-- [ ] Blast-radius evidence ladder for risky changes → [[mstack-blast-radius]]
-- [ ] Open as draft instead of ready (user preference) → [[mstack-commit-and-pr]]
+- [x] Secret / PII scan on the diff (placeholders only) → [[mstack-commit]]
+- [x] Title `type(scope): subject` → [[mstack-commit]]
+- [x] Body: Why, What changed, Scope, Tradeoffs, Blast Radius, Verification (≤40 lines) → [[mstack-commit]]
+- [ ] Blast-radius evidence ladder for risky changes → [[mstack-impact-check]]
+- [ ] Open as draft instead of ready (user preference) → [[mstack-commit]]
 - [x] Tick the PR step in the plan file → [[mstack-start]]
 
 ## Related

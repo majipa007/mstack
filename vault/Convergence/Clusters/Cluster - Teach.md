@@ -4,7 +4,7 @@ name: Teach
 cluster_no: 13
 members: ["[[mp-teach]]", "[[ps-teach]]", "[[ps-how]]", "[[ps-why]]"]
 base: "none (not a real overlap)"
-target: ["[[Dropped]]", "[[Gaps]]", "[[mstack-source-check]]"]
+target: ["[[Dropped]]", "[[Gaps]]", "[[mstack-check-docs]]"]
 tags: [cluster, cluster/teach, phase/learning-retro]
 updated: 26/11/2026
 ---
@@ -45,8 +45,8 @@ None. They contradict on quizzes only because they serve different goals. If eit
 
 | Element | Source | Lands in |
 |---|---|---|
-| Progressive diagrams ("draw it three times", one new part per redraw) | [[ps-teach]] | [[mstack-source-check]] `how` mode output; also useful in [[mstack-commit-and-pr]] visual summaries |
-| Explanation = `how` (structure) + `why` (history) | [[ps-teach]] | [[mstack-source-check]] modes |
+| Progressive diagrams ("draw it three times", one new part per redraw) | [[ps-teach]] | [[mstack-check-docs]] `how` mode output; also useful in [[mstack-commit]] visual summaries |
+| Explanation = `how` (structure) + `why` (history) | [[ps-teach]] | [[mstack-check-docs]] modes |
 
 ## Rejected
 
@@ -56,7 +56,7 @@ None. They contradict on quizzes only because they serve different goals. If eit
 ## Converges into
 
 - [[mp-teach]] → [[Dropped]].
-- [[ps-teach]] → [[Gaps]] (candidate `/explain`); its diagram rule grafts into [[mstack-source-check]].
+- [[ps-teach]] → [[Gaps]] (candidate `/explain`); its diagram rule grafts into [[mstack-check-docs]].
 
 Initiator role ([[mstack-start]]): none by default. If `/explain` is built, the initiator could offer `- [ ] Explain the subsystem before changing it` for brownfield work in an unfamiliar area.
 

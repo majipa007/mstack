@@ -10,7 +10,7 @@ phase: learning-retro
 invocation: user-only
 tier: nice
 cluster: "[[Cluster - Handoff and Resume]]"
-converges_into: ["[[mstack-recall]]"]
+converges_into: ["[[mstack-catch-up]]"]
 tags: [skill, pack/pstack, phase/learning-retro, tier/nice]
 updated: 26/11/2026
 ---
@@ -55,11 +55,11 @@ User-only: "recall my work on X", "catch me up", "where did I leave off", before
 
 ## Convergence
 
-**Decision: NICE. Keep as user-only [[mstack-recall]]. PDPA-flagged.**
+**Decision: NICE. Keep as user-only [[mstack-catch-up]]. PDPA-flagged.**
 
 Why: `00-SYNTHESIS.md` §8.4 lists `/recall (PS; PDPA-flagged, workspace-scoped, redact PII)` under Learn, and Q16 asks whether to keep transcript mining at all.
 
-What goes into [[mstack-recall]]:
+What goes into [[mstack-catch-up]]:
 
 - Classify-then-route, scope lock, two-record model, status tags, live verification, output contract.
 - Transcript path → Claude Code `~/.claude/projects/<slug>/<session>.jsonl`.

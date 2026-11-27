@@ -10,7 +10,7 @@ phase: debugging
 invocation: by-reference
 tier: nice
 cluster: "[[Cluster - Debugging]]"
-converges_into: ["[[mstack-diagnose]]"]
+converges_into: ["[[mstack-root-cause-analysis]]"]
 tags: [skill, playbook, pack/pstack, phase/debugging, tier/nice]
 updated: 26/11/2026
 ---
@@ -51,7 +51,7 @@ Read by path when `/poteto-mode` matches the task to "Runtime forensics" in its 
 
 ## Convergence
 
-**Decision: NICE, a reference file under [[mstack-diagnose]]** (analysis/06 §5.3).
+**Decision: NICE, a reference file under [[mstack-root-cause-analysis]]** (analysis/06 §5.3).
 
 - Whole recipe becomes `diagnose/references/runtime-forensics.md`, reached when the bug is live and stateful.
 - "Prove the mechanism before believing it" reinforces Matt's loop-first gate.
@@ -61,12 +61,12 @@ Read by path when `/poteto-mode` matches the task to "Runtime forensics" in its 
 
 Not a standalone route: the initiator inserts it as an optional **sub-path inside the bug-fix or perf flow** when the problem is live (hang, leak, glitch).
 
-- [x] Capture a live signal (profile, heap snapshot, trace) on a non-production surface → [[mstack-diagnose]]
-- [x] Reduce to the smoking gun in a subagent → [[mstack-diagnose]]
-- [x] Prove the mechanism by live instrumentation → [[mstack-diagnose]]
-- [x] Map to file, symbol, line → [[mstack-diagnose]]
+- [x] Capture a live signal (profile, heap snapshot, trace) on a non-production surface → [[mstack-root-cause-analysis]]
+- [x] Reduce to the smoking gun in a subagent → [[mstack-root-cause-analysis]]
+- [x] Prove the mechanism by live instrumentation → [[mstack-root-cause-analysis]]
+- [x] Map to file, symbol, line → [[mstack-root-cause-analysis]]
 - [ ] Production process involved: stop for human review → [[mstack-always-on]]
-- [x] Hand back to bug-fix or perf path → [[mstack-flow-bug-fix]] / [[mstack-measure]]
+- [x] Hand back to bug-fix or perf path → [[mstack-flow-bug-fix]] / [[mstack-kpi]]
 
 ## Related
 

@@ -50,7 +50,7 @@ A grilling session that mines heterogeneous fragments (sharp sentences, vignette
 
 ## Convergence
 
-**Decision: DROP** (synthesis §4.1). Listed in [[Dropped]]. Human-facing writing in mstack is [[mstack-unslop]] (PS base).
+**Decision: DROP** (synthesis §4.1). Listed in [[Dropped]]. Human-facing writing in mstack is [[mstack-humanize]] (PS base).
 
 Reusable idea: "re-read from disk before every write and preserve user edits" applies to any file the user co-edits, including the [[mstack-start]] pipeline file the user ticks and edits.
 

@@ -10,7 +10,7 @@ phase: meta-routing
 invocation: user-only
 tier: nice
 cluster: "[[Cluster - Routing]]"
-converges_into: ["[[mstack-start]]", "[[mstack-setup]]", "[[mstack-retro]]"]
+converges_into: ["[[mstack-start]]", "[[mstack-setup]]", "[[mstack-lessons]]"]
 tags: [skill, pack/pstack, phase/meta-routing, tier/nice]
 updated: 26/11/2026
 ---
@@ -59,9 +59,9 @@ Turns pstack's single-router pattern (`poteto-mode`) into something each user ow
 
 - Into [[mstack-start]]: the checkbox interaction. Claude Code's `AskUserQuestion` (multi-select) replaces Cursor `AskQuestion`: present the proposed steps pre-ticked, 4-6 options per question, one free-form "anything to add?" at the end, never 20 questions. Also "update, don't restart": an edited pipeline for a task type is saved and offered next time.
 - Into [[mstack-setup]]: an optional "learn my defaults" step that mines this workspace's history to pre-tick steps per task type (bug fix, feature, perf). Keep the ≥2-slice rule and "only non-default rules become sections".
-- Into [[mstack-retro]]: repeated edits the user makes to proposed pipelines are retro input (promote to the flow default).
+- Into [[mstack-lessons]]: repeated edits the user makes to proposed pipelines are retro input (promote to the flow default).
 - **PDPA / InCorp_SG flag:** transcript mining reads chat history that may hold customer personal data. Keep it opt-in, workspace-scoped, redact PII ([Customer Name], [NRIC]), never send excerpts to non-Claude models, and get compliance review before enabling (synthesis Q16). Writing a global mode file or `~/.claude/CLAUDE.md` is harness config: human review.
-- Not kept: Cursor paths, `create-skill` dependency (use [[mstack-writing-for-agents]] instead).
+- Not kept: Cursor paths, `create-skill` dependency (use [[mstack-write-for-ai]] instead).
 
 ## Related
 
@@ -69,4 +69,4 @@ Turns pstack's single-router pattern (`poteto-mode`) into something each user ow
 - Cluster: [[Cluster - Routing]]
 - Matt Pocock: [[mp-ask-matt]], [[mp-setup-matt-pocock-skills]], [[mp-to-questionnaire]], [[mp-writing-for-agents]]
 - Addy Osmani: [[ao-using-agent-skills]], [[ao-interview-me]]
-- mstack: [[mstack-start]], [[mstack-setup]], [[mstack-retro]], [[mstack-recall]], [[mstack-writing-for-agents]]
+- mstack: [[mstack-start]], [[mstack-setup]], [[mstack-lessons]], [[mstack-catch-up]], [[mstack-write-for-ai]]

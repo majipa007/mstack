@@ -10,7 +10,7 @@ phase: design
 invocation: user-only
 tier: nice
 cluster: "[[Cluster - Architecture]]"
-converges_into: ["[[mstack-domain-model]]", "[[mstack-start]]"]
+converges_into: ["[[mstack-glossary]]", "[[mstack-start]]"]
 tags: [skill, pack/mattpocock, phase/design, tier/nice]
 updated: 26/11/2026
 ---
@@ -52,17 +52,17 @@ User-only. The router positions it "whenever you have a spare moment", and as th
 
 ## Convergence
 
-**Decision:** NICE. The draft mstack lineup has **no dedicated command** for it. Closest home: a survey mode inside [[mstack-domain-model]], reached through an "architecture upkeep" task type in [[mstack-start]]. Whether it deserves its own L2 command is open (logged in [[Gaps]]).
+**Decision:** NICE. The draft mstack lineup has **no dedicated command** for it. Closest home: a survey mode inside [[mstack-glossary]], reached through an "architecture upkeep" task type in [[mstack-start]]. Whether it deserves its own L2 command is open (logged in [[Gaps]]).
 
 **What goes where:**
 
 | Part | Target |
 |---|---|
-| Hot-spot scoping, friction checklist, deletion test, strength badges | [[mstack-domain-model]] reference (`deepening-survey.md`) |
+| Hot-spot scoping, friction checklist, deletion test, strength badges | [[mstack-glossary]] reference (`deepening-survey.md`) |
 | Fresh-context exploration subagent | Same; brief starts with the [[mstack-ref-worker]] pointer |
-| Rejected candidate → ADR | [[mstack-domain-model]] ADR rule |
-| Grilling loop on the pick | [[mstack-grilling]] |
-| Alternative interfaces | Design-it-twice reference, or [[mstack-arena]] for a real bake-off |
+| Rejected candidate → ADR | [[mstack-glossary]] ADR rule |
+| Grilling loop on the pick | [[mstack-deep-dive]] |
+| Alternative interfaces | Design-it-twice reference, or [[mstack-compare-options]] for a real bake-off |
 | Task type "architecture upkeep" with default steps: survey → pick → grill → spec/tickets | [[mstack-start]] |
 | CDN HTML report with loose Mermaid | [[Dropped]]; use a markdown report with inline diagrams, or an offline HTML file with no external scripts |
 

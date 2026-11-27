@@ -42,11 +42,11 @@ Steering handle: **"model the domain"**.
 | [[ps-principle-boundary-discipline]] | Guards at system edges, trust internal types |
 | [[ps-principle-redesign-from-first-principles]] | Integrate a new requirement by redesigning toward today's ideal (closest home) |
 
-Related vocabulary lives in [[mstack-domain-model]] (GLOSSARY, ADRs from [[mp-domain-modeling]]; deep modules and the deletion test from [[mp-codebase-design]]; interface contracts from [[ao-api-and-interface-design]]).
+Related vocabulary lives in [[mstack-glossary]] (GLOSSARY, ADRs from [[mp-domain-modeling]]; deep modules and the deletion test from [[mp-codebase-design]]; interface contracts from [[ao-api-and-interface-design]]).
 
 ## Used by
 
-[[mstack-domain-model]] · [[mstack-implement]] (delegate brief names the data shape before logic) · [[mstack-flow-feature]] (shape step) · [[mstack-review-diff]].
+[[mstack-glossary]] · [[mstack-build]] (delegate brief names the data shape before logic) · [[mstack-flow-feature]] (shape step) · [[mstack-review]].
 
 ## Related
 

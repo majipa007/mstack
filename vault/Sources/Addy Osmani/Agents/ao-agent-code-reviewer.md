@@ -10,7 +10,7 @@ phase: review
 invocation: user-only
 tier: drop
 cluster: "[[Cluster - Code Review]]"
-converges_into: ["[[mstack-review-diff]]", "[[Dropped]]"]
+converges_into: ["[[mstack-review]]", "[[Dropped]]"]
 tags: [skill, agent, pack/osmani, phase/review, tier/drop]
 updated: 26/11/2026
 ---
@@ -50,16 +50,16 @@ User-driven. Spawned in parallel by `/ship` ([[ao-command-ship]]) alongside [[ao
 
 ## Convergence
 
-**Decision: DROP the persona text; keep the role.** In mstack the reviewer sub-agents are the Standards, Spec and Correctness axes of [[mstack-review-diff]], each briefed with the [[mstack-ref-worker]] contract. A separate generic reviewer persona would duplicate them.
+**Decision: DROP the persona text; keep the role.** In mstack the reviewer sub-agents are the Standards, Spec and Correctness axes of [[mstack-review]], each briefed with the [[mstack-ref-worker]] contract. A separate generic reviewer persona would duplicate them.
 
 | Part | Goes into |
 |---|---|
-| Verdict line + Verification Story | [[mstack-review-diff]] merged report format |
-| "Say so when uncertain" | [[mstack-review-diff]] reporting rules (pairs with measured / inferred / guess labels) |
+| Verdict line + Verification Story | [[mstack-review]] merged report format |
+| "Say so when uncertain" | [[mstack-review]] reporting rules (pairs with measured / inferred / guess labels) |
 | Leaf-node rule | [[mstack-ref-orchestration]] |
 | Persona body, praise section | [[Dropped]] (duplicate of the skill) |
 
-**Initiator step:** none directly; [[mstack-start]] schedules [[mstack-review-diff]], which spawns its own axis sub-agents.
+**Initiator step:** none directly; [[mstack-start]] schedules [[mstack-review]], which spawns its own axis sub-agents.
 
 ## Related
 

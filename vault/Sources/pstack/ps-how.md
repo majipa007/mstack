@@ -10,7 +10,7 @@ phase: learning-retro
 invocation: user-only
 tier: nice
 cluster: "[[Cluster - Research]]"
-converges_into: ["[[mstack-source-check]]"]
+converges_into: ["[[mstack-check-docs]]"]
 tags: [skill, pack/pstack, phase/learning-retro, tier/nice]
 updated: 26/11/2026
 ---
@@ -49,14 +49,14 @@ User-only: "how does X work", code walkthroughs before a change, placement quest
 
 ## Convergence
 
-**Decision: NICE. No dedicated mstack target; closest is a "mechanics" mode of [[mstack-source-check]]. The model-invocable "understand before you change" need is gap G8 in [[Gaps]].**
+**Decision: NICE. No dedicated mstack target; closest is a "mechanics" mode of [[mstack-check-docs]]. The model-invocable "understand before you change" need is gap G8 in [[Gaps]].**
 
 Why: `00-SYNTHESIS.md` §5 row 12 makes `source-check` the research home and says "Keep PS `how`/`why` as small extras". §6 G8 records that no pack has a model-invocable "understand before you change" skill.
 
 What goes where:
 
-- Read-only subagent brief → [[mstack-source-check]] `how` mode, with the Investigation playbook's output shape (Overview / Key Concepts / How It Works / Where Things Live / Gotchas) added.
-- Placement question ("where should this live") → [[mstack-domain-model]] design reference.
+- Read-only subagent brief → [[mstack-check-docs]] `how` mode, with the Investigation playbook's output shape (Overview / Key Concepts / How It Works / Where Things Live / Gotchas) added.
+- Placement question ("where should this live") → [[mstack-glossary]] design reference.
 - Initiator: an "investigate" task type maps to a short read-only flow (understand → answer, no PR) that uses this mode.
 - Open question for the user in [[Gaps]] (G8): should "understand" be its own L1 skill?
 

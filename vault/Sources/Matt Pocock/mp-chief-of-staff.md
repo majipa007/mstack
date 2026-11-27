@@ -10,7 +10,7 @@ phase: meta-routing
 invocation: user-only
 tier: drop
 cluster: "[[Cluster - Routing]]"
-converges_into: ["[[Dropped]]", "[[mstack-start]]", "[[mstack-ref-orchestration]]", "[[mstack-retro]]"]
+converges_into: ["[[Dropped]]", "[[mstack-start]]", "[[mstack-ref-orchestration]]", "[[mstack-lessons]]"]
 tags: [skill, pack/mattpocock, phase/meta-routing, tier/drop]
 updated: 26/11/2026
 ---
@@ -60,8 +60,8 @@ Turns the main session into a coordinator. Subagents do the work; the main conte
 | Orchestrator posture: main session plans and talks to the user, subagents execute; relay "outcome first, decisions you must make" | [[mstack-start]] (how a confirmed pipeline runs), [[mstack-ref-orchestration]] |
 | Brief = context pointers + goal + ruled out + scope | [[mstack-ref-worker]] kickoff format, [[mstack-ref-orchestration]] |
 | "Read the procedure's `SKILL.md` by path" | [[mstack-start]]: how a pipeline step backed by an L2 user-only skill is run without the user typing it; use absolute plugin paths, not `../` |
-| Sampled retros, failures first; "every change to your setup starts as an offer" | [[mstack-retro]] |
-| Dated, commit-pinned, superseding claims | [[Gaps]] (G3 durable cross-session memory); candidate rule for [[mstack-recall]] notes |
+| Sampled retros, failures first; "every change to your setup starts as an offer" | [[mstack-lessons]] |
+| Dated, commit-pinned, superseding claims | [[Gaps]] (G3 durable cross-session memory); candidate rule for [[mstack-catch-up]] notes |
 
 InCorp_SG: a wiki that stores transcripts or customer data is personal-data retention. Flag for PDPA review; use placeholders for customer PII.
 

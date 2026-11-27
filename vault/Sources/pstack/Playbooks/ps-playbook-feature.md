@@ -10,7 +10,7 @@ phase: implementation
 invocation: by-reference
 tier: must
 cluster: "[[Cluster - Implementation]]"
-converges_into: ["[[mstack-flow-feature]]", "[[mstack-implement]]"]
+converges_into: ["[[mstack-flow-feature]]", "[[mstack-build]]"]
 tags: [skill, playbook, pack/pstack, phase/implementation, tier/must]
 updated: 26/11/2026
 ---
@@ -58,12 +58,12 @@ Reply contract: what was built, what was chosen and why, the checkpoint, open de
 
 ## Convergence
 
-**Decision: MUST, becomes [[mstack-flow-feature]]; execution discipline feeds [[mstack-implement]].**
+**Decision: MUST, becomes [[mstack-flow-feature]]; execution discipline feeds [[mstack-build]].**
 
-- Steps 1-2 → [[mstack-domain-model]] (Matt `codebase-design` base + pstack `architect` tie-breakers).
-- Step 3 throughput checkpoint (four items, `n/a: <reason>`) → [[mstack-implement]] and [[mstack-principle-separate-before-serializing]].
-- Step 4 delegation with named data shape → [[mstack-implement]] + [[mstack-ref-worker]] + [[mstack-principle-data-shape-and-boundaries]]. Arena made optional (user-only [[mstack-arena]]), not mandatory.
-- Step 5 → [[mstack-principle-prove-it-works]]. Step 6 → [[mstack-principle-sequence-verifiable-units]]. Step 7 → [[mstack-interrogate]]. Step 8 → [[mstack-commit-and-pr]].
+- Steps 1-2 → [[mstack-glossary]] (Matt `codebase-design` base + pstack `architect` tie-breakers).
+- Step 3 throughput checkpoint (four items, `n/a: <reason>`) → [[mstack-build]] and [[mstack-principle-separate-before-serializing]].
+- Step 4 delegation with named data shape → [[mstack-build]] + [[mstack-ref-worker]] + [[mstack-principle-data-shape-and-boundaries]]. Arena made optional (user-only [[mstack-compare-options]]), not mandatory.
+- Step 5 → [[mstack-principle-prove-it-works]]. Step 6 → [[mstack-principle-sequence-verifiable-units]]. Step 7 → [[mstack-stress-test]]. Step 8 → [[mstack-commit]].
 - Added by mstack (from Matt): grilling, spec and tickets in front, because pstack deliberately has none.
 
 ## As an mstack flow
@@ -71,22 +71,22 @@ Reply contract: what was built, what was chosen and why, the checkpoint, open de
 Initiator route: **feature**. Cues: "add", "build", "support X", a ticket or spec reference. Sizing sub-routes: *small* (1-2 obvious files: skip spec/tickets), *medium* (default), *large/multi-PR* (hand to [[ps-playbook-multi-phase-plan]] path).
 
 - [x] Restate goal, smallest change, out-of-scope line → [[mstack-always-on]]
-- [ ] Underspecified ask: frontier grilling round → [[mstack-grilling]]
-- [ ] Write or update the spec with Always / Ask first / Never boundaries → [[mstack-spec]]
-- [ ] Split into vertical-slice tickets → [[mstack-tickets]]
-- [x] Trace the affected subsystem → [[mstack-domain-model]]
-- [x] Settle the shape (two candidate shapes, pick by the three tie-breakers) → [[mstack-domain-model]]
-- [ ] Design fork you can settle by running something → [[mstack-prototype]]
-- [ ] Several valid implementation shapes: bake-off → [[mstack-arena]]
-- [ ] Version-dependent API code: cite the docs → [[mstack-source-check]]
-- [x] Throughput checkpoint (blocking first steps, workstreams, shared state, decomposition) → [[mstack-implement]]
-- [x] Implement slice by slice, test first → [[mstack-implement]] + [[mstack-tdd]]
+- [ ] Underspecified ask: frontier grilling round → [[mstack-deep-dive]]
+- [ ] Write or update the spec with Always / Ask first / Never boundaries → [[mstack-requirements]]
+- [ ] Split into vertical-slice tickets → [[mstack-task-list]]
+- [x] Trace the affected subsystem → [[mstack-glossary]]
+- [x] Settle the shape (two candidate shapes, pick by the three tie-breakers) → [[mstack-glossary]]
+- [ ] Design fork you can settle by running something → [[mstack-proof-of-concept]]
+- [ ] Several valid implementation shapes: bake-off → [[mstack-compare-options]]
+- [ ] Version-dependent API code: cite the docs → [[mstack-check-docs]]
+- [x] Throughput checkpoint (blocking first steps, workstreams, shared state, decomposition) → [[mstack-build]]
+- [x] Implement slice by slice, test first → [[mstack-build]] + [[mstack-test-first]]
 - [x] Verify on the real surface → [[mstack-principle-prove-it-works]]
-- [x] Review the diff (standards, spec, correctness) → [[mstack-review-diff]]
-- [ ] Contested design: run-proof adversaries → [[mstack-interrogate]]
+- [x] Review the diff (standards, spec, correctness) → [[mstack-review]]
+- [ ] Contested design: run-proof adversaries → [[mstack-stress-test]]
 - [ ] Touches auth, data or network: security pass → [[mstack-ref-security]] (built-in security-review, see [[Delegated to Built-ins]])
-- [x] Small ordered commits and PR body → [[mstack-commit-and-pr]]
-- [ ] Release with rollback plan → [[mstack-ship]]
+- [x] Small ordered commits and PR body → [[mstack-commit]]
+- [ ] Release with rollback plan → [[mstack-release-check]]
 
 ## Related
 

@@ -47,17 +47,17 @@ User-only (`disable-model-invocation: true`). The router makes it step 1 of the 
 
 ## Convergence
 
-**Decision:** MUST. Becomes [[mstack-grill-docs]], the same alias shape: call [[mstack-grilling]] and [[mstack-domain-model]].
+**Decision:** MUST. Becomes [[mstack-grill-docs]], the same alias shape: call [[mstack-deep-dive]] and [[mstack-glossary]].
 
-**Why:** Keep Matt's alias pattern (one model-invoked primitive, thin user wrappers). The grilling improvements land in [[mstack-grilling]], so the alias inherits them for free.
+**Why:** Keep Matt's alias pattern (one model-invoked primitive, thin user wrappers). The grilling improvements land in [[mstack-deep-dive]], so the alias inherits them for free.
 
 **What goes where:**
 
 | Part | Target |
 |---|---|
 | Two-skill composition | [[mstack-grill-docs]] (body stays one or two lines) |
-| Stop budget / "when grilling is overkill" | [[mstack-grilling]] (graft Osmani `interview-me` stop test and fake-yes list) |
-| Summary artefact gap | [[mstack-grilling]] exit step: restate block with mandatory Out-of-scope line (Osmani), which [[mstack-spec]] reads |
+| Stop budget / "when grilling is overkill" | [[mstack-deep-dive]] (graft Osmani `interview-me` stop test and fake-yes list) |
+| Summary artefact gap | [[mstack-deep-dive]] exit step: restate block with mandatory Out-of-scope line (Osmani), which [[mstack-requirements]] reads |
 | Placement in a pipeline | [[mstack-start]] proposes it as the first checkbox of [[mstack-flow-feature]] when a repo is present |
 
 ## Related

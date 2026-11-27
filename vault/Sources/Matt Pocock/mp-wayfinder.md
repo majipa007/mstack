@@ -10,7 +10,7 @@ phase: spec-planning
 invocation: user-only
 tier: nice
 cluster: "[[Cluster - Tickets]]"
-converges_into: ["[[mstack-wayfinder]]"]
+converges_into: ["[[mstack-decision-map]]"]
 tags: [skill, pack/mattpocock, phase/spec-planning, tier/nice]
 updated: 26/11/2026
 ---
@@ -64,7 +64,7 @@ Rule: never resolve more than one ticket per session, except research tickets.
 
 ## Convergence
 
-**Decision:** NICE. Kept as optional user-only [[mstack-wayfinder]].
+**Decision:** NICE. Kept as optional user-only [[mstack-decision-map]].
 
 **Why:** No other pack plans decisions across sessions (closest: Osmani planning, pstack multi-phase-plan). Rarely needed, but nothing replaces it when it is.
 
@@ -72,12 +72,12 @@ Rule: never resolve more than one ticket per session, except research tickets.
 
 | Part | Target |
 |---|---|
-| Destination, fog vs out of scope, decision tickets, typed HITL/AFK tickets, one decision per session | [[mstack-wayfinder]] |
+| Destination, fog vs out of scope, decision tickets, typed HITL/AFK tickets, one decision per session | [[mstack-decision-map]] |
 | Map + tickets storage | Local markdown (map file plus `issues/NN-slug.md` tickets that name it as parent); tracker adapters optional via [[mstack-setup]] |
-| Research tickets | Resolved via [[mstack-source-check]] in background mode |
-| Prototype / grilling tickets | [[mstack-prototype]] · [[mstack-grilling]] + [[mstack-domain-model]] |
+| Research tickets | Resolved via [[mstack-check-docs]] in background mode |
+| Prototype / grilling tickets | [[mstack-proof-of-concept]] · [[mstack-deep-dive]] + [[mstack-glossary]] |
 | "Huge, foggy effort" detection | [[mstack-start]] task type; it proposes wayfinder only when breadth-first grilling surfaces fog |
-| Hand-off when the map clears | Add an end-of-map checklist (gap noted in [[Gaps]]), then [[mstack-spec]] |
+| Hand-off when the map clears | Add an end-of-map checklist (gap noted in [[Gaps]]), then [[mstack-requirements]] |
 | Claim-by-assignment concurrency, native-blocking requirement | Optional; drop unless parallel sessions are actually used |
 
 ## Related

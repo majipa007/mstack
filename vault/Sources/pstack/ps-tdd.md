@@ -10,7 +10,7 @@ phase: testing-verification
 invocation: user-only
 tier: must
 cluster: "[[Cluster - TDD]]"
-converges_into: ["[[mstack-tdd]]", "[[mstack-flow-bug-fix]]"]
+converges_into: ["[[mstack-test-first]]", "[[mstack-flow-bug-fix]]"]
 tags: [skill, pack/pstack, phase/testing-verification, tier/must]
 updated: 26/11/2026
 ---
@@ -56,9 +56,9 @@ Turns a bug into a focused regression test that fails before the fix and passes 
 
 ## Convergence
 
-**Decision: graft (MUST) into [[mstack-tdd]]; MP `tdd` is the body.** Per synthesis cluster 7, mstack TDD takes Matt's red-green-refactor and vertical slices for features, Osmani's description wording and Prove-It, and these pstack parts:
+**Decision: graft (MUST) into [[mstack-test-first]]; MP `tdd` is the body.** Per synthesis cluster 7, mstack TDD takes Matt's red-green-refactor and vertical slices for features, Osmani's description wording and Prove-It, and these pstack parts:
 
-- Into [[mstack-tdd]]: the "fail for the intended reason" gate (step 4), the "Prefer no new test over a bad test" off-ramp with its bad-test list, the "do not change tests to match a wrong implementation" guardrail, and the evidence-shaped final response. This becomes the **bug-fix mode** of a two-mode skill.
+- Into [[mstack-test-first]]: the "fail for the intended reason" gate (step 4), the "Prefer no new test over a bad test" off-ramp with its bad-test list, the "do not change tests to match a wrong implementation" guardrail, and the evidence-shaped final response. This becomes the **bug-fix mode** of a two-mode skill.
 - Into [[mstack-flow-bug-fix]]: the conditional routing ("cheap local test path → tdd; otherwise closest executable regression check"). The initiator offers "write failing regression test" as a pre-ticked checkbox for bugs with a cheap test target and unticked otherwise.
 - Behaviour-not-implementation lives in [[mstack-principle-test-behavior]], not repeated here.
 - Not kept: user-only invocation. mstack `tdd` is model-invoked (L1).
@@ -69,4 +69,4 @@ Turns a bug into a focused regression test that fails before the fix and passes 
 - Cluster: [[Cluster - TDD]]
 - Matt Pocock: [[mp-tdd]], [[mp-diagnosing-bugs]]
 - Addy Osmani: [[ao-test-driven-development]], [[ao-command-test]], [[ao-agent-test-engineer]], [[ao-ref-testing-patterns]]
-- mstack: [[mstack-tdd]], [[mstack-diagnose]], [[mstack-flow-bug-fix]], [[mstack-start]]
+- mstack: [[mstack-test-first]], [[mstack-root-cause-analysis]], [[mstack-flow-bug-fix]], [[mstack-start]]

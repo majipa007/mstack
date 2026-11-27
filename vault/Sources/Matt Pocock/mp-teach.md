@@ -10,7 +10,7 @@ phase: learning-retro
 invocation: user-only
 tier: drop
 cluster: "[[Cluster - Teach]]"
-converges_into: ["[[Dropped]]", "[[mstack-domain-model]]"]
+converges_into: ["[[Dropped]]", "[[mstack-glossary]]"]
 tags: [skill, pack/mattpocock, phase/learning-retro, tier/drop]
 updated: 26/11/2026
 ---
@@ -59,8 +59,8 @@ Runs a multi-session course. State lives on disk: `MISSION.md`, `RESOURCES.md`, 
 
 | Part | Goes into |
 |---|---|
-| Glossary format with `_Avoid_:` aliases and "add a term only when understood" | [[mstack-domain-model]] glossary rules (MP `domain-modeling` already uses the same pattern) |
-| Learning records as numbered, superseding records | Idea only; informs ADR supersession in [[mstack-domain-model]] |
+| Glossary format with `_Avoid_:` aliases and "add a term only when understood" | [[mstack-glossary]] glossary rules (MP `domain-modeling` already uses the same pattern) |
+| Learning records as numbered, superseding records | Idea only; informs ADR supersession in [[mstack-glossary]] |
 | Everything else (lessons, assets, communities) | [[Dropped]] |
 
 Note: PS `teach` (explain this code) is a different job and is tracked separately in [[ps-teach]].

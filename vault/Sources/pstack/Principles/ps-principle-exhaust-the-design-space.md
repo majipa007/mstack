@@ -10,7 +10,7 @@ phase: design
 invocation: by-reference
 tier: nice
 cluster: "[[Cluster - Prototype]]"
-converges_into: ["[[mstack-arena]]", "[[mstack-prototype]]", "[[mstack-always-on]]"]
+converges_into: ["[[mstack-compare-options]]", "[[mstack-proof-of-concept]]", "[[mstack-always-on]]"]
 tags: [skill, principle, pack/pstack, phase/design, tier/nice]
 updated: 26/11/2026
 ---
@@ -49,8 +49,8 @@ Never from its description (`disable-model-invocation: true`). Core group of the
 **Decision:** merge into the skills that carry the mechanics. No standalone principle file in mstack.
 
 What goes where:
-- **"2-3 competing builds, compare, base + graft"** → [[mstack-arena]] (user-only bake-off from pstack `arena`).
-- **"Structurally different variants"; "no decision means no prototype"** → [[mstack-prototype]] (Matt `prototype` base, `00-SYNTHESIS.md` §5 row 5).
+- **"2-3 competing builds, compare, base + graft"** → [[mstack-compare-options]] (user-only bake-off from pstack `arena`).
+- **"Structurally different variants"; "no decision means no prototype"** → [[mstack-proof-of-concept]] (Matt `prototype` base, `00-SYNTHESIS.md` §5 row 5).
 - **"A fork you can settle by running something → prototype it instead of asking"** → [[mstack-always-on]] L0 line.
 
 Pipeline role ([[mstack-start]]): for a feature with a novel UI or architecture fork, the initiator proposes an optional `prototype` or `arena` step before spec; unchecked by default for routine work.
@@ -60,4 +60,4 @@ Pipeline role ([[mstack-start]]): for a feature with a novel UI or architecture 
 - Same pack: [[ps-arena]] · [[ps-playbook-prototype]] · [[ps-principle-experience-first]] · [[ps-architect]] · [[ps-poteto-mode]] · [[_pstack]]
 - Cluster: [[Cluster - Prototype]]
 - Same job elsewhere: [[mp-prototype]] · [[mp-codebase-design]] · [[ao-idea-refine]]
-- mstack: [[mstack-arena]] · [[mstack-prototype]] · [[mstack-always-on]]
+- mstack: [[mstack-compare-options]] · [[mstack-proof-of-concept]] · [[mstack-always-on]]

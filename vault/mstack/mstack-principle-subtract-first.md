@@ -47,7 +47,7 @@ Cleanup passes themselves go to the built-in `/simplify` ([[Delegated to Built-i
 
 ## Used by
 
-[[mstack-implement]] · [[mstack-review-diff]] (Standards axis) · [[mstack-flow-feature]] · [[mstack-flow-hillclimb]] (keep a simplification that holds the number) · L0 line in [[mstack-always-on]].
+[[mstack-build]] · [[mstack-review]] (Standards axis) · [[mstack-flow-feature]] · [[mstack-flow-hillclimb]] (keep a simplification that holds the number) · L0 line in [[mstack-always-on]].
 
 ## Related
 

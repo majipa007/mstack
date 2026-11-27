@@ -49,12 +49,12 @@ From `analysis/06` §5.1-5.2:
 
 - Global `~/.claude/CLAUDE.md` **reaches workflow subagents** (the user's global CLAUDE.md content was observed inside one).
 - Model-invoked plugin skills are visible to subagents; **user-only ones are not**.
-- Built-in `code-review`, `simplify`, `security-review` and `ship` sit in the same skill list and compete for the same prompts. Hence the names `review-diff` and `mstack-ship`, and [[Delegated to Built-ins]].
+- Built-in `code-review`, `simplify`, `security-review` and `ship` sit in the same skill list and compete for the same prompts. Hence the names `review-diff` and `mstack-release-check`, and [[Delegated to Built-ins]].
 - The installed `mattpocock-skills` 1.3.1 plugin duplicates 11 descriptions. Uninstall it when mstack goes in (harness change: human review).
 
 ## 5. Recommended strategy (synthesis §7.2)
 
-1. **Rules go always-on, procedures go in skills, flows go behind commands.** One-line rules need no firing ([[mstack-always-on]]); a six-phase diagnosis needs a trigger ([[mstack-diagnose]]); a spec → tickets → implement chain is your decision.
+1. **Rules go always-on, procedures go in skills, flows go behind commands.** One-line rules need no firing ([[mstack-always-on]]); a six-phase diagnosis needs a trigger ([[mstack-root-cause-analysis]]); a spec → tickets → implement chain is your decision.
 2. **Fire on the moment, not the topic.** Model-invoke only where the model's default shortcut is the problem: a pasted bug, a pasted diff, "what broke", an underspecified ask, a design fork, a measured number, a commit or PR message.
 3. **One description template for every L1 skill:** "<what it does>. Use when <the moment>, even when <the thing> is pasted inline and <the answer> looks obvious. The skill <does X first>, never <the shortcut> alone."
 4. **A fires / stays-quiet eval pair per L1 skill**, run on 2.1.332 with the built-ins present, model pinned, CLI version recorded. Re-run after every CLI update.
@@ -62,7 +62,7 @@ From `analysis/06` §5.1-5.2:
 6. **Human steering handles.** Give each L0 rule a 2-4 word name you can type mid-session: "prove it", "root cause", "attack the premise", "noticed not touching", "grill me". pstack's guide: "You rarely need more words. You need the right name" (`PS/docs/guide/10-recipes-and-pitfalls.md:143`).
 7. **Make use visible.** When a rule or skill changed a decision, the reply names it in one clause. That is your evidence activation happened.
 8. **Propagate to subagents.** Every subagent brief starts with `Read <abs path>/worker.md first.` ([[mstack-ref-worker]]).
-9. **Turn repeated corrections into structure.** [[mstack-retro]] moves recurring lessons from L0 text into lints, tests and hooks, so L0 stays small.
+9. **Turn repeated corrections into structure.** [[mstack-lessons]] moves recurring lessons from L0 text into lints, tests and hooks, so L0 stays small.
 
 ## 6. Where the initiator fits (draft, under discussion)
 

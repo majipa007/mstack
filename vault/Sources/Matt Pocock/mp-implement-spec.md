@@ -10,7 +10,7 @@ phase: implementation
 invocation: user-only
 tier: nice
 cluster: "[[Cluster - Implementation]]"
-converges_into: ["[[mstack-implement]]", "[[mstack-ref-orchestration]]", "[[mstack-flow-multi-phase-plan]]"]
+converges_into: ["[[mstack-build]]", "[[mstack-ref-orchestration]]", "[[mstack-flow-multi-phase-plan]]"]
 tags: [skill, pack/mattpocock, phase/implementation, tier/nice]
 updated: 26/11/2026
 ---
@@ -57,14 +57,14 @@ User only (`disable-model-invocation: true`, `allow_implicit_invocation: false`)
 
 ## Convergence
 
-**Decision:** merge as the **whole-spec mode** of [[mstack-implement]] (NICE tier, `00-SYNTHESIS.md` §4.1 and §5 row 6).
+**Decision:** merge as the **whole-spec mode** of [[mstack-build]] (NICE tier, `00-SYNTHESIS.md` §4.1 and §5 row 6).
 
 What goes where:
-- **Frontier scheduling + worktree per ticket + merger subagent + single fresh fixer after review** → [[mstack-implement]] whole-spec mode.
+- **Frontier scheduling + worktree per ticket + merger subagent + single fresh fixer after review** → [[mstack-build]] whole-spec mode.
 - **Fresh context per subagent, context pointers not prose, explorer notes outside the repo, role separation** → [[mstack-ref-orchestration]] (alongside Osmani's depth ≤ 1 doctrine). Every subagent brief starts with the [[mstack-ref-worker]] pointer.
 - **Spec → tickets → parallel build → review → close** as a reusable pipeline → [[mstack-flow-multi-phase-plan]].
 - **Drop:** hard dependency on `/to-spec`/`/to-tickets`; accept any spec or ticket source, with local markdown issues (default) or the optional tracker adapter from [[mstack-setup]] as the task target.
-- **Add in mstack:** a failure path (stuck implementer → mark ticket `blocked`, continue frontier), a concurrency cap, and an early review checkpoint after the first merged ticket. Optional fan-out for unrelated tasks stays in [[mstack-swarm]].
+- **Add in mstack:** a failure path (stuck implementer → mark ticket `blocked`, continue frontier), a concurrency cap, and an early review checkpoint after the first merged ticket. Optional fan-out for unrelated tasks stays in [[mstack-herd]].
 
 Pipeline role ([[mstack-start]]): offered when the classified task is a multi-ticket feature or epic; the initiator lists "implement (whole-spec, parallel)" as an unticked alternative to single-ticket mode so the user opts in to the token cost.
 
@@ -73,4 +73,4 @@ Pipeline role ([[mstack-start]]): offered when the classified task is a multi-ti
 - Same pack: [[mp-implement]] · [[mp-to-spec]] · [[mp-to-tickets]] · [[mp-wayfinder]] · [[mp-tdd]] · [[mp-code-review]] · [[mp-setup-matt-pocock-skills]] · [[_Matt Pocock]]
 - Cluster: [[Cluster - Implementation]]
 - Same job elsewhere: [[ps-swarm]] · [[ps-playbook-multi-phase-plan]] · [[ps-playbook-autopilot-stack]] · [[ps-playbook-worktree-cleanup]] · [[ao-command-build]] · [[ao-planning-and-task-breakdown]] · [[ao-ref-orchestration-patterns]]
-- mstack: [[mstack-implement]] · [[mstack-ref-orchestration]] · [[mstack-ref-worker]] · [[mstack-flow-multi-phase-plan]] · [[mstack-swarm]]
+- mstack: [[mstack-build]] · [[mstack-ref-orchestration]] · [[mstack-ref-worker]] · [[mstack-flow-multi-phase-plan]] · [[mstack-herd]]

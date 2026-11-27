@@ -10,7 +10,7 @@ phase: testing-verification
 invocation: by-reference
 tier: nice
 cluster: "[[Cluster - TDD]]"
-converges_into: ["[[mstack-tdd]]", "[[mstack-principle-test-behavior]]"]
+converges_into: ["[[mstack-test-first]]", "[[mstack-principle-test-behavior]]"]
 tags: [skill, reference, pack/osmani, phase/testing-verification, tier/nice]
 updated: 26/11/2026
 ---
@@ -54,10 +54,10 @@ By reference, while writing or reviewing tests.
 | Part | Goes into |
 |---|---|
 | Mock at boundaries; test behaviour not implementation | [[mstack-principle-test-behavior]] (common ground across all three packs) |
-| Naming pattern, anti-pattern table | [[mstack-tdd]] short reference |
+| Naming pattern, anti-pattern table | [[mstack-test-first]] short reference |
 | Framework-specific snippets (RTL, Supertest, Playwright) | [[Dropped]] unless a per-stack reference is added |
 
-**Initiator step:** none directly; loaded by [[mstack-tdd]] when the initiator schedules a TDD step.
+**Initiator step:** none directly; loaded by [[mstack-test-first]] when the initiator schedules a TDD step.
 
 ## Related
 

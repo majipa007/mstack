@@ -53,7 +53,7 @@ Quotes:
 |---|---|---|
 | "Prove it works on the real artefact ... Label claims measured / inferred / guess. Never hand the human a check you could run." | [[ps-principle-prove-it-works]] + poteto-mode reply rules | [[mstack-always-on]] L0 line + [[mstack-principle-prove-it-works]] |
 | AC vs DoD split: a task is done only when both pass | [[ao-ref-definition-of-done]] | [[mstack-ref-definition-of-done]] |
-| "The human has reviewed and approved before merge or deploy" | [[ao-ref-definition-of-done]] | [[mstack-ref-definition-of-done]] + [[mstack-ship]] |
+| "The human has reviewed and approved before merge or deploy" | [[ao-ref-definition-of-done]] | [[mstack-ref-definition-of-done]] + [[mstack-release-check]] |
 | Offer to generate a `verify-<app>` skill; run it once before calling it done | [[ps-create-verification-skill]] | [[mstack-setup]] |
 | Maintenance pass when the app drifts | [[ps-maintain-verification-skill]] | [[mstack-setup]] (re-run offer) |
 | Formal verification offer for races/invariants | [[ps-create-formal-verification-skill]] | [[mstack-setup]] optional offer (NICE) |

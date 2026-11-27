@@ -67,17 +67,17 @@ Read by path when `/poteto-mode` matches the task to "Refactoring" in its playbo
 Initiator route: **refactor** (no behaviour change). Cues: "clean up", "restructure", "no behaviour change", "extract", "rename across". Small local tidy-ups: initiator proposes built-in `/simplify` instead.
 
 - [x] Restate target structure and "no behaviour change" → [[mstack-always-on]]
-- [x] Pin behaviour (characterization test, snapshot, equivalence harness) → [[mstack-tdd]]
-- [x] Name the missing structure and the target shape → [[mstack-domain-model]]
+- [x] Pin behaviour (characterization test, snapshot, equivalence harness) → [[mstack-test-first]]
+- [x] Name the missing structure and the target shape → [[mstack-glossary]]
 - [x] Subtract first (dead code, one-caller wrappers, orphans) → [[mstack-principle-subtract-first]]
-- [x] Small behaviour-preserving steps, pin green each time → [[mstack-implement]] + [[mstack-principle-sequence-verifiable-units]]
-- [ ] Public API: expand-contract instead of same-wave delete → [[mstack-tickets]]
+- [x] Small behaviour-preserving steps, pin green each time → [[mstack-build]] + [[mstack-principle-sequence-verifiable-units]]
+- [ ] Public API: expand-contract instead of same-wave delete → [[mstack-task-list]]
 - [ ] Large or cross-cutting: design a custom run → [[mstack-figure-it-out]]
 - [x] Prove equivalence on the real artefact → [[mstack-principle-prove-it-works]]
 - [x] Reader-load check: revert if it did not drop → [[mstack-principle-minimize-reader-load]]
 - [ ] Small cleanup pass → built-in `/simplify` ([[Delegated to Built-ins]])
-- [x] Review the diff → [[mstack-review-diff]]
-- [x] Commits: subtract, reshape, cleanup; PR → [[mstack-commit-and-pr]]
+- [x] Review the diff → [[mstack-review]]
+- [x] Commits: subtract, reshape, cleanup; PR → [[mstack-commit]]
 
 ## Related
 

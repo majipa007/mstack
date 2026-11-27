@@ -56,9 +56,9 @@ Read by path from `/poteto-mode` when the operator grants an autopilot run over 
 
 **Decision: DROP as written ([[Dropped]]).** Salvaged ideas only:
 
-- One owner per PR, independent verifier, patch-id verdict rule → [[mstack-ship]] and [[mstack-ref-orchestration]].
-- "Green CI alone never authorizes a merge" → [[mstack-ship]].
-- Countersign for gate-loosening → [[mstack-constraints]] (Osmani: "loosening it should be loud").
+- One owner per PR, independent verifier, patch-id verdict rule → [[mstack-release-check]] and [[mstack-ref-orchestration]].
+- "Green CI alone never authorizes a merge" → [[mstack-release-check]].
+- Countersign for gate-loosening → [[mstack-quality-bar]] (Osmani: "loosening it should be loud").
 - Judge subagents by side effects, not summaries → [[mstack-ref-orchestration]].
 - "A request to state the plan is not a go" → [[mstack-start]] (confirmation must be explicit).
 
@@ -67,10 +67,10 @@ Read by path from `/poteto-mode` when the operator grants an autopilot run over 
 **Not offered by the initiator.** If the user later wants a fleet mode, the closest composition is below; every merge step stays user-confirmed.
 
 - [ ] Explicit operator go on a named queue (stating the plan is not a go) → [[mstack-start]]
-- [ ] One owner subagent per ticket in its own worktree → [[mstack-swarm]] + [[mstack-ref-worker]]
+- [ ] One owner subagent per ticket in its own worktree → [[mstack-herd]] + [[mstack-ref-worker]]
 - [ ] Each owner runs the feature flow to a PR → [[mstack-flow-feature]]
-- [ ] Independent verification at the code-ready head → [[mstack-ship]]
-- [ ] Gate-loosening changes need proof plus countersign → [[mstack-constraints]]
+- [ ] Independent verification at the code-ready head → [[mstack-release-check]]
+- [ ] Gate-loosening changes need proof plus countersign → [[mstack-quality-bar]]
 - [ ] User confirms each merge → [[mstack-always-on]]
 
 ## Related

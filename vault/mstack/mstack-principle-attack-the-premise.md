@@ -42,7 +42,7 @@ No Osmani counterpart. Closest is the doubt pass in [[ao-doubt-driven-developmen
 
 ## Used by
 
-[[mstack-diagnose]] · [[mstack-flow-bug-fix]] (optional step after two failed fixes) · [[mstack-flow-hillclimb]] (several rejects in a row) · L0 debugging line in [[mstack-always-on]].
+[[mstack-root-cause-analysis]] · [[mstack-flow-bug-fix]] (optional step after two failed fixes) · [[mstack-flow-hillclimb]] (several rejects in a row) · L0 debugging line in [[mstack-always-on]].
 
 ## Related
 

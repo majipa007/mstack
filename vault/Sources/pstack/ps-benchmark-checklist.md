@@ -10,7 +10,7 @@ phase: testing-verification
 invocation: user-only
 tier: must
 cluster: "[[Cluster - Performance]]"
-converges_into: ["[[mstack-measure]]", "[[mstack-principle-explain-the-number]]", "[[mstack-flow-hillclimb]]", "[[mstack-commit-and-pr]]"]
+converges_into: ["[[mstack-kpi]]", "[[mstack-principle-explain-the-number]]", "[[mstack-flow-hillclimb]]", "[[mstack-commit]]"]
 tags: [skill, pack/pstack, phase/testing-verification, tier/must]
 updated: 26/11/2026
 ---
@@ -53,12 +53,12 @@ A seven-question gate for perf claims: PR before/after numbers, regression claim
 
 ## Convergence
 
-**Decision: MUST. Whole checklist becomes the core of model-invoked [[mstack-measure]] (L1).** Synthesis cluster 17: PS benchmark-checklist + explain-the-number + hillclimb, with Osmani's MEASURE → IDENTIFY → FIX → VERIFY → GUARD loop and keep/revert ledger.
+**Decision: MUST. Whole checklist becomes the core of model-invoked [[mstack-kpi]] (L1).** Synthesis cluster 17: PS benchmark-checklist + explain-the-number + hillclimb, with Osmani's MEASURE → IDENTIFY → FIX → VERIFY → GUARD loop and keep/revert ledger.
 
-- Into [[mstack-measure]]: the claim-first step, all seven questions, ballpark rules, verdict-first report format, "inconclusive" conditions. Description fires on "X% faster", benchmark or eval numbers, even when pasted inline.
+- Into [[mstack-kpi]]: the claim-first step, all seven questions, ballpark rules, verdict-first report format, "inconclusive" conditions. Description fires on "X% faster", benchmark or eval numbers, even when pasted inline.
 - Into [[mstack-principle-explain-the-number]]: "name the limiter" and "a result past a limit measured something else".
 - Into [[mstack-flow-hillclimb]]: vet the harness with the checklist before freezing it; frozen harness prints error and work counts so each keep/revert checks questions 4 and 7.
-- Into [[mstack-commit-and-pr]]: "one primary number in the PR body, runs and range in a linked artefact".
+- Into [[mstack-commit]]: "one primary number in the PR body, runs and range in a linked artefact".
 - Initiator: any task classified as perf gets "baseline vetted by measure" as a fixed (non-removable) first step, and "re-measure before claiming" as the last.
 - Windows/Azure note: add `Get-Counter` / Azure Monitor equivalents next to the Linux tools.
 
@@ -68,4 +68,4 @@ A seven-question gate for perf claims: PR before/after numbers, regression claim
 - Cluster: [[Cluster - Performance]]
 - Matt Pocock: [[mp-diagnosing-bugs]] (perf branch)
 - Addy Osmani: [[ao-performance-optimization]], [[ao-ref-performance-checklist]], [[ao-command-webperf]], [[ao-agent-web-performance-auditor]]
-- mstack: [[mstack-measure]], [[mstack-principle-explain-the-number]], [[mstack-flow-hillclimb]], [[mstack-diagnose]]
+- mstack: [[mstack-kpi]], [[mstack-principle-explain-the-number]], [[mstack-flow-hillclimb]], [[mstack-root-cause-analysis]]

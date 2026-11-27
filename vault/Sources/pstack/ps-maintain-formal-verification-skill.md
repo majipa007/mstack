@@ -10,7 +10,7 @@ phase: testing-verification
 invocation: user-only
 tier: nice
 cluster: "[[Cluster - Definition of Done]]"
-converges_into: ["[[mstack-principle-prove-it-works]]", "[[mstack-diagnose]]", "[[mstack-review-diff]]"]
+converges_into: ["[[mstack-principle-prove-it-works]]", "[[mstack-root-cause-analysis]]", "[[mstack-review]]"]
 tags: [skill, pack/pstack, phase/testing-verification, tier/nice]
 updated: 26/11/2026
 ---
@@ -56,8 +56,8 @@ Upkeep for a verify skill from [[ps-create-formal-verification-skill]] (or any m
 **Decision: NICE, not in the v1 lineup; graft two reusable rules.** No mstack target owns formal-check upkeep; noted in [[Gaps]] together with its sibling.
 
 - Into [[mstack-principle-prove-it-works]]: "a passing check that no longer describes the code is a stale pass, not a proof"; after updating any check, re-break to show it can still fail.
-- Into [[mstack-diagnose]]: when a test or model reports a failure, replay it step by step against the real code; classify "the check is wrong" vs "the code is wrong" before fixing either.
-- Into [[mstack-review-diff]] (Spec axis): the four-way classification (no effect / description stale / promise changed on purpose with evidence / promise may be broken) when a diff touches code that a spec, test or doc describes.
+- Into [[mstack-root-cause-analysis]]: when a test or model reports a failure, replay it step by step against the real code; classify "the check is wrong" vs "the code is wrong" before fixing either.
+- Into [[mstack-review]] (Spec axis): the four-way classification (no effect / description stale / promise changed on purpose with evidence / promise may be broken) when a diff touches code that a spec, test or doc describes.
 - Initiator: no default step.
 
 ## Related
@@ -66,4 +66,4 @@ Upkeep for a verify skill from [[ps-create-formal-verification-skill]] (or any m
 - Cluster: [[Cluster - Definition of Done]]
 - Matt Pocock: no equivalent
 - Addy Osmani: no equivalent; nearest [[ao-constraint-driven-development]] (do not lower the bar to get green)
-- mstack: [[mstack-principle-prove-it-works]], [[mstack-diagnose]], [[mstack-review-diff]], [[Gaps]]
+- mstack: [[mstack-principle-prove-it-works]], [[mstack-root-cause-analysis]], [[mstack-review]], [[Gaps]]

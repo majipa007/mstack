@@ -9,7 +9,7 @@ lines: 112
 phase: review
 invocation: user-only
 tier: nice
-converges_into: ["[[mstack-ship]]", "[[mstack-ref-security]]", "[[Delegated to Built-ins]]"]
+converges_into: ["[[mstack-release-check]]", "[[mstack-ref-security]]", "[[Delegated to Built-ins]]"]
 tags: [skill, agent, pack/osmani, phase/review, tier/nice]
 updated: 26/11/2026
 ---
@@ -51,19 +51,19 @@ User-driven. Spawned by `/ship` ([[ao-command-ship]]) in parallel with [[ao-agen
 
 ## Convergence
 
-**Decision: NICE, as a leaf reviewer inside [[mstack-ship]].** The general "security pass on pending changes" moment is handled by the built-in `security-review` ([[Delegated to Built-ins]]); this persona's rules become the brief for a security leaf when [[mstack-ship]] fans out on a non-trivial diff.
+**Decision: NICE, as a leaf reviewer inside [[mstack-release-check]].** The general "security pass on pending changes" moment is handled by the built-in `security-review` ([[Delegated to Built-ins]]); this persona's rules become the brief for a security leaf when [[mstack-release-check]] fans out on a non-trivial diff.
 
 | Part | Goes into |
 |---|---|
 | Trust boundaries + STRIDE first | [[mstack-ref-security]] (shared with the skill) |
-| PoC for Critical/High; exploitable over theoretical | [[mstack-ship]] security leaf brief + [[mstack-review-diff]] run-proof rule |
+| PoC for Critical/High; exploitable over theoretical | [[mstack-release-check]] security leaf brief + [[mstack-review]] run-proof rule |
 | Never disable controls as a fix | [[mstack-ref-security]] Never tier |
-| Severity table | [[mstack-ship]] merge (Critical = NO-GO) |
+| Severity table | [[mstack-release-check]] merge (Critical = NO-GO) |
 | InCorp_SG overlay (Entra ID, managed identity, Key Vault, PDPA) | [[mstack-ref-security]] (new authoring) |
 
 A PoC must never be run against production systems or real customer data; findings that involve production credentials or live firewall rules go to human review.
 
-**Initiator step:** [[mstack-start]] pre-ticks the security leaf in [[mstack-ship]] when the diff touches auth, payments, data access or config/env (the `/ship` skip-heuristic triggers).
+**Initiator step:** [[mstack-start]] pre-ticks the security leaf in [[mstack-release-check]] when the diff touches auth, payments, data access or config/env (the `/ship` skip-heuristic triggers).
 
 ## Related
 

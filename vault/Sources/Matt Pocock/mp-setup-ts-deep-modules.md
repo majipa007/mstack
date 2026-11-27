@@ -10,7 +10,7 @@ phase: design
 invocation: user-only
 tier: drop
 cluster: "[[Cluster - Architecture]]"
-converges_into: ["[[Dropped]]", "[[mstack-principle-prove-it-works]]", "[[mstack-retro]]"]
+converges_into: ["[[Dropped]]", "[[mstack-principle-prove-it-works]]", "[[mstack-lessons]]"]
 tags: [skill, pack/mattpocock, phase/design, tier/drop]
 updated: 26/11/2026
 ---
@@ -60,9 +60,9 @@ Seven steps, each with a **Done when:** line.
 
 | Part | Goes into |
 |---|---|
-| Pass → planted violation fails → pass, as the completion criterion for any guard, lint or hook | [[mstack-principle-prove-it-works]] (one line), [[mstack-retro]] enforce stage (pairs with PS `correct`: "Prove each new check fails on a real past mistake") |
+| Pass → planted violation fails → pass, as the completion criterion for any guard, lint or hook | [[mstack-principle-prove-it-works]] (one line), [[mstack-lessons]] enforce stage (pairs with PS `correct`: "Prove each new check fails on a real past mistake") |
 | Context pointer to a boundary README from `CLAUDE.md`/`AGENTS.md` | [[mstack-setup]] pattern; [[mstack-principle-encode-lessons-in-structure]] |
-| Deep-module vocabulary | Already in [[mstack-domain-model]] via MP `codebase-design` |
+| Deep-module vocabulary | Already in [[mstack-glossary]] via MP `codebase-design` |
 | Stack-specific install | Possible per-stack reference later (gap G9, see [[Gaps]]) |
 
 ## Related

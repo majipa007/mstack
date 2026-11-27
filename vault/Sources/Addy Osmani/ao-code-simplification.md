@@ -61,8 +61,8 @@ What goes where:
 - **The skill as a whole** → [[Delegated to Built-ins]] (`/simplify`).
 - **Chesterton's Fence (six questions incl. `git blame`) + "don't remove comments you don't understand"** (the latter is Rule 0.5 of [[ao-incremental-implementation]], kept per `00-SYNTHESIS.md` §5 row 10) → [[mstack-principle-subtract-first]] (understand why before removing) and the scope line in [[mstack-always-on]].
 - **"New team member faster?" bar and clarity over cleverness** → [[mstack-principle-minimize-reader-load]] (pstack's 30-second test is the base).
-- **"Tests had to change → behaviour changed" red flag** → [[mstack-principle-test-behavior]] and the Standards axis of [[mstack-review-diff]].
-- **Rule of 500 (codemods past 500 lines)** → [[mstack-tickets]] wide-refactor note, alongside expand-contract from [[ao-deprecation-and-migration]].
+- **"Tests had to change → behaviour changed" red flag** → [[mstack-principle-test-behavior]] and the Standards axis of [[mstack-review]].
+- **Rule of 500 (codemods past 500 lines)** → [[mstack-task-list]] wide-refactor note, alongside expand-contract from [[ao-deprecation-and-migration]].
 - **Signal tables and language examples** → [[Dropped]] (the base model and `/simplify` already do this).
 
 Pipeline role ([[mstack-start]]): for a "refactor / cleanup" task the initiator proposes the built-in `/simplify` as a step after green tests, not an mstack skill; it stays unchecked on bug fixes.

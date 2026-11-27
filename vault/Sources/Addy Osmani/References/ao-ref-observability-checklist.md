@@ -9,7 +9,7 @@ lines: 92
 phase: shipping-ops
 invocation: by-reference
 tier: nice
-converges_into: ["[[mstack-ship]]"]
+converges_into: ["[[mstack-release-check]]"]
 tags: [skill, reference, pack/osmani, phase/shipping-ops, tier/nice]
 updated: 26/11/2026
 ---
@@ -48,15 +48,15 @@ By reference, during instrumentation work or as a pre-launch gate.
 
 ## Convergence
 
-**Decision: NICE.** The Pre-Launch Gate goes into [[mstack-ship]]; the rest stays a lazy reference.
+**Decision: NICE.** The Pre-Launch Gate goes into [[mstack-release-check]]; the rest stays a lazy reference.
 
 | Part | Goes into |
 |---|---|
-| Pre-Launch Gate | [[mstack-ship]] "full" mode (production services only) |
-| Telemetry verification | [[mstack-ship]] + link to [[Gaps]] G6 (spec success criteria → telemetry) |
-| Dashboards, alerting | Reference behind [[mstack-ship]]; Azure Monitor / Application Insights wording is new authoring |
+| Pre-Launch Gate | [[mstack-release-check]] "full" mode (production services only) |
+| Telemetry verification | [[mstack-release-check]] + link to [[Gaps]] G6 (spec success criteria → telemetry) |
+| Dashboards, alerting | Reference behind [[mstack-release-check]]; Azure Monitor / Application Insights wording is new authoring |
 
-**Initiator step:** [[mstack-start]] includes the gate under [[mstack-ship]] only when the task is a production feature; hidden for prototypes and scripts.
+**Initiator step:** [[mstack-start]] includes the gate under [[mstack-release-check]] only when the task is a production feature; hidden for prototypes and scripts.
 
 ## Related
 

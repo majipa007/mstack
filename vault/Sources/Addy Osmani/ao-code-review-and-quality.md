@@ -10,7 +10,7 @@ phase: review
 invocation: model
 tier: nice
 cluster: "[[Cluster - Code Review]]"
-converges_into: ["[[mstack-review-diff]]", "[[mstack-principle-minimize-reader-load]]"]
+converges_into: ["[[mstack-review]]", "[[mstack-principle-minimize-reader-load]]"]
 tags: [skill, pack/osmani, phase/review, tier/nice]
 updated: 26/11/2026
 ---
@@ -61,17 +61,17 @@ Also reached through `/review` (main session, no persona) and indirectly through
 
 ## Convergence
 
-**Decision: NICE, grafted into [[mstack-review-diff]].** Base structure comes from [[mp-code-review]] (Standards and Spec as separate sub-agents). This skill supplies the third **Correctness** axis material alongside [[ps-interrogate]] run-proof.
+**Decision: NICE, grafted into [[mstack-review]].** Base structure comes from [[mp-code-review]] (Standards and Spec as separate sub-agents). This skill supplies the third **Correctness** axis material alongside [[ps-interrogate]] run-proof.
 
 | Part | Goes into |
 |---|---|
-| Mutation probe on tests | [[mstack-review-diff]] Correctness sub-agent |
-| False-positive filter, "zero findings is valid", pre-existing vs regression labels | [[mstack-review-diff]] reporting rules |
-| Severity prefixes (Critical / Required / Nit / Optional / FYI) | [[mstack-review-diff]] output format (one vocabulary, fixes the persona drift) |
-| Clean-checkout check before running probes | [[mstack-review-diff]] step 0 |
-| Description clause "even when the diff is pasted inline" | [[mstack-review-diff]] description (re-measure on CLI 2.1.332) |
+| Mutation probe on tests | [[mstack-review]] Correctness sub-agent |
+| False-positive filter, "zero findings is valid", pre-existing vs regression labels | [[mstack-review]] reporting rules |
+| Severity prefixes (Critical / Required / Nit / Optional / FYI) | [[mstack-review]] output format (one vocabulary, fixes the persona drift) |
+| Clean-checkout check before running probes | [[mstack-review]] step 0 |
+| Description clause "even when the diff is pasted inline" | [[mstack-review]] description (re-measure on CLI 2.1.332) |
 | "Count the concepts" / complexity relocated | [[mstack-principle-minimize-reader-load]] |
-| Structural remedies list | [[mstack-review-diff]] Standards axis (short list) |
+| Structural remedies list | [[mstack-review]] Standards axis (short list) |
 | Dependency-upgrade discipline | Seed for the standalone upgrade skill, see [[Gaps]] (G4) |
 | Review SLA, handling disagreements, multi-model pattern | [[Dropped]] (team process, no mechanism) |
 

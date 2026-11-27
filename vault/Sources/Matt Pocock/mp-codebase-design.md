@@ -10,7 +10,7 @@ phase: design
 invocation: model
 tier: must
 cluster: "[[Cluster - Architecture]]"
-converges_into: ["[[mstack-domain-model]]", "[[mstack-arena]]"]
+converges_into: ["[[mstack-glossary]]", "[[mstack-compare-options]]"]
 tags: [skill, pack/mattpocock, phase/design, tier/must]
 updated: 26/11/2026
 ---
@@ -53,7 +53,7 @@ Model-invoked: designing or improving a module's interface, finding deepening op
 
 ## Convergence
 
-**Decision:** MUST, folded in as a **reference file** of [[mstack-domain-model]] rather than its own L1 skill (saves always-loaded tokens; design vocabulary and domain vocabulary fire on similar moments).
+**Decision:** MUST, folded in as a **reference file** of [[mstack-glossary]] rather than its own L1 skill (saves always-loaded tokens; design vocabulary and domain vocabulary fire on similar moments).
 
 **Why:** Best base in [[Cluster - Architecture]]. pstack `minimize-reader-load` and Matt's deletion test agree (both remove forwarding layers), so there is no real tension.
 
@@ -61,14 +61,14 @@ Model-invoked: designing or improving a module's interface, finding deepening op
 
 | Part | Target |
 |---|---|
-| Glossary, principles, testability rules, `DEEPENING.md` | [[mstack-domain-model]] reference file (`codebase-design.md`) |
-| Two-adapter rule, stated once with the edge settled: a test double counts as the second adapter | [[mstack-domain-model]] reference; cross-linked from [[mstack-principle-minimize-reader-load]] |
-| Design-it-twice steps 1-3 (frame, spawn, compare) | [[mstack-domain-model]] reference |
-| Design-it-twice "propose a hybrid" | Replaced by pstack arena base-plus-graft ("pick a base, graft one or two parts per loser; divergence means re-frame"), owned by [[mstack-arena]] |
+| Glossary, principles, testability rules, `DEEPENING.md` | [[mstack-glossary]] reference file (`codebase-design.md`) |
+| Two-adapter rule, stated once with the edge settled: a test double counts as the second adapter | [[mstack-glossary]] reference; cross-linked from [[mstack-principle-minimize-reader-load]] |
+| Design-it-twice steps 1-3 (frame, spawn, compare) | [[mstack-glossary]] reference |
+| Design-it-twice "propose a hybrid" | Replaced by pstack arena base-plus-graft ("pick a base, graft one or two parts per loser; divergence means re-frame"), owned by [[mstack-compare-options]] |
 | Graft: pstack `architect` tie-breakers (one owner per state, one way per task, callers know least) | Design-it-twice comparison step |
 | Graft: Osmani api-and-interface-design (Hyrum's Law, idempotency) | Linked reference; idempotency lives in [[mstack-ref-idempotency]] |
 | "Delete old tests" | Keep, but add "after the new interface tests cover the behaviour" |
-| Interface-as-test-surface | Shared with [[mstack-tdd]] and [[mstack-principle-test-behavior]] |
+| Interface-as-test-surface | Shared with [[mstack-test-first]] and [[mstack-principle-test-behavior]] |
 
 ## Related
 

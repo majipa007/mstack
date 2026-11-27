@@ -59,7 +59,7 @@ By reference from `planning-and-task-breakdown`, `incremental-implementation` an
 |---|---|
 | AC vs DoD table | [[mstack-ref-definition-of-done]] opening |
 | Standing checklist (trimmed) | [[mstack-ref-definition-of-done]]; Correctness section mirrors [[mstack-principle-prove-it-works]] |
-| Per task / feature / release application | Mapped to [[mstack-implement]] (per ticket), [[mstack-flow-feature]] (per feature), [[mstack-ship]] (per release) |
+| Per task / feature / release application | Mapped to [[mstack-build]] (per ticket), [[mstack-flow-feature]] (per feature), [[mstack-release-check]] (per release) |
 | "Human approved before merge or deploy" | [[mstack-always-on]] pause list |
 | Ship-readiness security line | Extended with the InCorp_SG PDPA check ([[Gaps]] G5) |
 

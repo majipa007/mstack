@@ -10,7 +10,7 @@ phase: writing
 invocation: user-only
 tier: nice
 cluster: "[[Cluster - Writing]]"
-converges_into: ["[[mstack-unslop]]", "[[mstack-commit-and-pr]]"]
+converges_into: ["[[mstack-humanize]]", "[[mstack-commit]]"]
 tags: [skill, pack/pstack, phase/writing, tier/nice]
 updated: 26/11/2026
 ---
@@ -51,11 +51,11 @@ Edits any prose to remove AI patterns while preserving meaning and tone. One lin
 
 ## Convergence
 
-**Decision: NICE, keep as the user-only [[mstack-unslop]] (L2), merged with [[ps-technical-writing]].**
+**Decision: NICE, keep as the user-only [[mstack-humanize]] (L2), merged with [[ps-technical-writing]].**
 
-- Into [[mstack-unslop]]: the whole numbered catalogue (rewritten, not copied; keep stable ids and the gap rule) as the slop catalogue half of human-facing writing.
-- Into [[mstack-commit-and-pr]]: a pointer, so PR bodies and commit messages are passed through the catalogue.
-- Into [[mstack-writing-for-agents]]: nothing; agent-facing docs follow Matt's guide.
+- Into [[mstack-humanize]]: the whole numbered catalogue (rewritten, not copied; keep stable ids and the gap rule) as the slop catalogue half of human-facing writing.
+- Into [[mstack-commit]]: a pointer, so PR bodies and commit messages are passed through the catalogue.
+- Into [[mstack-write-for-ai]]: nothing; agent-facing docs follow Matt's guide.
 - Open choice (synthesis Q11): apply unslop to every reply by default (an L0 line in [[mstack-always-on]]) or keep it typed-only. Lean: typed-only, plus the 3-4 checkable rules (no AI vocabulary, no chatbot phrases, no praise openers, plain words) as one L0 line.
 - Initiator: "unslop the final reply / doc" as an optional last checkbox on writing-heavy pipelines.
 
@@ -65,4 +65,4 @@ Edits any prose to remove AI patterns while preserving meaning and tone. One lin
 - Cluster: [[Cluster - Writing]]
 - Matt Pocock: [[mp-writing-for-agents]], [[mp-wait-what]], [[mp-pr]]
 - Addy Osmani: [[ao-documentation-and-adrs]]
-- mstack: [[mstack-unslop]], [[mstack-commit-and-pr]], [[mstack-always-on]], [[mstack-principle-minimize-reader-load]]
+- mstack: [[mstack-humanize]], [[mstack-commit]], [[mstack-always-on]], [[mstack-principle-minimize-reader-load]]
