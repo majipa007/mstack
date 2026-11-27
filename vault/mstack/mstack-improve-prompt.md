@@ -4,11 +4,11 @@ name: mstack-improve-prompt
 aliases: [improve-prompt, sharpen, mstack-sharpen]
 formerly: mstack-sharpen
 layer: L2
-status: draft
+status: built
 invocation: user-only
 sources: ["[[ps-sharpen]]", "[[ps-reframe]]"]
 cluster: "[[Cluster - Grilling and Intent]]"
-tags: [mstack, layer/L2, status/draft, phase/spec-planning]
+tags: [mstack, layer/L2, status/built, phase/spec-planning]
 updated: 27/11/2026
 ---
 
@@ -17,6 +17,9 @@ updated: 27/11/2026
 > Rewrite a prompt "deeper, not bigger" before sending it, and return only the prompt. Optional vocabulary mode teaches the expert terms for what you are building.
 
 *Formerly `sharpen`. Origin: pstack's sharpen, pstack's reframe.*
+
+> [!success] Built 27/11/2026
+> A close port of `cursor_plugins/pstack/skills/sharpen/SKILL.md`, in `skills/improve-prompt/`. Every change from upstream is listed in `UPSTREAM.md`. The wider merge this note describes is not in the built skill; it stays as a future option.
 
 ## Purpose
 

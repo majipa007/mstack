@@ -4,11 +4,11 @@ name: mstack-herd
 aliases: [herd, swarm, mstack-swarm]
 formerly: mstack-swarm
 layer: L2
-status: draft
+status: built
 invocation: user-only
 sources: ["[[ps-swarm]]"]
 cluster: "[[Cluster - Implementation]]"
-tags: [mstack, layer/L2, status/draft, phase/implementation]
+tags: [mstack, layer/L2, status/built, phase/implementation]
 updated: 27/11/2026
 ---
 
@@ -17,6 +17,9 @@ updated: 27/11/2026
 > Fan out N parallel workers over slices or a race, with the done predicate and race selection rule declared before spawning, then aggregate into one report where missing evidence counts as a gap, not a pass.
 
 *Formerly `swarm`. Origin: pstack's swarm.*
+
+> [!success] Built 27/11/2026
+> A close port of `pstack/skills/swarm/SKILL.md`, in `skills/herd/`. Every change from upstream is listed in `UPSTREAM.md`. The wider merge this note describes is not in the built skill; it stays as a future option.
 
 ## Purpose
 

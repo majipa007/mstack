@@ -2,15 +2,18 @@
 type: mstack-target
 name: mstack-handoff
 layer: L2
-status: draft
+status: built
 invocation: user-only
 sources: ["[[mp-handoff]]", "[[mp-claude-handoff]]", "[[ao-context-engineering]]", "[[ps-playbook-pause-safely]]", "[[ps-playbook-session-pickup]]"]
 cluster: "[[Cluster - Handoff and Resume]]"
-tags: [mstack, layer/L2, status/draft, phase/learning-retro]
+tags: [mstack, layer/L2, status/built, phase/learning-retro]
 updated: 26/11/2026
 ---
 
 # mstack-handoff
+
+> [!success] Built 27/11/2026
+> A close port of `skills/productivity/handoff/SKILL.md`, in `skills/handoff/`. Every change from upstream is listed in `UPSTREAM.md`. The wider merge this note describes is not in the built skill; it stays as a future option.
 
 > Write a handoff a cold-start agent can resume from (scope and decisions, task status, tree state, exact verification commands and results, open questions), and on resume re-verify instead of trusting the summary.
 

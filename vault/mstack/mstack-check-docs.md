@@ -4,11 +4,11 @@ name: mstack-check-docs
 aliases: [check-docs, source-check, mstack-source-check]
 formerly: mstack-source-check
 layer: L1
-status: draft
+status: built
 invocation: model
 sources: ["[[ao-source-driven-development]]", "[[mp-research]]", "[[ps-how]]", "[[ps-why]]", "[[ps-teach]]", "[[ps-playbook-investigation]]"]
 cluster: "[[Cluster - Research]]"
-tags: [mstack, layer/L1, status/draft, phase/implementation]
+tags: [mstack, layer/L1, status/built, phase/implementation]
 updated: 27/11/2026
 ---
 
@@ -17,6 +17,9 @@ updated: 27/11/2026
 > Before writing version-dependent framework or API code, detect the versions in use, read the primary source for that version, and cite it or mark the claim `UNVERIFIED:`. Deep questions go to a background research agent that writes a cited file.
 
 *Formerly `source-check`. Origin: Addy Osmani's source-driven-development, Matt Pocock's research, pstack's how, pstack's why and others.*
+
+> [!success] Built 27/11/2026
+> A close port of `skills/source-driven-development/SKILL.md`, in `skills/check-docs/`. Every change from upstream is listed in `UPSTREAM.md`. The wider merge this note describes is not in the built skill; it stays as a future option.
 
 ## Purpose
 

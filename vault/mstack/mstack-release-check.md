@@ -4,11 +4,11 @@ name: mstack-release-check
 aliases: [release-check, ship, mstack-ship]
 formerly: mstack-ship
 layer: L2
-status: draft
+status: built
 invocation: user-only
 sources: ["[[ao-command-ship]]", "[[ao-shipping-and-launch]]", "[[ao-agent-code-reviewer]]", "[[ao-agent-security-auditor]]", "[[ao-agent-test-engineer]]", "[[ao-ci-cd-and-automation]]", "[[ao-observability-and-instrumentation]]", "[[ao-ref-observability-checklist]]", "[[ps-playbook-shipping]]", "[[ps-playbook-babysit]]", "[[mp-wizard]]"]
 cluster: "[[Cluster - Definition of Done]]"
-tags: [mstack, layer/L2, status/draft, phase/shipping-ops]
+tags: [mstack, layer/L2, status/built, phase/shipping-ops]
 updated: 27/11/2026
 ---
 
@@ -17,6 +17,9 @@ updated: 27/11/2026
 > Release gate: fan out leaf reviewers in parallel, run the built-in security review, merge into GO / NO-GO with a mandatory rollback plan, a PDPA check, and numeric rollout thresholds.
 
 *Formerly `ship`. Origin: Addy Osmani's command-ship, Addy Osmani's shipping-and-launch, Addy Osmani's agent-code-reviewer, Addy Osmani's agent-security-auditor and others.*
+
+> [!success] Built 27/11/2026
+> A close port of `skills/shipping-and-launch/SKILL.md`, `skills/shipping-and-launch/references/shared/definition-of-done.md`, `skills/shipping-and-launch/references/shared/security-checklist.md`, `skills/shipping-and-launch/references/shared/performance-checklist.md`, `skills/shipping-and-launch/references/shared/accessibility-checklist.md`, in `skills/release-check/`. Every change from upstream is listed in `UPSTREAM.md`. The wider merge this note describes is not in the built skill; it stays as a future option.
 
 ## Purpose
 

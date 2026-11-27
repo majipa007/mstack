@@ -2,15 +2,18 @@
 type: mstack-target
 name: mstack-setup
 layer: L2
-status: draft
+status: built
 invocation: user-only
 sources: ["[[mp-setup-matt-pocock-skills]]", "[[ps-create-verification-skill]]", "[[ps-maintain-verification-skill]]", "[[ps-create-formal-verification-skill]]", "[[ps-maintain-formal-verification-skill]]", "[[mp-git-guardrails-claude-code]]", "[[ao-context-engineering]]"]
 cluster: "[[Cluster - Routing]]"
-tags: [mstack, layer/L2, status/draft, phase/meta-routing]
+tags: [mstack, layer/L2, status/built, phase/meta-routing]
 updated: 26/11/2026
 ---
 
 # mstack-setup
+
+> [!success] Built 27/11/2026
+> A close port of `mattpocock_skills/skills/engineering/setup-matt-pocock-skills/SKILL.md`, `mattpocock_skills/skills/engineering/setup-matt-pocock-skills/domain.md`, `mattpocock_skills/skills/engineering/setup-matt-pocock-skills/issue-tracker-local.md`, `mattpocock_skills/skills/engineering/setup-matt-pocock-skills/issue-tracker-github.md`, `mattpocock_skills/skills/engineering/setup-matt-pocock-skills/issue-tracker-gitlab.md`, `cursor_plugins/pstack/skills/setup-pstack/SKILL.md (reference only, nothing taken)`, in `skills/setup/`. Every change from upstream is listed in `UPSTREAM.md`. The wider merge this note describes is not in the built skill; it stays as a future option.
 
 > One-time per-repo (and per-user) setup: write the L0 block and a pointer block in place, record the task target, glossary path and verify command, and offer to generate a `verify-<app>` skill.
 

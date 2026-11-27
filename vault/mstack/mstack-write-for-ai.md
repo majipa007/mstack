@@ -4,11 +4,11 @@ name: mstack-write-for-ai
 aliases: [write-for-ai, writing-for-agents, mstack-writing-for-agents]
 formerly: mstack-writing-for-agents
 layer: L1
-status: draft
+status: built
 invocation: model
 sources: ["[[mp-writing-for-agents]]", "[[ps-playbook-authoring-a-skill]]"]
 cluster: "[[Cluster - Writing]]"
-tags: [mstack, layer/L1, status/draft, phase/writing]
+tags: [mstack, layer/L1, status/built, phase/writing]
 updated: 27/11/2026
 ---
 
@@ -17,6 +17,9 @@ updated: 27/11/2026
 > How to write anything an agent reads: skills, CLAUDE.md, AGENTS.md, subagent briefs, and mstack's own files. Prompt the positive, point to context instead of copying it, delete what does not change a decision, and test that descriptions fire.
 
 *Formerly `writing-for-agents`. Origin: Matt Pocock's writing-for-agents, pstack's playbook authoring-a-skill.*
+
+> [!success] Built 27/11/2026
+> A close port of `skills/productivity/writing-for-agents/SKILL.md`, `skills/productivity/writing-for-agents/SKILL-MECHANICS.md`, in `skills/write-for-ai/`. Every change from upstream is listed in `UPSTREAM.md`. The wider merge this note describes is not in the built skill; it stays as a future option.
 
 ## Purpose
 

@@ -4,11 +4,11 @@ name: mstack-glossary
 aliases: [glossary, domain-model, mstack-domain-model]
 formerly: mstack-domain-model
 layer: L1
-status: draft
+status: built
 invocation: model
 sources: ["[[mp-domain-modeling]]", "[[mp-codebase-design]]", "[[mp-improve-codebase-architecture]]", "[[ps-architect]]", "[[ao-api-and-interface-design]]", "[[ao-documentation-and-adrs]]"]
 cluster: "[[Cluster - Architecture]]"
-tags: [mstack, layer/L1, status/draft, phase/design]
+tags: [mstack, layer/L1, status/built, phase/design]
 updated: 27/11/2026
 ---
 
@@ -17,6 +17,9 @@ updated: 27/11/2026
 > Keep a persistent shared language (`GLOSSARY.md` with `_Avoid_` lists) and record only the decisions that pass a three-part ADR gate. Carries the design vocabulary (deep modules, seams, two shapes) as reference files.
 
 *Formerly `domain-model`. Origin: Matt Pocock's domain-modeling, Matt Pocock's codebase-design, Matt Pocock's improve-codebase-architecture, pstack's architect and others.*
+
+> [!success] Built 27/11/2026
+> A close port of `skills/engineering/domain-modeling/SKILL.md`, `skills/engineering/domain-modeling/GLOSSARY-FORMAT.md`, `skills/engineering/domain-modeling/ADR-FORMAT.md`, in `skills/glossary/`. Every change from upstream is listed in `UPSTREAM.md`. The wider merge this note describes is not in the built skill; it stays as a future option.
 
 ## Purpose
 

@@ -4,11 +4,11 @@ name: mstack-requirements
 aliases: [requirements, spec, mstack-spec]
 formerly: mstack-spec
 layer: L2
-status: draft
+status: built
 invocation: user-only
 sources: ["[[mp-to-spec]]", "[[ao-spec-driven-development]]", "[[ao-command-spec]]"]
 cluster: "[[Cluster - Spec]]"
-tags: [mstack, layer/L2, status/draft, phase/spec-planning]
+tags: [mstack, layer/L2, status/built, phase/spec-planning]
 updated: 27/11/2026
 ---
 
@@ -17,6 +17,9 @@ updated: 27/11/2026
 > Synthesise the agreed intent into a durable spec without re-interviewing: assumptions stated, test seams agreed, Always / Ask first / Never boundaries, success criteria as numbers, and deferred scope parked, not lost.
 
 *Formerly `spec`. Origin: Matt Pocock's to-spec, Addy Osmani's spec-driven-development, Addy Osmani's command-spec.*
+
+> [!success] Built 27/11/2026
+> A close port of `skills/engineering/to-spec/SKILL.md`, in `skills/requirements/`. Every change from upstream is listed in `UPSTREAM.md`. The wider merge this note describes is not in the built skill; it stays as a future option.
 
 ## Purpose
 

@@ -110,7 +110,7 @@ If the user edited steps in step 4, append one line to `.mstack/notes.md`: `<DD/
 Run the steps in order. For each step:
 
 1. Before any action that hits a Locked steps trigger not already in the plan, insert the locked step and pause for the human yes.
-2. If the step names a skill, resolve it in this order: `simplify` and `security-review` → invoke the Claude Code built-in. Any other menu name → read and follow `${CLAUDE_SKILL_DIR}/../<step>/SKILL.md` for this step. Missing → carry out the step from its menu row and the plan's action. Resolve a menu name only to the mstack skill, never to another plugin's or a built-in skill of the same name, and never invoke a skill marked user-only.
+2. If the step names a skill, resolve it in this order: `simplify` and `security-review` → invoke the Claude Code built-in. Any other menu name → read and follow `${CLAUDE_SKILL_DIR}/../<step>/SKILL.md` for this step; reading the file is how user-only skills run as steps, so never call those through the Skill tool. Missing → carry out the step from its menu row and the plan's action. Resolve a menu name only to the mstack skill, never to another plugin's or a built-in skill of the same name. When a skill's own procedure runs a later plan step (`build` calls `review`; a skill commits), leave that part to the plan step and stop the skill there.
 3. Check the gate against evidence: a command's output, a file's contents, a diff. A gate passes on evidence, never on intent.
 4. Tick the step in `.mstack/plan.md`, add one `## Log` line with the evidence, and update the task list.
 
@@ -148,5 +148,5 @@ A locked step is added whenever its trigger is present and cannot be dropped in 
 | Sending anything outside the machine (messages, emails, tickets, API calls with side effects) | Pause for approval with the exact content |
 | Production credentials, API keys, secrets | Human review before use or change; keep values out of output |
 | Live firewall or network rules | Human review before applying |
-| Editing harness config: `~/.claude/CLAUDE.md`, `.claude/settings*.json`, hooks, MCP server config | Show the diff and pause for approval before saving |
+| Editing harness config: `~/.claude/CLAUDE.md`, a repo's `CLAUDE.md` or `AGENTS.md`, `.claude/settings*.json`, hooks, MCP server config | Show the diff and pause for approval before saving |
 | Personal data retention, cross-border transfer or third-party sharing | Flag for PDPA compliance review before proceeding |

@@ -4,11 +4,11 @@ name: mstack-catch-up
 aliases: [catch-up, recall, mstack-recall]
 formerly: mstack-recall
 layer: L2
-status: draft
+status: built
 invocation: user-only
 sources: ["[[ps-recall]]"]
 cluster: "[[Cluster - Handoff and Resume]]"
-tags: [mstack, layer/L2, status/draft, phase/learning-retro, pdpa-flag]
+tags: [mstack, layer/L2, status/built, phase/learning-retro, pdpa-flag]
 updated: 27/11/2026
 ---
 
@@ -17,6 +17,9 @@ updated: 27/11/2026
 > Rebuild your recent working context from session history plus the shared record (git, tracker), verified against live state, and return a short brief: capsule, threads with one status tag each, problems, next move.
 
 *Formerly `recall`. Origin: pstack's recall.*
+
+> [!success] Built 27/11/2026
+> A close port of `pstack/skills/recall/SKILL.md`, in `skills/catch-up/`. Every change from upstream is listed in `UPSTREAM.md`. The wider merge this note describes is not in the built skill; it stays as a future option.
 
 **PDPA flag:** this reads chat transcripts, which may contain customer personal data. Needs compliance review before adoption (synthesis Q16).
 

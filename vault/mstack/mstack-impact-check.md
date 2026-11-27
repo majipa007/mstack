@@ -4,11 +4,11 @@ name: mstack-impact-check
 aliases: [impact-check, blast-radius, mstack-blast-radius]
 formerly: mstack-blast-radius
 layer: L2
-status: draft
+status: built
 invocation: user-only
 sources: ["[[ps-blast-radius]]"]
 cluster: "[[Cluster - Code Review]]"
-tags: [mstack, layer/L2, status/draft, phase/review]
+tags: [mstack, layer/L2, status/built, phase/review]
 updated: 27/11/2026
 ---
 
@@ -17,6 +17,9 @@ updated: 27/11/2026
 > Find what a change breaks outside the diff, name "the one fact it's safe because of", and prove that fact by running real code.
 
 *Formerly `blast-radius`. Origin: pstack's blast-radius.*
+
+> [!success] Built 27/11/2026
+> A close port of `pstack/skills/blast-radius/SKILL.md`, in `skills/impact-check/`. Every change from upstream is listed in `UPSTREAM.md`. The wider merge this note describes is not in the built skill; it stays as a future option.
 
 ## Purpose
 

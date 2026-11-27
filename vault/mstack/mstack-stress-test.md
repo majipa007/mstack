@@ -4,11 +4,11 @@ name: mstack-stress-test
 aliases: [stress-test, interrogate, mstack-interrogate]
 formerly: mstack-interrogate
 layer: L2
-status: draft
+status: built
 invocation: user-only
 sources: ["[[ps-interrogate]]"]
 cluster: "[[Cluster - Code Review]]"
-tags: [mstack, layer/L2, status/draft, phase/review]
+tags: [mstack, layer/L2, status/built, phase/review]
 updated: 27/11/2026
 ---
 
@@ -17,6 +17,9 @@ updated: 27/11/2026
 > Adversarial review where a finding survives only if a run proves it. N adversaries, each told to break the change, report Findings and a visible Dropped list. Report only, no fixes.
 
 *Formerly `interrogate`. Origin: pstack's interrogate.*
+
+> [!success] Built 27/11/2026
+> A close port of `pstack/skills/interrogate/SKILL.md`, in `skills/stress-test/`. Every change from upstream is listed in `UPSTREAM.md`. The wider merge this note describes is not in the built skill; it stays as a future option.
 
 ## Purpose
 

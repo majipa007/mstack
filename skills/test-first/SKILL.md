@@ -1,6 +1,6 @@
 ---
 name: test-first
-description: Test-first development (TDD). Use when the user wants to build features or fix bugs test-first, mentions "TDD" or "red-green-refactor", or wants integration tests. Origin: Matt Pocock's tdd.
+description: "Test-first development (TDD). Use when the user wants to build features or fix bugs test-first, mentions \"TDD\" or \"red-green-refactor\", or wants integration tests. Origin: Matt Pocock's tdd."
 ---
 
 # Test-first (TDD)

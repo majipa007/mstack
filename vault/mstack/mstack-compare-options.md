@@ -4,11 +4,11 @@ name: mstack-compare-options
 aliases: [compare-options, arena, mstack-arena]
 formerly: mstack-arena
 layer: L2
-status: draft
+status: built
 invocation: user-only
 sources: ["[[ps-arena]]"]
 cluster: "[[Cluster - Architecture]]"
-tags: [mstack, layer/L2, status/draft, phase/design]
+tags: [mstack, layer/L2, status/built, phase/design]
 updated: 27/11/2026
 ---
 
@@ -17,6 +17,9 @@ updated: 27/11/2026
 > Settle a design fork by building it several times: N candidates get the same brief, a hidden rubric scores them, pick a base, and graft one or two parts from each loser by hand.
 
 *Formerly `arena`. Origin: pstack's arena.*
+
+> [!success] Built 27/11/2026
+> A close port of `pstack/skills/arena/SKILL.md`, in `skills/compare-options/`. Every change from upstream is listed in `UPSTREAM.md`. The wider merge this note describes is not in the built skill; it stays as a future option.
 
 ## Purpose
 

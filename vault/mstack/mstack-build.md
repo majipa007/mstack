@@ -4,11 +4,11 @@ name: mstack-build
 aliases: [build, implement, mstack-implement]
 formerly: mstack-implement
 layer: L2
-status: draft
+status: built
 invocation: user-only
 sources: ["[[mp-implement]]", "[[mp-implement-spec]]", "[[ao-command-build]]", "[[ao-incremental-implementation]]", "[[ps-playbook-feature]]", "[[ps-principle-sequence-verifiable-units]]"]
 cluster: "[[Cluster - Implementation]]"
-tags: [mstack, layer/L2, status/draft, phase/implementation]
+tags: [mstack, layer/L2, status/built, phase/implementation]
 updated: 27/11/2026
 ---
 
@@ -17,6 +17,9 @@ updated: 27/11/2026
 > One orchestrator, two modes: one ticket in this window, or a whole spec worked frontier-first in parallel worktrees. Osmani supplies the contract, pstack the execution discipline, Matt the cadence and orchestration.
 
 *Formerly `implement`. Origin: Matt Pocock's implement, Matt Pocock's implement-spec, Addy Osmani's command-build, Addy Osmani's incremental-implementation and others.*
+
+> [!success] Built 27/11/2026
+> A close port of `mattpocock_skills/skills/engineering/implement/SKILL.md`, in `skills/build/`. Every change from upstream is listed in `UPSTREAM.md`. The wider merge this note describes is not in the built skill; it stays as a future option.
 
 ## Purpose
 

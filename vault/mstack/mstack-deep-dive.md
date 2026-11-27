@@ -4,11 +4,11 @@ name: mstack-deep-dive
 aliases: [deep-dive, grilling, mstack-grilling]
 formerly: mstack-grilling
 layer: L1
-status: draft
+status: built
 invocation: model
 sources: ["[[mp-grilling]]", "[[mp-grill-me]]", "[[ao-interview-me]]", "[[ao-idea-refine]]", "[[mp-to-questionnaire]]", "[[ps-sharpen]]"]
 cluster: "[[Cluster - Grilling and Intent]]"
-tags: [mstack, layer/L1, status/draft, phase/ideation]
+tags: [mstack, layer/L1, status/built, phase/ideation]
 updated: 27/11/2026
 ---
 
@@ -17,6 +17,9 @@ updated: 27/11/2026
 > Close every open decision before building: ask the whole open frontier in short numbered rounds, each question with a recommended answer, and end with a restate block the user explicitly confirms.
 
 *Formerly `grilling`. Origin: Matt Pocock's grilling, Matt Pocock's grill-me, Addy Osmani's interview-me, Addy Osmani's idea-refine and others.*
+
+> [!success] Built 27/11/2026
+> A close port of `skills/productivity/grilling/SKILL.md`, in `skills/deep-dive/`. Every change from upstream is listed in `UPSTREAM.md`. The wider merge this note describes is not in the built skill; it stays as a future option.
 
 ## Purpose
 

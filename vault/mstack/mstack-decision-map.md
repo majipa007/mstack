@@ -4,11 +4,11 @@ name: mstack-decision-map
 aliases: [decision-map, wayfinder, mstack-wayfinder]
 formerly: mstack-wayfinder
 layer: L2
-status: draft
+status: built
 invocation: user-only
 sources: ["[[mp-wayfinder]]"]
 cluster: "[[Cluster - Tickets]]"
-tags: [mstack, layer/L2, status/draft, phase/spec-planning]
+tags: [mstack, layer/L2, status/built, phase/spec-planning]
 updated: 27/11/2026
 ---
 
@@ -17,6 +17,9 @@ updated: 27/11/2026
 > For an effort too big and foggy for one session: chart a map of decision tickets toward a named destination, resolve one per session, then hand off to [[mstack-requirements]].
 
 *Formerly `wayfinder`. Origin: Matt Pocock's wayfinder.*
+
+> [!success] Built 27/11/2026
+> A close port of `mattpocock_skills/skills/engineering/wayfinder/SKILL.md`, in `skills/decision-map/`. Every change from upstream is listed in `UPSTREAM.md`. The wider merge this note describes is not in the built skill; it stays as a future option.
 
 ## Purpose
 

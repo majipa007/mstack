@@ -4,11 +4,11 @@ name: mstack-task-list
 aliases: [task-list, tickets, mstack-tickets]
 formerly: mstack-tickets
 layer: L2
-status: draft
+status: built
 invocation: user-only
 sources: ["[[mp-to-tickets]]", "[[ao-planning-and-task-breakdown]]", "[[ao-command-plan]]", "[[mp-triage]]", "[[ao-deprecation-and-migration]]", "[[ps-playbook-multi-phase-plan]]"]
 cluster: "[[Cluster - Tickets]]"
-tags: [mstack, layer/L2, status/draft, phase/spec-planning]
+tags: [mstack, layer/L2, status/built, phase/spec-planning]
 updated: 27/11/2026
 ---
 
@@ -17,6 +17,9 @@ updated: 27/11/2026
 > Break a spec into tracer-bullet vertical slices, each sized for one fresh context window, with blocking edges so the open frontier can be worked in parallel. Target: local markdown files in the repo (`.scratch/<feature>/issues/NN-slug.md`); GitHub Issues or Azure DevOps Boards only as optional adapters chosen in [[mstack-setup]].
 
 *Formerly `tickets`. Origin: Matt Pocock's to-tickets, Addy Osmani's planning-and-task-breakdown, Addy Osmani's command-plan, Matt Pocock's triage and others.*
+
+> [!success] Built 27/11/2026
+> A close port of `skills/engineering/to-tickets/SKILL.md`, in `skills/task-list/`. Every change from upstream is listed in `UPSTREAM.md`. The wider merge this note describes is not in the built skill; it stays as a future option.
 
 ## Purpose
 

@@ -4,11 +4,11 @@ name: mstack-quality-bar
 aliases: [quality-bar, constraints, mstack-constraints]
 formerly: mstack-constraints
 layer: L2
-status: draft
+status: built
 invocation: user-only
 sources: ["[[ao-constraint-driven-development]]", "[[ao-command-constraints]]"]
 cluster: "[[Cluster - Definition of Done]]"
-tags: [mstack, layer/L2, status/draft, phase/spec-planning]
+tags: [mstack, layer/L2, status/built, phase/spec-planning]
 updated: 27/11/2026
 ---
 
@@ -17,6 +17,9 @@ updated: 27/11/2026
 > Write the project's quality bar down as `CONSTRAINTS.md`, a number and a command per dimension, and guard the bar itself: tightening is silent, loosening is loud.
 
 *Formerly `constraints`. Origin: Addy Osmani's constraint-driven-development, Addy Osmani's command-constraints.*
+
+> [!success] Built 27/11/2026
+> A close port of `skills/constraint-driven-development/SKILL.md`, `skills/constraint-driven-development/scripts/quality-gate.mjs`, `skills/constraint-driven-development/references/floor-guard.md`, in `skills/quality-bar/`. Every change from upstream is listed in `UPSTREAM.md`. The wider merge this note describes is not in the built skill; it stays as a future option.
 
 ## Purpose
 

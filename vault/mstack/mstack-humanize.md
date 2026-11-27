@@ -4,11 +4,11 @@ name: mstack-humanize
 aliases: [humanize, unslop, mstack-unslop]
 formerly: mstack-unslop
 layer: L2
-status: draft
+status: built
 invocation: user-only
 sources: ["[[ps-unslop]]", "[[ps-technical-writing]]", "[[mp-wait-what]]"]
 cluster: "[[Cluster - Writing]]"
-tags: [mstack, layer/L2, status/draft, phase/writing]
+tags: [mstack, layer/L2, status/built, phase/writing]
 updated: 27/11/2026
 ---
 
@@ -17,6 +17,9 @@ updated: 27/11/2026
 > Human-facing prose pass: scan for AI writing tells by stable rule id and rewrite, keep one documentation mode per page, keep sentences short. Plain re-pitch mode for anything that reads as jargon.
 
 *Formerly `unslop`. Origin: pstack's unslop, pstack's technical-writing, Matt Pocock's wait-what.*
+
+> [!success] Built 27/11/2026
+> A close port of `cursor_plugins/pstack/skills/unslop/SKILL.md`, in `skills/humanize/`. Every change from upstream is listed in `UPSTREAM.md`. The wider merge this note describes is not in the built skill; it stays as a future option.
 
 ## Purpose
 

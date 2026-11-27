@@ -4,11 +4,11 @@ name: mstack-kpi
 aliases: [kpi, measure, mstack-measure]
 formerly: mstack-measure
 layer: L1
-status: draft
+status: built
 invocation: model
 sources: ["[[ps-benchmark-checklist]]", "[[ps-principle-explain-the-number]]", "[[ps-playbook-hillclimb]]", "[[ps-playbook-perf-issue]]", "[[ps-playbook-eval]]", "[[ps-playbook-trace-forensics]]", "[[ao-performance-optimization]]", "[[ao-ref-performance-checklist]]"]
 cluster: "[[Cluster - Performance]]"
-tags: [mstack, layer/L1, status/draft, phase/testing-verification]
+tags: [mstack, layer/L1, status/built, phase/testing-verification]
 updated: 27/11/2026
 ---
 
@@ -17,6 +17,9 @@ updated: 27/11/2026
 > Vet any measured number before reporting or acting on it: name the limiter, check the arithmetic bound, run both sides at least five times alternating, and confirm the work actually happened.
 
 *Formerly `measure`. Origin: pstack's benchmark-checklist, pstack's principle explain-the-number, pstack's playbook hillclimb, pstack's playbook perf-issue and others.*
+
+> [!success] Built 27/11/2026
+> A close port of `pstack/skills/benchmark-checklist/SKILL.md`, in `skills/kpi/`. Every change from upstream is listed in `UPSTREAM.md`. The wider merge this note describes is not in the built skill; it stays as a future option.
 
 ## Purpose
 

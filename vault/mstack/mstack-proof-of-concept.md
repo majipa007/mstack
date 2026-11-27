@@ -4,11 +4,11 @@ name: mstack-proof-of-concept
 aliases: [proof-of-concept, prototype, mstack-prototype]
 formerly: mstack-prototype
 layer: L1
-status: draft
+status: built
 invocation: model
 sources: ["[[mp-prototype]]", "[[ps-playbook-prototype]]", "[[ps-principle-exhaust-the-design-space]]", "[[ps-principle-experience-first]]"]
 cluster: "[[Cluster - Prototype]]"
-tags: [mstack, layer/L1, status/draft, phase/design]
+tags: [mstack, layer/L1, status/built, phase/design]
 updated: 27/11/2026
 ---
 
@@ -17,6 +17,9 @@ updated: 27/11/2026
 > Throwaway code that settles one named decision: a pure logic module you can lift later, or several structurally different UI variants on the real route behind a switcher.
 
 *Formerly `prototype`. Origin: Matt Pocock's prototype, pstack's playbook prototype, pstack's principle exhaust-the-design-space, pstack's principle experience-first.*
+
+> [!success] Built 27/11/2026
+> A close port of `mattpocock_skills/skills/engineering/prototype/SKILL.md`, `mattpocock_skills/skills/engineering/prototype/UI.md`, `mattpocock_skills/skills/engineering/prototype/LOGIC.md`, in `skills/proof-of-concept/`. Every change from upstream is listed in `UPSTREAM.md`. The wider merge this note describes is not in the built skill; it stays as a future option.
 
 ## Purpose
 
