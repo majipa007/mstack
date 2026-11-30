@@ -5,12 +5,15 @@ aliases: [deep-dive, grilling, mstack-grilling]
 formerly: mstack-grilling
 layer: L1
 status: built
-invocation: model
+invocation: user-only
 sources: ["[[mp-grilling]]", "[[mp-grill-me]]", "[[ao-interview-me]]", "[[ao-idea-refine]]", "[[mp-to-questionnaire]]", "[[ps-sharpen]]"]
 cluster: "[[Cluster - Grilling and Intent]]"
 tags: [mstack, layer/L1, status/built, phase/ideation]
 updated: 27/11/2026
 ---
+
+> [!note] User-only since 30/11/2026
+> Only `start` and `help` are model-invoked, so mstack never takes a request from another skill pack. Run it as `/mstack:deep-dive` or as a `start` step.
 
 # mstack-deep-dive
 

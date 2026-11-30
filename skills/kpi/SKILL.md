@@ -1,6 +1,7 @@
 ---
 name: kpi
 description: "Vet a perf measurement (limiter, tuning, limits, errors, repeatability, relevance, and whether the work happened) before you report or act on it. Use when the user says 'kpi', 'measure this' or 'benchmark this', or when you run a benchmark or report a speedup or regression you measured. Origin: pstack's benchmark-checklist."
+disable-model-invocation: true
 ---
 
 # KPI

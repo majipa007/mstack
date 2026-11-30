@@ -5,12 +5,15 @@ aliases: [check-docs, source-check, mstack-source-check]
 formerly: mstack-source-check
 layer: L1
 status: built
-invocation: model
+invocation: user-only
 sources: ["[[ao-source-driven-development]]", "[[mp-research]]", "[[ps-how]]", "[[ps-why]]", "[[ps-teach]]", "[[ps-playbook-investigation]]"]
 cluster: "[[Cluster - Research]]"
 tags: [mstack, layer/L1, status/built, phase/implementation]
 updated: 27/11/2026
 ---
+
+> [!note] User-only since 30/11/2026
+> Only `start` and `help` are model-invoked, so mstack never takes a request from another skill pack. Run it as `/mstack:check-docs` or as a `start` step.
 
 # mstack-check-docs
 

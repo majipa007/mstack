@@ -1,6 +1,7 @@
 ---
 name: write-for-ai
 description: "Writing documents for agents (write for AI). Use when the user says \"write for AI\" or asks for guidance on writing a skill, AGENTS.md or CLAUDE.md. Origin: Matt Pocock's writing-for-agents."
+disable-model-invocation: true
 ---
 
 # Write for AI

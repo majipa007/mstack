@@ -16,7 +16,7 @@ If your brief names an mstack plan file and a step, skip start: do that step to 
 
 Skip the pipeline only for:
 
-- a question about mstack's skills (what exists, which fit a task): use the `help` skill.
+- a question about mstack's skills (what exists, which fit a task): use the `mstack:help` skill.
 - a plain question answerable from the pasted text or a quick read of named files: answer it. A question that needs tracing across the codebase, research, measurement or a prototype gets a pipeline.
 - a one-line edit the user fully specified, where a search shows nothing else references what the line changes: say `No pipeline: <reason>` in one line, run any locked step it triggers (see Locked steps), make the edit, then run the file's tests or a syntax check and show the output. If other lines reference it, it gets a pipeline.
 

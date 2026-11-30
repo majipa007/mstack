@@ -5,12 +5,15 @@ aliases: [kpi, measure, mstack-measure]
 formerly: mstack-measure
 layer: L1
 status: built
-invocation: model
+invocation: user-only
 sources: ["[[ps-benchmark-checklist]]", "[[ps-principle-explain-the-number]]", "[[ps-playbook-hillclimb]]", "[[ps-playbook-perf-issue]]", "[[ps-playbook-eval]]", "[[ps-playbook-trace-forensics]]", "[[ao-performance-optimization]]", "[[ao-ref-performance-checklist]]"]
 cluster: "[[Cluster - Performance]]"
 tags: [mstack, layer/L1, status/built, phase/testing-verification]
 updated: 27/11/2026
 ---
+
+> [!note] User-only since 30/11/2026
+> Only `start` and `help` are model-invoked, so mstack never takes a request from another skill pack. Run it as `/mstack:kpi` or as a `start` step.
 
 # mstack-kpi
 

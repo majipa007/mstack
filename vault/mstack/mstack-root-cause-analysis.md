@@ -5,12 +5,15 @@ aliases: [root-cause-analysis, diagnose, mstack-diagnose]
 formerly: mstack-diagnose
 layer: L1
 status: built
-invocation: model
+invocation: user-only
 sources: ["[[mp-diagnosing-bugs]]", "[[ps-principle-attack-the-premise]]", "[[ps-principle-fix-root-causes]]", "[[ps-playbook-bug-fix]]", "[[ao-debugging-and-error-recovery]]", "[[ps-why]]", "[[ps-playbook-runtime-forensics]]", "[[ps-playbook-trace-forensics]]"]
 cluster: "[[Cluster - Debugging]]"
 tags: [mstack, layer/L1, status/built, phase/debugging]
 updated: 27/11/2026
 ---
+
+> [!note] User-only since 30/11/2026
+> Only `start` and `help` are model-invoked, so mstack never takes a request from another skill pack. Run it as `/mstack:root-cause-analysis` or as a `start` step.
 
 # mstack-root-cause-analysis
 

@@ -18,7 +18,18 @@ There are no preset flows. `start` takes a quick look (the prompt, `git status`,
 
 Each step passes only on evidence. Locked safety steps (push, deploy, data deletion, external sends, secrets, live network rules, harness config, PDPA personal data) are added automatically and always pause for a human yes.
 
-## Install for local testing
+## Install
+
+```text
+/plugin marketplace add majipa007/mstack
+/plugin install mstack@mstack
+```
+
+On Claude Code 2.1.275 or later, one line does both: `/plugin install mstack --marketplace majipa007/mstack`.
+
+To make Claude use `start` unprompted, paste the rule in [rules/claude-md-block.md](rules/claude-md-block.md) into `~/.claude/CLAUDE.md`. This changes harness config loaded into every session; review the diff before saving.
+
+For local testing from a clone:
 
 ```sh
 claude plugin validate .
@@ -27,7 +38,15 @@ claude --plugin-dir .
 
 Inside the session, run `/reload-plugins` after edits, then `/mstack:start <task>`.
 
-To make Claude use `start` unprompted, paste the rule in [rules/claude-md-block.md](rules/claude-md-block.md) into `~/.claude/CLAUDE.md`. This changes harness config loaded into every session; review the diff before saving.
+## Alongside other skill packs
+
+mstack is built to sit next to other plugins, including the packs it ports from, without taking their requests:
+
+- **Two entry points.** Only `start` (plan a task) and `help` (which mstack skill fits) can be picked by Claude on its own. The other 26 are user-only: run them as `/mstack:<name>`, or `start` runs them as plan steps. A request like "review my branch" or "grill me" goes to whichever skill you already use for it.
+- **Steps run from mstack's own files.** `start` reads `skills/<step>/SKILL.md` from this plugin for each step, so a step named `review` or `verify` never resolves to another plugin's skill or a Claude Code built-in of the same name. Skills that hand off to each other (`build` to `test-first` and `review`, `decision-map` to `deep-dive`) do the same.
+- **Namespaced.** Every skill is `/mstack:<name>`, so names never clash with other plugins.
+
+`start` itself still claims code-changing tasks, which is its job. If another plugin also claims them (for example `mattpocock-skills`' `tdd` or `diagnosing-bugs`), Claude picks between the two; the always-on rule in `CLAUDE.md` settles it in favour of `start`.
 
 ## Learning your preferences
 
@@ -47,33 +66,33 @@ See [evals/README.md](evals/README.md).
 
 ## Skills
 
-All skills are built. Every port is a close copy of its upstream original, and every change is listed in [UPSTREAM.md](UPSTREAM.md). **auto or you**: Claude may pick the skill itself when you ask for that job. **you or start**: run it with `/mstack:<name>`, or `start` runs it as a step.
+All skills are built. Every port is a close copy of its upstream original, and every change is listed in [UPSTREAM.md](UPSTREAM.md). **auto or you**: Claude may pick the skill itself. **you or start**: run it with `/mstack:<name>`, or `start` runs it as a step. Only `start` and `help` are auto (see [Alongside other skill packs](#alongside-other-skill-packs)).
 
 | Skill | Runs | What it does | Origin |
 |---|---|---|---|
 | `start` | auto or you | Plans each task as a pipeline you approve, then runs it with evidence gates | new, after pstack's poteto-mode and figure-it-out |
 | `help` | auto or you | Lists the skills and which ones fit a task (`/mstack:help [task]`) | new, after pstack's poteto-help and Matt Pocock's ask-matt |
-| `deep-dive` | auto or you | Grill the user relentlessly about a plan, decision, or idea. | Matt Pocock's grilling |
-| `check-docs` | auto or you | Grounds every implementation decision in official documentation. | Addy Osmani's source-driven-development |
-| `proof-of-concept` | auto or you | Build a throwaway prototype to answer a design question. | Matt Pocock's prototype |
+| `deep-dive` | you or start | Grill the user relentlessly about a plan, decision, or idea. | Matt Pocock's grilling |
+| `check-docs` | you or start | Grounds every implementation decision in official documentation. | Addy Osmani's source-driven-development |
+| `proof-of-concept` | you or start | Build a throwaway prototype to answer a design question. | Matt Pocock's prototype |
 | `compare-options` | you or start | Spawn N parallel candidates at the same task, pick a base, graft the strongest parts of the losers into it. | pstack's arena |
-| `glossary` | auto or you | Build and sharpen a project's domain model (glossary). | Matt Pocock's domain-modeling |
+| `glossary` | you or start | Build and sharpen a project's domain model (glossary). | Matt Pocock's domain-modeling |
 | `requirements` | you or start | Turn the current conversation into a spec of the requirements and publish it to the project issue tracker: no interview, just synthesis of what you've already discussed. | Matt Pocock's to-spec |
 | `task-list` | you or start | Break a plan, spec, or the current conversation into a task list of tracer-bullet tickets, each declaring its blocking edges, published to the configured tracker (edges as text in one file per ticket locally, or native blocking links on a real tracker). | Matt Pocock's to-tickets |
 | `decision-map` | you or start | Plan a huge chunk of work (more than one agent session can hold) as a shared map of decision tickets on your issue tracker, and resolve them one at a time until the way to the destination is clear. | Matt Pocock's wayfinder |
-| `root-cause-analysis` | auto or you | Root-cause analysis for hard bugs and performance regressions. | Matt Pocock's diagnosing-bugs, plus pstack's attack-the-premise rule |
-| `test-first` | auto or you | Test-first development (TDD). | Matt Pocock's tdd |
+| `root-cause-analysis` | you or start | Root-cause analysis for hard bugs and performance regressions. | Matt Pocock's diagnosing-bugs, plus pstack's attack-the-premise rule |
+| `test-first` | you or start | Test-first development (TDD). | Matt Pocock's tdd |
 | `build` | you or start | Implement a piece of work based on a spec or set of tickets. | Matt Pocock's implement |
 | `herd` | you or start | Fan out N parallel workers, drain them, and return one report. | pstack's swarm |
-| `kpi` | auto or you | Vet a perf measurement (limiter, tuning, limits, errors, repeatability, relevance, and whether the work happened) before you report or act on it. | pstack's benchmark-checklist |
+| `kpi` | you or start | Vet a perf measurement (limiter, tuning, limits, errors, repeatability, relevance, and whether the work happened) before you report or act on it. | pstack's benchmark-checklist |
 | `impact-check` | you or start | Find what a change could break somewhere else before it ships, beyond the diff, and prove the one fact it's safe because of by running real code instead of writing it up. | pstack's blast-radius |
-| `review` | auto or you | Review the changes since a fixed point (commit, branch, tag, or merge-base), committed or not, along two axes: Standards (does the code follow this repo's documented coding standards?) and Spec (does the code match what the originating issue/spec asked for?). | Matt Pocock's code-review |
+| `review` | you or start | Review the changes since a fixed point (commit, branch, tag, or merge-base), committed or not, along two axes: Standards (does the code follow this repo's documented coding standards?) and Spec (does the code match what the originating issue/spec asked for?). | Matt Pocock's code-review |
 | `stress-test` | you or start | Use for "stress test", "interrogate", "adversarial review", "multi-model review", "challenge this", "stress test this code", "find blind spots", or "tear this apart". | pstack's interrogate |
 | `release-check` | you or start | Prepares production launches. | Addy Osmani's shipping-and-launch |
-| `commit` | auto or you | Commits and PR descriptions. | Addy Osmani's git-workflow-and-versioning (commits) and Matt Pocock's pr (PR body) |
+| `commit` | you or start | Commits and PR descriptions. | Addy Osmani's git-workflow-and-versioning (commits) and Matt Pocock's pr (PR body) |
 | `lessons` | you or start | Conduct a retrospective on a coding session: suggest improvements to the agent's environment (navigation, automated checks, coding standards, CLAUDE.md, tool economy) so future runs go better. | Matt Pocock's retro |
 | `humanize` | you or start | Cut AI tells from any writing. | pstack's unslop |
-| `write-for-ai` | auto or you | Writing documents for agents (write for AI). | Matt Pocock's writing-for-agents |
+| `write-for-ai` | you or start | Writing documents for agents (write for AI). | Matt Pocock's writing-for-agents |
 | `handoff` | you or start | Compact the current conversation into a handoff document for another agent to pick up. | Matt Pocock's handoff |
 | `setup` | you or start | Configure this repo for mstack: add the always-on rule to CLAUDE.md, set up its issue tracker and domain doc layout, and record its verify command. | Matt Pocock's setup-matt-pocock-skills |
 | `catch-up` | you or start | Reconstruct your recent working context from your own chat history, live state, and the shared record (user reports, prior fixes, incidents), then hand back a tight current-state brief. | pstack's recall |
@@ -82,7 +101,7 @@ All skills are built. Every port is a close copy of its upstream original, and e
 
 ## Status
 
-v0.4.0.
+v0.5.0.
 
 ## License
 

@@ -74,9 +74,9 @@ Each source note ends with a **Convergence** section (what goes where) and **Rel
 
 **L0 always-on**: [[mstack-always-on]]
 
-**L1 model-invoked**: [[mstack-deep-dive]] · [[mstack-glossary]] · [[mstack-proof-of-concept]] · [[mstack-check-docs]] · [[mstack-test-first]] · [[mstack-root-cause-analysis]] · [[mstack-kpi]] · [[mstack-review]] · [[mstack-commit]] · [[mstack-write-for-ai]]
+**L1 model-invoked**: [[mstack-start]] · [[mstack-help]] (the only two since 30/11/2026, so mstack never takes another pack's requests)
 
-**L2 user-only**: [[mstack-requirements]] · [[mstack-task-list]] · [[mstack-decision-map]] · [[mstack-improve-prompt]] · [[mstack-build]] · [[mstack-compare-options]] · [[mstack-herd]] · [[mstack-release-check]] · [[mstack-stress-test]] · [[mstack-impact-check]] · [[mstack-quality-bar]] · [[mstack-lessons]] · [[mstack-handoff]] · [[mstack-catch-up]] · [[mstack-setup]] · [[mstack-humanize]]
+**L2 user-only**: [[mstack-requirements]] · [[mstack-task-list]] · [[mstack-decision-map]] · [[mstack-improve-prompt]] · [[mstack-build]] · [[mstack-compare-options]] · [[mstack-herd]] · [[mstack-release-check]] · [[mstack-stress-test]] · [[mstack-impact-check]] · [[mstack-quality-bar]] · [[mstack-lessons]] · [[mstack-handoff]] · [[mstack-catch-up]] · [[mstack-setup]] · [[mstack-humanize]] · [[mstack-deep-dive]] · [[mstack-glossary]] · [[mstack-proof-of-concept]] · [[mstack-check-docs]] · [[mstack-test-first]] · [[mstack-root-cause-analysis]] · [[mstack-kpi]] · [[mstack-review]] · [[mstack-commit]] · [[mstack-write-for-ai]]
 
 **L3 principles**: [[mstack-principle-prove-it-works]] · [[mstack-principle-fix-root-causes]] · [[mstack-principle-attack-the-premise]] · [[mstack-principle-subtract-first]] · [[mstack-principle-data-shape-and-boundaries]] · [[mstack-principle-test-behavior]] · [[mstack-principle-explain-the-number]] · [[mstack-principle-sequence-verifiable-units]] · [[mstack-principle-separate-before-serializing]] · [[mstack-principle-encode-lessons-in-structure]] · [[mstack-principle-minimize-reader-load]]
 

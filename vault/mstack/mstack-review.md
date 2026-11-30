@@ -5,12 +5,15 @@ aliases: [review, review-diff, mstack-review-diff]
 formerly: mstack-review-diff
 layer: L1
 status: built
-invocation: model
+invocation: user-only
 sources: ["[[mp-code-review]]", "[[ps-interrogate]]", "[[ps-blast-radius]]", "[[ao-code-review-and-quality]]", "[[ao-doubt-driven-development]]", "[[ao-command-review]]", "[[ao-constraint-driven-development]]"]
 cluster: "[[Cluster - Code Review]]"
 tags: [mstack, layer/L1, status/built, phase/review]
 updated: 27/11/2026
 ---
+
+> [!note] User-only since 30/11/2026
+> Only `start` and `help` are model-invoked, so mstack never takes a request from another skill pack. Run it as `/mstack:review` or as a `start` step.
 
 # mstack-review
 

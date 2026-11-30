@@ -5,12 +5,15 @@ aliases: [test-first, tdd, mstack-tdd]
 formerly: mstack-tdd
 layer: L1
 status: built
-invocation: model
+invocation: user-only
 sources: ["[[mp-tdd]]", "[[ao-test-driven-development]]", "[[ao-command-test]]", "[[ps-tdd]]", "[[ps-principle-test-behavior-not-implementation]]", "[[ao-ref-testing-patterns]]"]
 cluster: "[[Cluster - TDD]]"
 tags: [mstack, layer/L1, status/built, phase/testing-verification]
 updated: 27/11/2026
 ---
+
+> [!note] User-only since 30/11/2026
+> Only `start` and `help` are model-invoked, so mstack never takes a request from another skill pack. Run it as `/mstack:test-first` or as a `start` step.
 
 # mstack-test-first
 

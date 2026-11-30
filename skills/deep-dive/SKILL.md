@@ -1,6 +1,7 @@
 ---
 name: deep-dive
 description: "Grill the user relentlessly about a plan, decision, or idea. Use when the user wants to stress-test their thinking, asks for a \"deep dive\", or uses any 'grill' trigger phrases (\"grill me\"). Origin: Matt Pocock's grilling."
+disable-model-invocation: true
 ---
 
 # Deep dive

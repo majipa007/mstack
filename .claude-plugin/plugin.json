@@ -1,6 +1,6 @@
 {
   "name": "mstack",
-  "version": "0.4.0",
+  "version": "0.5.0",
   "description": "Skills that plan each task as a pipeline built for that task, get it approved, and run it with evidence gates; converges Matt Pocock's skills, pstack and Addy Osmani's agent-skills.",
   "author": {
     "name": "majipa007"

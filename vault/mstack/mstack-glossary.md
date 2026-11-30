@@ -5,12 +5,15 @@ aliases: [glossary, domain-model, mstack-domain-model]
 formerly: mstack-domain-model
 layer: L1
 status: built
-invocation: model
+invocation: user-only
 sources: ["[[mp-domain-modeling]]", "[[mp-codebase-design]]", "[[mp-improve-codebase-architecture]]", "[[ps-architect]]", "[[ao-api-and-interface-design]]", "[[ao-documentation-and-adrs]]"]
 cluster: "[[Cluster - Architecture]]"
 tags: [mstack, layer/L1, status/built, phase/design]
 updated: 27/11/2026
 ---
+
+> [!note] User-only since 30/11/2026
+> Only `start` and `help` are model-invoked, so mstack never takes a request from another skill pack. Run it as `/mstack:glossary` or as a `start` step.
 
 # mstack-glossary
 

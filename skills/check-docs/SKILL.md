@@ -1,6 +1,7 @@
 ---
 name: check-docs
 description: "Grounds every implementation decision in official documentation. Use when the user wants an approach verified against the official docs before implementing it, wants authoritative, source-cited code free from outdated patterns, or says \"check the docs\" or \"check-docs\". Origin: Addy Osmani's source-driven-development."
+disable-model-invocation: true
 ---
 
 # Check docs

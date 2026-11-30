@@ -1,6 +1,7 @@
 ---
 name: glossary
 description: "Build and sharpen a project's domain model (glossary). Use when discussing codebase terminology, asking to update the glossary, writing or editing a GLOSSARY.md, or recording or editing an ADR. Origin: Matt Pocock's domain-modeling."
+disable-model-invocation: true
 ---
 
 # Glossary

@@ -1,6 +1,7 @@
 ---
 name: commit
 description: "Commits and PR descriptions. Atomic commits whose message explains why, then a PR body with a summary visual, before-and-after evidence and merge danger. Use when the user asks to commit, write a commit message, split work into commits, or write or open a PR, even when the diff is pasted inline and the message looks easy to write. Origin: Addy Osmani's git-workflow-and-versioning (commits) and Matt Pocock's pr (PR body)."
+disable-model-invocation: true
 ---
 
 # Commit

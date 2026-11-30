@@ -10,10 +10,10 @@ Implement the work described by the user in the spec or tickets.
 
 If the user passes a ticket reference, fetch it from the issue tracker and state its title before starting. If the reference is ambiguous, ask.
 
-Call the Skill tool with "mstack:test-first" where possible, at pre-agreed seams.
+Work test-first where possible, at pre-agreed seams: read and follow `${CLAUDE_SKILL_DIR}/../test-first/SKILL.md`.
 
 Run typechecking regularly, single test files regularly, and the full test suite once at the end.
 
-Once done, call the Skill tool with "mstack:review" to review the work.
+Once done, review the work: read and follow `${CLAUDE_SKILL_DIR}/../review/SKILL.md`.
 
 Commit your work to the current branch.

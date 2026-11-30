@@ -5,12 +5,15 @@ aliases: [proof-of-concept, prototype, mstack-prototype]
 formerly: mstack-prototype
 layer: L1
 status: built
-invocation: model
+invocation: user-only
 sources: ["[[mp-prototype]]", "[[ps-playbook-prototype]]", "[[ps-principle-exhaust-the-design-space]]", "[[ps-principle-experience-first]]"]
 cluster: "[[Cluster - Prototype]]"
 tags: [mstack, layer/L1, status/built, phase/design]
 updated: 27/11/2026
 ---
+
+> [!note] User-only since 30/11/2026
+> Only `start` and `help` are model-invoked, so mstack never takes a request from another skill pack. Run it as `/mstack:proof-of-concept` or as a `start` step.
 
 # mstack-proof-of-concept
 

@@ -25,7 +25,7 @@ These skills are close ports of an upstream skill. Every change from the upstrea
 
 Ported by one agent per batch and checked against upstream by a second, independent agent that fixed what it found. `user-only` skills carry `disable-model-invocation: true`; `start` reads their files when it runs them as steps.
 
-#### `deep-dive` (model-invoked)
+#### `deep-dive` (user-only since 30/11/2026)
 
 Upstream: `skills/productivity/grilling/SKILL.md`
 
@@ -34,7 +34,7 @@ Upstream: `skills/productivity/grilling/SKILL.md`
 - Added the H1 '# Deep dive' (upstream has no H1)
 - Did not copy agents/openai.yaml (Codex-only)
 
-#### `check-docs` (model-invoked)
+#### `check-docs` (user-only since 30/11/2026)
 
 Upstream: `skills/source-driven-development/SKILL.md`
 
@@ -44,7 +44,7 @@ Upstream: `skills/source-driven-development/SKILL.md`
 - Retrieval Safety: 'follow the `security-and-hardening` skill' -> 'follow the Claude Code built-in `security-review`'
 - Verification lead-in: 'After implementing with source-driven development:' -> 'After implementing with check-docs:'
 
-#### `proof-of-concept` (model-invoked)
+#### `proof-of-concept` (user-only since 30/11/2026)
 
 Upstream: `mattpocock_skills/skills/engineering/prototype/SKILL.md`, `mattpocock_skills/skills/engineering/prototype/UI.md`, `mattpocock_skills/skills/engineering/prototype/LOGIC.md`
 
@@ -71,7 +71,7 @@ Upstream: `pstack/skills/arena/SKILL.md`
 - Phase E: 'per the **redesign-from-first-principles** principle skill' -> 'redesigning as if it had been part of the base from the start'
 - Phase F: 'per the **prove-it-works** principle skill' -> 'by checking the real thing directly: run it, read the actual value, inspect the diff. Proxies such as self-reports or "it compiles" do not count.'; 'the arena missed' -> 'the compare-options run missed'
 
-#### `glossary` (model-invoked)
+#### `glossary` (user-only since 30/11/2026)
 
 Upstream: `skills/engineering/domain-modeling/SKILL.md`, `skills/engineering/domain-modeling/GLOSSARY-FORMAT.md`, `skills/engineering/domain-modeling/ADR-FORMAT.md`
 
@@ -147,7 +147,7 @@ Upstream: `pstack/skills/swarm/SKILL.md`
 - Phase B: 'Use `environment: "local"` only when the worker needs access to something on the user's computer.' -> 'Leave `isolation` unset only when the worker needs the current working tree as it is, such as uncommitted changes.'
 - Phase B: 'When a worker must start from a non-default pushed branch, pass `cloud_base_branch`.' -> 'When a worker must start from a non-default branch, name that branch in its brief.'
 
-#### `kpi` (model-invoked)
+#### `kpi` (user-only since 30/11/2026)
 
 Upstream: `pstack/skills/benchmark-checklist/SKILL.md`
 
@@ -226,7 +226,7 @@ Upstream: `cursor_plugins/pstack/skills/unslop/SKILL.md`
 - H1 title: 'Unslop' -> 'Humanize'
 - Everything else is verbatim upstream: disable-model-invocation: true, the intro line, the 'Rule numbers are stable ids that other skills cite' line, and all 29 rules with the same numbers and gaps. There are no supporting files.
 
-#### `write-for-ai` (model-invoked)
+#### `write-for-ai` (user-only since 30/11/2026)
 
 Upstream: `skills/productivity/writing-for-agents/SKILL.md`, `skills/productivity/writing-for-agents/SKILL-MECHANICS.md`
 
@@ -332,6 +332,16 @@ Upstream: `cursor_plugins/pstack/skills/sharpen/SKILL.md`
 - Frontmatter description: 'Use for /sharpen.' -> 'Use for /mstack:improve-prompt, or when the user asks to improve or sharpen a prompt. Origin: pstack's sharpen.' (the upstream first sentence and double quoting are kept; 168 characters)
 - Added the H1 title '# Improve prompt' after the frontmatter (upstream had no H1)
 - Everything else is verbatim upstream: disable-model-invocation: true, the four questions, the rewrite instruction and the rule to prototype choices or leave them to the user. There are no supporting files.
+
+### Coexistence changes (30/11/2026)
+
+So mstack can sit next to other skill packs (including the ones it ports from) without taking their requests:
+
+- `deep-dive`, `check-docs`, `proof-of-concept`, `glossary`, `kpi`, `write-for-ai`, `root-cause-analysis`, `test-first`, `review` and `commit` gained `disable-model-invocation: true`. Only `start` and `help` remain model-invoked.
+- `build`: "call the Skill tool with `mstack:test-first` / `mstack:review`" became "read and follow `${CLAUDE_SKILL_DIR}/../<skill>/SKILL.md`", since user-only skills cannot be called through the Skill tool.
+- `decision-map`: the same change for its calls to `check-docs`, `proof-of-concept`, `deep-dive` and `glossary`; research subagents are given the skill file's path.
+- `handoff`: suggested skills are named as `/mstack:<name>` with the path to each `SKILL.md`, not as Skill tool calls.
+- `start`: the help reference names `mstack:help`.
 
 ## Diffing upstream later
 

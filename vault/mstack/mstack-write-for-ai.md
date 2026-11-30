@@ -5,12 +5,15 @@ aliases: [write-for-ai, writing-for-agents, mstack-writing-for-agents]
 formerly: mstack-writing-for-agents
 layer: L1
 status: built
-invocation: model
+invocation: user-only
 sources: ["[[mp-writing-for-agents]]", "[[ps-playbook-authoring-a-skill]]"]
 cluster: "[[Cluster - Writing]]"
 tags: [mstack, layer/L1, status/built, phase/writing]
 updated: 27/11/2026
 ---
+
+> [!note] User-only since 30/11/2026
+> Only `start` and `help` are model-invoked, so mstack never takes a request from another skill pack. Run it as `/mstack:write-for-ai` or as a `start` step.
 
 # mstack-write-for-ai
 

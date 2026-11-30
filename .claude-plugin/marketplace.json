@@ -1,0 +1,30 @@
+{
+  "$schema": "https://anthropic.com/claude-code/marketplace.schema.json",
+  "name": "mstack",
+  "description": "mstack: a task planner and 27 skills for Claude Code.",
+  "owner": {
+    "name": "majipa007"
+  },
+  "plugins": [
+    {
+      "name": "mstack",
+      "description": "Skills that plan each task as a pipeline built for that task, get it approved, and run it with evidence gates; converges Matt Pocock's skills, pstack and Addy Osmani's agent-skills.",
+      "version": "0.5.0",
+      "author": {
+        "name": "majipa007"
+      },
+      "source": "./",
+      "category": "development",
+      "license": "MIT",
+      "keywords": [
+        "skills",
+        "workflow",
+        "pipeline",
+        "planning",
+        "tdd",
+        "debugging",
+        "code-review"
+      ]
+    }
+  ]
+}

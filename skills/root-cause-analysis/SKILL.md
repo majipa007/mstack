@@ -1,6 +1,7 @@
 ---
 name: root-cause-analysis
 description: "Root-cause analysis for hard bugs and performance regressions. Build a loop that goes red on the bug, minimise it, rank hypotheses, instrument, then fix with a regression test. Use when the user says \"debug this\", \"diagnose\", \"root-cause analysis\" or \"find the root cause\". Origin: Matt Pocock's diagnosing-bugs, plus pstack's attack-the-premise rule."
+disable-model-invocation: true
 ---
 
 # Root-cause analysis

@@ -1,6 +1,7 @@
 ---
 name: proof-of-concept
 description: "Build a throwaway prototype to answer a design question. Use when the user wants to sanity-check whether a state model or logic feels right, explore what a UI should look like, or asks for a prototype or a proof of concept. Origin: Matt Pocock's prototype."
+disable-model-invocation: true
 ---
 
 # Proof of concept
