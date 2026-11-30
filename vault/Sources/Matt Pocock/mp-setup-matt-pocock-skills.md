@@ -60,7 +60,7 @@ What goes where:
 - **Domain docs layout + "proceed silently"** → pointer consumed by [[mstack-glossary]].
 - **Edit-existing-file, pointers-only `## Agent skills` block** → how [[mstack-setup]] writes the L0 block ([[mstack-always-on]]).
 - **Drop:** triage label section (Matt's `triage` is not adopted as core) → [[Dropped]] for that part.
-- **Add:** a default fallback (local markdown in `.scratch/`) so skills never hard-fail when setup has not run; offer to generate a `verify-<app>` skill. Writing global `~/.claude/CLAUDE.md` or settings needs **human review** (InCorp_SG).
+- **Add:** a default fallback (local markdown in `.scratch/`) so skills never hard-fail when setup has not run; offer to generate a `verify-<app>` skill. Writing global `~/.claude/CLAUDE.md` or settings needs **human review** (org policy).
 
 Pipeline role ([[mstack-start]]): if the initiator finds no task-target or verify-command config in the repo, it prepends "run setup" as a checked first step.
 

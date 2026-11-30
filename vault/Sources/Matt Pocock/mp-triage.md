@@ -59,7 +59,7 @@ User-only. Natural-language requests after `/triage`: "Show me anything that nee
 
 **Decision:** NICE. No dedicated mstack command. The two ideas that matter are kept; the state machine is dropped.
 
-**Why:** InCorp_SG work is mostly internal; the five-label machine only pays off on public repos with inbound issues. The brief format and the "no" memory generalise.
+**Why:** Our work is mostly internal; the five-label machine only pays off on public repos with inbound issues. The brief format and the "no" memory generalise.
 
 **What goes where:**
 

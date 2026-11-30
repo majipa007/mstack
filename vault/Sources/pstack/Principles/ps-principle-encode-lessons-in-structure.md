@@ -52,7 +52,7 @@ What goes where:
 - **Rule + corollary, stated in the body** → [[mstack-principle-encode-lessons-in-structure]].
 - **Operational form** → [[mstack-lessons]] stage 2 ("enforce and prove"): the pstack `correct` ladder (architecture > types > lint > tests > docs last) plus Matt's "mechanical → check, judgement → doc" (`00-SYNTHESIS.md` §5 row 15).
 - **Authoring rule for skills and CLAUDE.md** → [[mstack-write-for-ai]]: a repeated instruction is a candidate lint, not a new paragraph.
-- Keeps [[mstack-always-on]] small: recurring L0 lessons migrate into lints and hooks (L4), human-reviewed per InCorp_SG.
+- Keeps [[mstack-always-on]] small: recurring L0 lessons migrate into lints and hooks (L4), human-reviewed per org policy.
 
 Pipeline role ([[mstack-start]]): the retro step offered at the end of any flow points here.
 

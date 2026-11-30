@@ -46,7 +46,7 @@ Tailor once per repo in [[mstack-setup]], then reuse unchanged. Every flow ends 
 - [ ] Rollback path exists for anything risky ([[mstack-release-check]])
 - [ ] Human reviewed and approved before merge or deploy
 
-**InCorp_SG additions (always)**
+**Org additions (always)**
 - [ ] No secrets or customer PII in code, logs, test fixtures, PR text ([Customer Name], [NRIC] placeholders)
 - [ ] PDPA check: personal-data retention, cross-border transfer or third-party sharing flagged for compliance review ([[Gaps]] G5)
 - [ ] IaC change: `what-if` / `terraform plan` output attached; live firewall/network rules have human sign-off ([[Gaps]] G2)

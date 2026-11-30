@@ -45,19 +45,19 @@ Never from its description (`disable-model-invocation: true`). Delegation group 
 | Strengths | Weaknesses |
 |---|---|
 | Clean reversible vs irreversible split with the escalation line stated | Directly opposes Matt `grilling` and Osmani `interview-me`, which ask on purpose |
-| Enables overnight and parallel runs | Irreversible list too narrow for InCorp_SG (no credentials, API keys, firewall rules, PDPA items) |
+| Enables overnight and parallel runs | Irreversible list too narrow for org policy (no credentials, API keys, firewall rules, PDPA items) |
 
 ## Convergence
 
 **Decision:** keep, but **scoped to execution** and widened (`00-SYNTHESIS.md` §5 "ask vs proceed"; `research/pstack/03-principles.md` "Drop or rewrite" item 2). No principle file.
 
 What goes where:
-- **Rule, phase-scoped** → [[mstack-always-on]] L0 line: "Reversible work: proceed and report. Always pause for irreversible actions: force-push, deploy, data deletion, external messages, and (InCorp_SG) production credentials, API keys, live firewall/network rules, personal-data retention, cross-border transfer or third-party sharing (PDPA)."
+- **Rule, phase-scoped** → [[mstack-always-on]] L0 line: "Reversible work: proceed and report. Always pause for irreversible actions: force-push, deploy, data deletion, external messages, and production credentials, API keys, live firewall/network rules, personal-data retention, cross-border transfer or third-party sharing (PDPA)."
 - **Subagent contract** → [[mstack-ref-worker]], without pstack's "never ask" during planning.
 - **Overnight mode** → [[mstack-flow-autonomous-run]], with Osmani's "stop at what `git revert` can't undo".
 - Planning steps ([[mstack-deep-dive]], [[mstack-requirements]], [[mstack-task-list]]) are explicitly exempt: they ask.
 
-Pipeline role ([[mstack-start]]): the initiator itself asks once (the checkbox plan), which is planning; after confirmation the execution steps proceed under this rule and pause only on the InCorp_SG list.
+Pipeline role ([[mstack-start]]): the initiator itself asks once (the checkbox plan), which is planning; after confirmation the execution steps proceed under this rule and pause only on the org stop list.
 
 ## Related
 

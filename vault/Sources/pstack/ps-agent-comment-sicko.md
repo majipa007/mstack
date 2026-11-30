@@ -62,7 +62,7 @@ updated: 26/11/2026
 - Extreme by design. Teams that rely on "why" comments will see noise. Osmani keeps them: "Keep these — they carry intent the code can't express" (`skills/code-simplification/SKILL.md:145` in the Osmani pack).
 - The README calls it "a read-only comment reviewer" (`README.md:221`), but it edits files to delete comments. The only limit, "I never write application code", is prose; there is no `readonly` or tool restriction in its frontmatter, so [[ps-no-comments]] has to police its diff.
 - No `model` field, so it inherits whatever the parent picks.
-- The persona voice adds tokens and tone that do not help InCorp_SG review output.
+- The persona voice adds tokens and tone that do not help review output.
 - Depends on [[ps-why]] and [[ps-architect]], both user-only in pstack, so in Claude Code the parent must read them by path.
 
 ## Convergence

@@ -60,7 +60,7 @@ Writes a handoff document for the next session or agent. It points at existing a
 | `claude-handoff` background launch | [[mstack-handoff]] `--bg` option (see [[mp-claude-handoff]]) |
 | Grafts: AO restartable-boundary 5 items as required sections; PS `wip:` commit from pause-safely; PS session-pickup re-verify rule | [[mstack-handoff]], [[mstack-flow-pause-safely]] |
 | Phase-boundary tree (continue → clear → handoff → subagent → compact) | [[mstack-start]] (router role) |
-| New for mstack | A **pipeline state** section: the [[mstack-start]] pipeline with ticked/unticked steps and the current step, so the next session resumes the same flow. InCorp_SG: redact customer PII with placeholders ([Customer Name], [NRIC]) |
+| New for mstack | A **pipeline state** section: the [[mstack-start]] pipeline with ticked/unticked steps and the current step, so the next session resumes the same flow. Org policy: redact customer PII with placeholders ([Customer Name], [NRIC]) |
 
 ## Related
 

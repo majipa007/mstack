@@ -62,7 +62,7 @@ By reference, at the end of a security pass or as part of the pre-launch checkli
 | Secret scan by filename | [[mstack-commit]] pre-commit step |
 | OWASP and LLM tables | [[mstack-ref-security]] appendix |
 | Package-manager matrix | [[Dropped]]; link official docs + keep the one principle |
-| InCorp_SG overlay: Entra ID, managed identity, Key Vault, NSG/firewall changes via IaC with human review, PDPA retention / cross-border / third-party gate | New authoring in [[mstack-ref-security]] ([[Gaps]] G2, G5) |
+| Org overlay: Entra ID, managed identity, Key Vault, NSG/firewall changes via IaC with human review, PDPA retention / cross-border / third-party gate | New authoring in [[mstack-ref-security]] ([[Gaps]] G2, G5) |
 
 **Initiator step:** referenced by the security step that [[mstack-start]] adds to [[mstack-flow-feature]] and [[mstack-release-check]] when the task touches auth, secrets, input or personal data.
 

@@ -44,7 +44,7 @@ Turns a grilled conversation into the contract that [[mstack-task-list]], [[msta
 1. Bundled ask? Draw a short capability map first and split.
 2. Write the Assumptions block (stated, not asked: grilling already ran).
 3. Draft sections; use glossary terms; no file paths.
-4. Boundaries: seed **Ask first** with production credentials, API keys, live firewall/network rules, personal-data retention, cross-border transfer and third-party sharing (PDPA, InCorp_SG).
+4. Boundaries: seed **Ask first** with production credentials, API keys, live firewall/network rules, personal-data retention, cross-border transfer and third-party sharing (PDPA).
 5. Success criteria as measurable numbers (feeds gap G6, spec → telemetry).
 6. Sketch test seams and check them with the user once ([[mstack-test-first]] then skips seam confirmation).
 7. Save to one known path; post-ship changes become `SPEC-<change>.md` delta specs.

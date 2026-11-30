@@ -55,13 +55,13 @@ Only when the user types it (`disable-model-invocation: true`). Collides in name
 |---|---|
 | Fan-out in one turn, merge in main, no persona-to-persona calls | [[mstack-release-check]]; doctrine in [[mstack-ref-orchestration]] |
 | `code-reviewer` leg | [[mstack-review]] run as a fresh-context leaf |
-| `security-auditor` leg | Built-in `security-review` ([[Delegated to Built-ins]]) + [[mstack-ref-security]] with the InCorp_SG overlay (Entra ID, managed identity, Key Vault, PDPA gate) |
+| `security-auditor` leg | Built-in `security-review` ([[Delegated to Built-ins]]) + [[mstack-ref-security]] with the Org overlay (Entra ID, managed identity, Key Vault, PDPA gate) |
 | `test-engineer` leg | [[mstack-release-check]] coverage leg, using [[mstack-principle-test-behavior]] |
 | GO / NO-GO template, mandatory rollback plan, Critical → NO-GO | [[mstack-release-check]] |
 | Skip criteria (≤2 files, <50 lines, no sensitive areas) | [[mstack-release-check]] and [[mstack-start]] (default-off rule for the fan-out step) |
 | Infra / docs merge checks | [[mstack-release-check]] with [[mstack-ref-definition-of-done]]; IaC and Azure DevOps → [[Gaps]] |
 
-InCorp_SG flag: anything that deploys, touches production credentials, API keys or live firewall/network rules stays a human-reviewed pause in [[mstack-release-check]] even after GO.
+Org flag: anything that deploys, touches production credentials, API keys or live firewall/network rules stays a human-reviewed pause in [[mstack-release-check]] even after GO.
 
 **Initiator role:** "ship gate" is the last checkbox of [[mstack-flow-feature]]. The initiator pre-computes the skip rule from the diff and shows it, e.g. "fan-out: off (2 files, 31 lines, no sensitive paths)", so the user sees why a step is unticked.
 

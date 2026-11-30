@@ -60,7 +60,7 @@ User-only. Description: "no interview, just synthesis of what you've already dis
 | Kept from to-spec | Grafted from others |
 |---|---|
 | No-interview synthesis step | Osmani assumptions block |
-| Test-seam sketch + one confirmation | Osmani **Always / Ask first / Never** boundaries; seed "Ask first" with InCorp_SG items: production credentials, API keys, live firewall/network rules, PDPA data (retention, cross-border transfer, third-party sharing) |
+| Test-seam sketch + one confirmation | Osmani **Always / Ask first / Never** boundaries; seed "Ask first" with org-policy items: production credentials, API keys, live firewall/network rules, PDPA data (retention, cross-border transfer, third-party sharing) |
 | Problem / Solution / Implementation / Testing Decisions / Out of Scope | Osmani "Out of Scope (Deferred)", delta specs for post-ship changes, success-criteria reframing ("faster" → a measurable target) |
 | No-paths rule + prototype-snippet exception | Spec-level acceptance criteria |
 | | Replace "LONG" user-story list with concise stories |

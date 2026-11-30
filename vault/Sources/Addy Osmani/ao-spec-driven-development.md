@@ -56,7 +56,7 @@ Model-invoked. The description covers: a new project, feature or significant cha
 **Decision:** graft onto Matt's `to-spec` base (`00-SYNTHESIS.md` §5 row 2).
 
 What goes where:
-- **Assumptions block, Always / Ask first / Never boundaries, Out of Scope (Deferred), delta specs with Status, success-criteria reframing, version label** → [[mstack-requirements]]. Seed "Ask first" with the InCorp_SG list: production credentials, API keys, live firewall/network rules, PDPA personal-data handling (retention, cross-border transfer, third-party sharing).
+- **Assumptions block, Always / Ask first / Never boundaries, Out of Scope (Deferred), delta specs with Status, success-criteria reframing, version label** → [[mstack-requirements]]. Seed "Ask first" with the org stop list: production credentials, API keys, live firewall/network rules, PDPA personal-data handling (retention, cross-border transfer, third-party sharing).
 - **Capability map (Phase 0)** → [[mstack-requirements]] scope-check step, and the opening of [[mstack-flow-multi-phase-plan]] when the initiator classifies a task as multi-capability.
 - **Phases 2-3 (plan, tasks)** → [[mstack-task-list]] only; not repeated in the spec skill.
 - **Rejected:** Commands, Project Structure and Code Style sections (they belong in CLAUDE.md, set up by [[mstack-setup]]); per-phase human gates for every change (the initiator's one confirmation covers the pipeline; spec approval stays a gate).

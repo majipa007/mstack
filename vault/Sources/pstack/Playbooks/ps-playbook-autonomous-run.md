@@ -47,7 +47,7 @@ Read by path when `/poteto-mode` matches the task to "Autonomous run" in its pla
 | Strengths | Weaknesses |
 |---|---|
 | Predicate-first makes "done" falsifiable | Wake mechanism is Cursor `/loop`; Claude Code equivalent is the `loop` skill or background tasks |
-| Revert-what-didn't-help keeps the branch clean | "Do not ask" conflicts with InCorp_SG human-review items unless the stop list is explicit |
+| Revert-what-didn't-help keeps the branch clean | "Do not ask" conflicts with org human-review items unless the stop list is explicit |
 | Side-fixes in separate PRs | Cost is unbounded without a budget line |
 
 ## Convergence
@@ -56,7 +56,7 @@ Read by path when `/poteto-mode` matches the task to "Autonomous run" in its pla
 
 - Predicate-first, smallest-change, revert, never-relax → [[mstack-flow-autonomous-run]]; "never relax the predicate" also in [[mstack-quality-bar]].
 - Graft Osmani `/build auto` contract: hedged answers are not approval, never `git add -A`, stop at anything `git revert` cannot undo (via [[mstack-build]]).
-- Pause list widened for InCorp_SG in [[mstack-always-on]]: production credentials, API keys, live firewall/network rules and PDPA items always stop the run for human review.
+- Pause list widened for org policy in [[mstack-always-on]]: production credentials, API keys, live firewall/network rules and PDPA items always stop the run for human review.
 - Decision trail → per-iteration row in a ledger file in the repo, next to the plan file.
 - Wake mechanism rewritten for Claude Code (`/loop`, background tasks); Cursor specifics dropped.
 
@@ -65,7 +65,7 @@ Read by path when `/poteto-mode` matches the task to "Autonomous run" in its pla
 Initiator route: **autonomous / overnight run**. Cues: "keep going until", "going to bed", "don't stop", a target to hit unattended. The initiator must show the stop list in the checkbox prompt so the user confirms what will still pause.
 
 - [x] Restate goal and write the exit predicate (checkable, not a duration) → [[mstack-always-on]]
-- [x] Confirm the pause list (irreversible + InCorp_SG items) → [[mstack-always-on]]
+- [x] Confirm the pause list (irreversible + org-policy items) → [[mstack-always-on]]
 - [x] Fresh worktree off trunk → [[mstack-build]]
 - [ ] Spec at a known path, `Source spec:` stamp → [[mstack-requirements]]
 - [x] Pick wake mechanism (event watcher or heartbeat) → [[mstack-flow-autonomous-run]]

@@ -53,7 +53,7 @@ Never from its description (`disable-model-invocation: true`). Architecture grou
 What goes where:
 - **Whole rule + "runs twice / crashed anywhere" test** → [[mstack-ref-idempotency]], combined with Osmani's idempotency material from API design. This leaf supplies the operational recipe (read-compare-apply, stale leftovers, temp + rename).
 - **Pointer** from [[mstack-setup]] (it writes the L0 block "in place", so it must be safe to rerun) and from [[mstack-flow-autonomous-run]].
-- InCorp_SG note: for IaC and pipeline steps (gap G2 in [[Gaps]]) the same test applies to Bicep/Terraform deploy scripts; live network changes still need human review.
+- Org note: for IaC and pipeline steps (gap G2 in [[Gaps]]) the same test applies to Bicep/Terraform deploy scripts; live network changes still need human review.
 
 ## Related
 

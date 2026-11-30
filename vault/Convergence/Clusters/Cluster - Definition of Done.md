@@ -58,7 +58,7 @@ Quotes:
 | Maintenance pass when the app drifts | [[ps-maintain-verification-skill]] | [[mstack-setup]] (re-run offer) |
 | Formal verification offer for races/invariants | [[ps-create-formal-verification-skill]] | [[mstack-setup]] optional offer (NICE) |
 | Zero-diff image gate; "No baseline, no parity claim" | [[ps-playbook-visual-parity]] | [[mstack-flow-visual-parity]] |
-| InCorp_SG additions to the DoD: no secrets or customer PII in logs/output; PDPA items reviewed | InCorp_SG policy | [[mstack-ref-definition-of-done]] |
+| Org additions to the DoD: no secrets or customer PII in logs/output; PDPA items reviewed | org policy | [[mstack-ref-definition-of-done]] |
 
 ## Rejected
 

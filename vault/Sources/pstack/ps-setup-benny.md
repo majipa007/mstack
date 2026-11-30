@@ -57,7 +57,7 @@ Copies the benny pack into a target repository, enables pstack at project scope,
 
 - "Verify the install from a fresh agent, not the current session" is a candidate check for [[mstack-setup]] (not yet recorded in that note; idea only, no graft).
 - Ops automation (issue intake, production incidents) is the open authoring gap G1 in [[Gaps]].
-- InCorp_SG flag: any reuse that wires Slack tokens, tracker API keys or automation credentials needs human review before execution; Slack reports may carry customer PII, so PDPA retention and third-party sharing need compliance review.
+- Org flag: any reuse that wires Slack tokens, tracker API keys or automation credentials needs human review before execution; Slack reports may carry customer PII, so PDPA retention and third-party sharing need compliance review.
 
 ## Related
 

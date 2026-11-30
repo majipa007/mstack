@@ -55,7 +55,7 @@ Read by path when `/poteto-mode` matches the task to "Runtime forensics" in its 
 
 - Whole recipe becomes `diagnose/references/runtime-forensics.md`, reached when the bug is live and stateful.
 - "Prove the mechanism before believing it" reinforces Matt's loop-first gate.
-- InCorp_SG: live injection on production processes is a human-review item ([[mstack-always-on]] pause list).
+- Org policy: live injection on production processes is a human-review item ([[mstack-always-on]] pause list).
 
 ## As an mstack flow
 

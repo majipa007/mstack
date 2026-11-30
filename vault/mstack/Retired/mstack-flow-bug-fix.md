@@ -63,7 +63,7 @@ Pasted error or stack trace; "X is broken / throws / returns the wrong value"; "
 - [x] 12. Verify on the same surface: the step-3 command is now green → [[mstack-principle-prove-it-works]] · **gate:** failing-then-passing output shown
 - [x] 13. Review the diff → [[mstack-review]] · **gate:** findings fixed
 - [ ] 14. Contested fix → [[mstack-stress-test]] · **gate:** findings proved by runs
-- [x] 15. **(locked, conditional)** InCorp_SG gate for credentials, keys, live network rules or personal data → [[mstack-ref-security]] · **gate:** human review recorded
+- [x] 15. **(locked, conditional)** Org-policy gate for credentials, keys, live network rules or personal data → [[mstack-ref-security]] · **gate:** human review recorded
 - [x] 16. Definition of Done → [[mstack-ref-definition-of-done]] · **gate:** ticked
 - [x] 17. Commit and PR, failing-then-passing output under Verification → [[mstack-commit]] · **gate:** PR opened; step ticked in the plan file
 - [ ] 18. The cheap always-on signal that would have shown this at first look (log line, metric, assertion) → [[mstack-principle-fix-root-causes]] · **gate:** proposed or added

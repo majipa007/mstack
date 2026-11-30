@@ -52,7 +52,7 @@ Only when the user types `/build` or `/build auto` (`disable-model-invocation: t
 ## Strengths / Weaknesses
 
 - **Strengths:** the cleanest "autonomy with guardrails" contract in the three packs. Every guard is checkable (path list, porcelain check, stamp match, approval wording, stop list). Resumable by design.
-- **Weaknesses:** the per-task loop keeps refactor out but still hard-codes "run the build" for every stack. No review step anywhere in the command, between tasks or at the end; review is left to a separate `/review` run. No delegation or review separation (pstack's [[ps-playbook-feature]] makes delegation mandatory). No InCorp_SG-specific stops (production credentials, API keys, live firewall rules, PDPA data).
+- **Weaknesses:** the per-task loop keeps refactor out but still hard-codes "run the build" for every stack. No review step anywhere in the command, between tasks or at the end; review is left to a separate `/review` run. No delegation or review separation (pstack's [[ps-playbook-feature]] makes delegation mandatory). No org-specific stops (production credentials, API keys, live firewall rules, PDPA data).
 
 ## Convergence
 
@@ -64,7 +64,7 @@ Only when the user types `/build` or `/build auto` (`disable-model-invocation: t
 | Spec at a known path, `Source spec:` stamp, mismatch → stop | [[mstack-build]] whole-spec mode and [[mstack-flow-autonomous-run]] |
 | Clean-baseline porcelain check | [[mstack-flow-autonomous-run]] |
 | One commit per task, never `git add -A` | [[mstack-build]], [[mstack-commit]] |
-| Stop list (irreversible, ambiguous, cannot pass) widened with the InCorp_SG list | [[mstack-always-on]] pause rule, [[mstack-ref-worker]] |
+| Stop list (irreversible, ambiguous, cannot pass) widened with the org stop list | [[mstack-always-on]] pause rule, [[mstack-ref-worker]] |
 | Hedged ≠ approved | [[mstack-start]]: a checkbox pipeline is confirmed only by an explicit yes or an edited list, never by "looks fine I guess" |
 
 **Initiator role:** this is the strongest model for the user's "checkbox confirmation" idea. The initiator presents the whole step list once (like step 4), the user ticks or unticks steps, and that single confirmation authorises the run. Re-confirmation is required only at steps on the stop list.

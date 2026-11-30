@@ -83,7 +83,7 @@ Initiator role ([[mstack-start]]): a "perf" task type. Regression with a known-g
 
 1. Is a separate perf-issue flow needed, or do bug-fix (regression) and hillclimb (target) cover it?
 2. Where does the decision ledger live so retro can read it (out of tree, per pstack)?
-3. Include the web bundle (Q8)? Only if InCorp_SG work includes customer-facing web UIs.
+3. Include the web bundle (Q8)? Only if our work includes customer-facing web UIs.
 
 ## Related
 

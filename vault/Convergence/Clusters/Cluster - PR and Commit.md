@@ -60,7 +60,7 @@ Quotes:
 | `## Why` first; heading order; 40-line cap; link logs, don't paste | [[ps-playbook-opening-a-pr]] | [[mstack-commit]] PR template |
 | "Didn't touch" list under Scope | [[ao-git-workflow-and-versioning]] | [[mstack-commit]] |
 | Atomic commits; split a messy tree; stage only touched files, never `git add -A` | [[ao-git-workflow-and-versioning]] | [[mstack-commit]] commit half |
-| Filename-only staged secret scan (prints names, not values) | [[ao-git-workflow-and-versioning]] | [[mstack-commit]]; extend pattern for InCorp_SG (connection strings, SAS tokens) and customer PII |
+| Filename-only staged secret scan (prints names, not values) | [[ao-git-workflow-and-versioning]] | [[mstack-commit]]; extend pattern for org policy (connection strings, SAS tokens) and customer PII |
 | Description clause "even when the diff is pasted inline and the message seems easy" | [[ao-git-workflow-and-versioning]] | [[mstack-commit]] description |
 | Doc citations go in the commit/PR, not code comments | [[Cluster - Research]] resolution | [[mstack-commit]] |
 | Failing-repro commit before fix commit | [[ps-playbook-bug-fix]] | [[mstack-commit]] + [[mstack-flow-bug-fix]] |
@@ -70,9 +70,9 @@ Quotes:
 ## Rejected
 
 - Hard-coding "never as a draft": user preference (synthesis Q15).
-- Osmani's changelog/semver depth in the default skill: keep as a reference section; most InCorp_SG repos are not versioned libraries.
+- Osmani's changelog/semver depth in the default skill: keep as a reference section; most target repos are not versioned libraries.
 - [[mp-setup-pre-commit]]: JS-only Husky setup. [[Dropped]].
-- [[mp-git-guardrails-claude-code]] as a default: it is a hook and edits harness settings. Optional, offered by [[mstack-setup]] only after **human review** (InCorp_SG).
+- [[mp-git-guardrails-claude-code]] as a default: it is a hook and edits harness settings. Optional, offered by [[mstack-setup]] only after **human review** (org policy).
 - Built-in `ship` overlap: mstack names its release command `mstack-release-check`, never bare `ship`.
 
 ## Converges into

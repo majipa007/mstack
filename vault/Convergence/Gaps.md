@@ -11,7 +11,7 @@ updated: 26/11/2026
 
 Source: `research/00-SYNTHESIS.md` §6, narrowed by the verification notes in `analysis/01-lifecycle-coverage.md` §5. New authoring in the synthesis draft (§8.6): G1, G2, G5, G6. Priority order is [[Open Questions]] Q13.
 
-| # | Gap | Proposed home | InCorp_SG flag |
+| # | Gap | Proposed home | Org flag |
 |---|---|---|---|
 | G1 | Production incident response | New flow (incident) | - |
 | G2 | IaC and Azure DevOps | New reference + path-scoped rule | Live network rules: human review |
@@ -35,7 +35,7 @@ Source: `research/00-SYNTHESIS.md` §6, narrowed by the verification notes in `a
 ## G2: IaC and cloud provisioning (Bicep, Terraform, Azure DevOps Pipelines)
 
 - **What exists:** a grep finds 0 IaC content in Osmani or pstack skills. [[ao-ci-cd-and-automation]] is GitHub Actions only. [[mp-wizard]] covers human click-paths, not IaC.
-- **Why it matters:** InCorp_SG defaults to Azure and Entra ID and prefers Bicep or Terraform over portal steps.
+- **Why it matters:** The org defaults to Azure and Entra ID and prefers Bicep or Terraform over portal steps.
 - **Proposed home:** a new reference (Bicep/Terraform review, `what-if` / `plan` before apply, managed identity, least privilege) loaded by a path-scoped rule (`paths: ["**/*.bicep", "**/*.tf"]`), plus an Azure DevOps Pipelines section next to the folded CI material in [[mstack-release-check]]. Reviews go through [[mstack-review]].
 - **Flag:** any change to live firewall or network rules, or anything touching production credentials, needs human review before execution.
 
@@ -55,11 +55,11 @@ Source: `research/00-SYNTHESIS.md` §6, narrowed by the verification notes in `a
 ## G5: PDPA gate
 
 - **What exists:** [[ao-security-and-hardening]] has a privacy section (minimisation, retention, consent-gated sharing, data-processing agreements). It names only GDPR and CCPA, has no cross-border transfer review, and is a section, not a gate.
-- **Why it matters:** InCorp_SG requires compliance review for personal-data retention, cross-border transfer and third-party sharing.
+- **Why it matters:** org policy requires compliance review for personal-data retention, cross-border transfer and third-party sharing.
 - **Proposed home:** four touch points:
   1. the L0 pause line in [[mstack-always-on]];
   2. an "Ask first" boundary seeded in [[mstack-requirements]];
-  3. an InCorp_SG overlay in [[mstack-ref-security]];
+  3. an Org overlay in [[mstack-ref-security]];
   4. a gate step in [[mstack-release-check]].
 - **Flag:** this is compliance work. The gate flags for review; it never approves.
 

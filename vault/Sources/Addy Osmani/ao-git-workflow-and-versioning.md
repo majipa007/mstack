@@ -62,7 +62,7 @@ Model-invoked. Description opens "Use when making any code change" (When to Use:
 
 What goes where:
 - **Atomic commits, why-messages, separate concerns, size targets, split-a-messy-tree** → [[mstack-commit]] (L1). Its description reuses the "even when the diff is pasted inline" clause with a stays-quiet eval on "what broke".
-- **Filename-only secret scan** → [[mstack-commit]] pre-commit step (extend the pattern for InCorp_SG: connection strings, Key Vault refs; never print values). Any hit touching production credentials or API keys is **flagged for human review**.
+- **Filename-only secret scan** → [[mstack-commit]] pre-commit step (extend the pattern for org policy: connection strings, Key Vault refs; never print values). Any hit touching production credentials or API keys is **flagged for human review**.
 - **Change summary (CHANGES MADE / DIDN'T TOUCH / POTENTIAL CONCERNS)** → end-of-slice reply of [[mstack-build]] and the PR body section in [[mstack-commit]].
 - **Changelog entry with the change** → [[mstack-commit]] (one home; not duplicated in docs).
 - **SemVer, assume-breaking, tag as source of truth** → [[mstack-release-check]].

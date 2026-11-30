@@ -217,7 +217,7 @@ Overview: [[_Addy Osmani]]
 | [[ao-observability-and-instrumentation]] | osmani | shipping-ops | nice | reference | [[mstack-release-check]] | Anchor for G6 |
 | [[ao-performance-optimization]] | osmani | testing-verification | nice | graft | [[mstack-kpi]] | Keep/revert ledger, 'Neutral is a revert' |
 | [[ao-planning-and-task-breakdown]] | osmani | spec-planning | nice | graft | [[mstack-task-list]] | Never overwrite plan, 'and'-in-title split, risk-first |
-| [[ao-security-and-hardening]] | osmani | review | must | adopt | [[mstack-ref-security]] | Plus InCorp_SG overlay |
+| [[ao-security-and-hardening]] | osmani | review | must | adopt | [[mstack-ref-security]] | Plus Org overlay |
 | [[ao-shipping-and-launch]] | osmani | shipping-ops | nice | graft | [[mstack-release-check]] | Rollback thresholds, staged rollout |
 | [[ao-source-driven-development]] | osmani | implementation | must | adopt | [[mstack-check-docs]] | Base (see note 1) |
 | [[ao-spec-driven-development]] | osmani | spec-planning | nice | graft | [[mstack-requirements]] | Assumptions, Always/Ask first/Never, delta specs |
@@ -329,7 +329,7 @@ These files are not SKILL.md, playbook, agent, command or reference files, so th
 
 | Source file | Pack | Decision | Target |
 |---|---|---|---|
-| `skills/poteto-mode/worker.md` | pstack | adopt (rewrite stop list for InCorp_SG) | [[mstack-ref-worker]] |
+| `skills/poteto-mode/worker.md` | pstack | adopt (rewrite stop list for org policy) | [[mstack-ref-worker]] |
 | `skills/poteto-mode/references/bugbot-triage.md` | pstack | graft (fix / dismiss / ask shape) | [[mstack-review]] |
 | `skills/poteto-help/references/prompting.md`, `recipes.md` | pstack | graft (done check that can pass or fail) | [[mstack-start]], [[mstack-improve-prompt]] |
 | `docs/guide/10-recipes-and-pitfalls.md` (steering handles) | pstack | graft | [[mstack-always-on]] |

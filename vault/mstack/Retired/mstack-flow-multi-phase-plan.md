@@ -46,7 +46,7 @@ Legend: `- [x]` default-on · `- [ ]` optional · **(locked)** cannot be unticke
 - [ ] 9. Wide refactor or API replacement: expand/contract phases; migrate callers then delete; fenced breakage only inside a phase → [[mstack-principle-subtract-first]], [[mstack-principle-sequence-verifiable-units]] · **gate:** each phase lands green
 - [ ] 10. Risk-first ordering and the "and"-in-title split test → [[mstack-task-list]] · **gate:** no ticket title contains two changes
 - [x] 11. One local markdown ticket file per PR (`.scratch/<feature>/issues/NN-slug.md`), parent plan and "Blocked by" edges in each file → [[mstack-task-list]] · **gate:** one ticket file per PR
-- [x] 12. Mark the review-gated PRs (interaction changes, InCorp_SG items) → [[mstack-ref-security]] · **gate:** list in the plan header
+- [x] 12. Mark the review-gated PRs (interaction changes, org-policy items) → [[mstack-ref-security]] · **gate:** list in the plan header
 
 **Hand back**
 - [x] 13. **(locked)** Hand back the plan path and stop. Execution starts only on the user's explicit go; hedged is not approved → [[mstack-build]] · **gate:** no code written

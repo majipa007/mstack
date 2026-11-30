@@ -19,7 +19,7 @@ updated: 26/11/2026
 
 > **You own the design. Plan, review, verify.** Add new behaviour, from a one-line ask to a feature release, with the planning depth scaled to the size.
 
-Legend: `- [x]` default-on · `- [ ]` optional · **(locked)** the user cannot untick it (safety or InCorp_SG gate). Each step reads: what → skill · **gate:** exit condition. The [[mstack-start]] copies this list, applies the variant, and asks the user to tick or untick before work starts.
+Legend: `- [x]` default-on · `- [ ]` optional · **(locked)** the user cannot untick it (safety or org-policy gate). Each step reads: what → skill · **gate:** exit condition. The [[mstack-start]] copies this list, applies the variant, and asks the user to tick or untick before work starts.
 
 ## When the initiator picks it
 
@@ -65,7 +65,7 @@ Legend: `- [x]` default-on · `- [ ]` optional · **(locked)** the user cannot u
 - [ ] 15. Contested design: adversarial review with run-proof → [[mstack-stress-test]] · **gate:** every kept finding reproduced by a run
 - [ ] 16. Risky change: evidence ladder → [[mstack-impact-check]] · **gate:** "the one fact it's safe because of" named
 - [ ] 17. Cleanup pass → built-in `/simplify` ([[Delegated to Built-ins]]) · **gate:** behaviour unchanged, tests green
-- [x] 18. **(locked, conditional)** InCorp_SG gate: change touches production credentials, API keys, live firewall/network rules or personal data → [[mstack-ref-security]] · **gate:** human review recorded; PDPA items flagged for compliance
+- [x] 18. **(locked, conditional)** Org-policy gate: change touches production credentials, API keys, live firewall/network rules or personal data → [[mstack-ref-security]] · **gate:** human review recorded; PDPA items flagged for compliance
 
 **Ship and learn**
 - [x] 19. Definition of Done → [[mstack-ref-definition-of-done]] · **gate:** checklist ticked

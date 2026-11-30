@@ -60,7 +60,7 @@ Model-invoked from its description: an ask missing who / why / success / binding
 What goes where:
 - **`GUESS:` on every question, fake-yes list, "if you didn't have to justify this" probe, HYPOTHESIS + CONFIDENCE with reason, "predict the next three reactions" stop test** → [[mstack-deep-dive]], applied per frontier round (batched), not per single question.
 - **Restate block with mandatory Out-of-scope line** → [[mstack-deep-dive]] exit step; the short form ("restate the goal and the smallest change") is already an [[mstack-always-on]] rule.
-- **Explicit-yes rule and fake-yes list** → [[mstack-start]]: when the initiator shows its checkbox pipeline, "sounds good / whatever you think" is not confirmation of an irreversible or InCorp_SG-gated step; re-ask with two concrete options.
+- **Explicit-yes rule and fake-yes list** → [[mstack-start]]: when the initiator shows its checkbox pipeline, "sounds good / whatever you think" is not confirmation of an irreversible or org policy-gated step; re-ask with two concrete options.
 - **Terminal-turn stop** → [[mstack-start]] and [[mstack-deep-dive]]: deliver the plan or intent, then hand back without starting downstream work.
 - **Dropped:** one-question-per-turn pacing, the separate `docs/intent/` artefact (one intent artefact feeds [[mstack-requirements]]).
 

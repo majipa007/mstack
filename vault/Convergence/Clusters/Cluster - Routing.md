@@ -69,7 +69,7 @@ Quotes:
 
 1. **Classify.** Task type + sub-type + confidence, e.g. `bug-fix / flaky, ~70%`. Below ~70%, ask one multiple-choice question instead of guessing (poteto-help's single-question rule).
 2. **Instantiate.** Load the flow template for that type; apply sub-type variants; pre-tick defaults.
-3. **Confirm with checkboxes.** Show the steps; the user unticks, adds, or reorders. Locked rows cannot be removed: InCorp_SG pauses (production credentials, API keys, live firewall/network rules, PDPA retention / cross-border / third-party sharing) and the Definition of Done row.
+3. **Confirm with checkboxes.** Show the steps; the user unticks, adds, or reorders. Locked rows cannot be removed: Org-policy pauses (production credentials, API keys, live firewall/network rules, PDPA retention / cross-border / third-party sharing) and the Definition of Done row.
 4. **Persist.** Write the confirmed checklist to a markdown plan file (draft `.mstack/plan.md`; location open) and mirror it into Claude Code's built-in session task list while running; tick each step in the plan file as it finishes. The plan file plus git state is the resume artefact for [[mstack-handoff]].
 5. **Run.** Step by step; L1 skills fire natively, L2 steps are read by path. At each phase boundary, show the boundary row.
 6. **Close.** [[mstack-ref-definition-of-done]], [[mstack-commit]], then offer [[mstack-lessons]]. Retro findings about the flow itself become edits to the template.
@@ -116,7 +116,7 @@ Feature paths: small (1-2 files) → restate → tdd → review-diff → commit-
 | Answer-and-hand-back help mode; one multiple-choice question when unclear | [[ps-poteto-help]] | [[mstack-start]] help mode |
 | Phase flowchart; minimum pipeline per task | [[ao-using-agent-skills]] | [[mstack-start]] classifier |
 | Core behaviours (assumptions, push back, scope discipline, verify) | [[ao-using-agent-skills]] | [[mstack-always-on]] |
-| Non-negotiables, autonomy list ("Always pause for irreversible writes"), "No is an acceptable answer" | [[ps-poteto-mode]] | [[mstack-always-on]] (widened for InCorp_SG) |
+| Non-negotiables, autonomy list ("Always pause for irreversible writes"), "No is an acceptable answer" | [[ps-poteto-mode]] | [[mstack-always-on]] (widened for org policy) |
 | Name the principle that changed a decision | [[ps-poteto-mode]] line 15 | [[mstack-always-on]] |
 | Write tracker / glossary / verify config into the repo | [[mp-setup-matt-pocock-skills]] + [[ps-setup-pstack]] | [[mstack-setup]] |
 | Subagent kickoff "Read worker.md first" | [[ps-poteto-mode]] line 20 | [[mstack-ref-worker]] + [[mstack-always-on]] |
@@ -124,7 +124,7 @@ Feature paths: small (1-2 files) → restate → tdd → review-diff → commit-
 ## Rejected
 
 - Osmani's SessionStart router hook: two routers; ~2,500 tokens every session; edits harness config (human review).
-- A second router alongside the initiator (e.g. keeping `ask-matt` installed): uninstall `mattpocock-skills` 1.3.1 when mstack goes in (**human review**, InCorp_SG).
+- A second router alongside the initiator (e.g. keeping `ask-matt` installed): uninstall `mattpocock-skills` 1.3.1 when mstack goes in (**human review**).
 - pstack per-role model slugs and multi-vendor panels ([[ps-setup-pstack]]): Cursor-specific; cross-vendor judging is third-party sharing (**PDPA review**).
 - [[ps-agent-poteto-agent]]: Cursor persona. [[Dropped]]; [[mstack-ref-worker]] carries the rules.
 - Osmani's "When in doubt, start with a spec" as a blanket rule: the initiator sizes the task first.

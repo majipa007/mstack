@@ -64,7 +64,7 @@ What goes where:
 - Contributor model, class threshold (two occurrences), enforcement ladder, ratchet, proof on a real past mistake, exception format, rule → enforcer table → [[mstack-lessons]] stage 2 (enforce and prove).
 - Ladder ordering and "docs last" → [[mstack-principle-encode-lessons-in-structure]].
 - AO's five bar-lowering moves (from constraint-driven-development) join the same stage as known mistake classes.
-- InCorp_SG: adding hooks or editing `~/.claude/settings.json` from a retro needs human review. CI changes that touch production credentials or pipelines are flagged for review before execution.
+- Org policy: adding hooks or editing `~/.claude/settings.json` from a retro needs human review. CI changes that touch production credentials or pipelines are flagged for review before execution.
 - Initiator: the retro step at the end of a flow can expand to "enforce" when stage 1 found a repeat.
 
 ## Related

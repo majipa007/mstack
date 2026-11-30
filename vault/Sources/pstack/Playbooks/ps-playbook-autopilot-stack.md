@@ -48,7 +48,7 @@ Read by path from `/poteto-mode` when the operator wants an autopilot run withou
 
 **Decision: DROP as written ([[Dropped]]).** Salvaged ideas:
 
-- Stop at verified, hand to the user → default behaviour of [[mstack-release-check]] (merge is always user-confirmed under InCorp_SG).
+- Stop at verified, hand to the user → default behaviour of [[mstack-release-check]] (merge is always user-confirmed under org policy).
 - Patch-id verdict reuse on restack → [[mstack-release-check]].
 - "Every loop tick re-reads the rule file" → [[mstack-flow-autonomous-run]] (re-read the flow file each wake).
 

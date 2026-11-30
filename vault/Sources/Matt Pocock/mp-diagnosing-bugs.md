@@ -61,7 +61,7 @@ Model-invoked. Description: "Use when the user says "diagnose"/"debug this", or 
 
 What goes where:
 - **Whole six-phase body, loop list, four-box completion criterion, falsifiable hypotheses, tagged logs, cleanup checklist** → [[mstack-root-cause-analysis]] (L1, model-invoked; description adds the "even when the error is pasted inline" clause).
-- **Redaction preamble** → L0 line in [[mstack-always-on]] (secrets plus InCorp_SG customer PII placeholders such as [Customer Name], [NRIC]).
+- **Redaction preamble** → L0 line in [[mstack-always-on]] (secrets plus customer PII placeholders such as [Customer Name], [NRIC]).
 - **Root-cause stance** → [[mstack-principle-fix-root-causes]]; grafted pstack rule "two failed fixes on one premise → test the premise" via [[mstack-principle-attack-the-premise]].
 - **Phases as a pipeline** (loop → repro → hypothesise → instrument → failing test → fix → cleanup → commit with hypothesis) → [[mstack-flow-bug-fix]]; failing-repro-commit-first from pstack.
 - **Perf branch** hands off to [[mstack-kpi]] when there is a number to explain.

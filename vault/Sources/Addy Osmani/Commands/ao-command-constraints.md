@@ -48,7 +48,7 @@ Sub-commands: `check` (run and report), `guard` (lowered thresholds, skipped or 
 ## Strengths / Weaknesses
 
 - **Strengths:** the only systematic defence against reward hacking (agents taking "the cheapest road to green"). Defaults make "I don't know" still produce a working config. `guard` is mechanical and diff-scoped.
-- **Weaknesses:** tool list is JS/web-leaning (`package.json` scripts); no Bicep/Terraform or Azure DevOps checks ([[Gaps]] G2). Installing tools and editing CLAUDE.md changes the target repo; under InCorp_SG policy, any constraint touching secrets scanning or CI secrets needs human review.
+- **Weaknesses:** tool list is JS/web-leaning (`package.json` scripts); no Bicep/Terraform or Azure DevOps checks ([[Gaps]] G2). Installing tools and editing CLAUDE.md changes the target repo; under org policy, any constraint touching secrets scanning or CI secrets needs human review.
 
 ## Convergence
 
@@ -60,7 +60,7 @@ Sub-commands: `check` (run and report), `guard` (lowered thresholds, skipped or 
 | `guard` (five bar-lowering moves) | [[mstack-quality-bar]] and the Standards axis of [[mstack-review]], run even when no `CONSTRAINTS.md` exists |
 | `ratchet` | [[mstack-quality-bar]]; principle in [[mstack-principle-encode-lessons-in-structure]] |
 | "Number without a tool is an aspiration" | [[mstack-ref-definition-of-done]] |
-| Package.json script names | Adapt per stack (underscore naming for InCorp_SG scripts) |
+| Package.json script names | Adapt per stack (underscore naming for org scripts) |
 
 **Initiator role:** a one-off setup step offered by [[mstack-setup]]. In [[mstack-flow-feature]] and [[mstack-flow-bug-fix]], "constraints guard" is a checkbox before review, default on when `CONSTRAINTS.md` exists.
 

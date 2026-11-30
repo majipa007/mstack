@@ -61,7 +61,7 @@ What goes where:
 - **"Mechanical → check, judgement → doc"** → [[mstack-principle-encode-lessons-in-structure]].
 - **Review owns standards** → informs the Standards axis of [[mstack-review]].
 - **CLAUDE.md pointers-only rule** → authoring rule in [[mstack-write-for-ai]] and how [[mstack-setup]] writes the L0 block.
-- **Add:** apply or file each accepted item as a local markdown issue. Transcript reading stays workspace-scoped with PII redacted; **flag for PDPA compliance review** before any transcript content leaves the machine. Edits to `~/.claude/` config or hooks need human review (InCorp_SG).
+- **Add:** apply or file each accepted item as a local markdown issue. Transcript reading stays workspace-scoped with PII redacted; **flag for PDPA compliance review** before any transcript content leaves the machine. Edits to `~/.claude/` config or hooks need human review (org policy).
 
 Pipeline role ([[mstack-start]]): offered as an optional last checkbox on every flow ("retro before clearing"), default-checked only when the session hit a correction or a failed fix.
 

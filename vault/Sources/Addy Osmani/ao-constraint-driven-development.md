@@ -62,7 +62,7 @@ What goes where:
 - **Detect → four questions with defaults → `CONSTRAINTS.md` → install and prove gates → ratchet** → [[mstack-quality-bar]] (user-only `/constraints`, with `check` / `guard` / `ratchet`).
 - **Five bar-lowering moves** → [[mstack-review]] Standards axis (always checked on the diff) and [[mstack-lessons]] (recurring moves become lints).
 - **Guard before and during autonomous loops; "never relax the predicate"** → [[mstack-flow-autonomous-run]] and [[mstack-flow-hillclimb]].
-- **Floor-guard contract** (merge base, untracked files, exit 0/1/2, never print matched text) → [[mstack-quality-bar]] reference; matched-text redaction also satisfies the InCorp_SG secret/PII rule.
+- **Floor-guard contract** (merge base, untracked files, exit 0/1/2, never print matched text) → [[mstack-quality-bar]] reference; matched-text redaction also satisfies the org policy secret/PII rule.
 - **External > Project > Suite ranking** → [[mstack-ref-definition-of-done]] note on what counts as evidence.
 - **Gap:** non-JS stacks and Bicep/Terraform gates (e.g. `bicep lint`, `terraform validate`, `tflint`, `checkov`) have no defaults; logged in [[Gaps]] (G2, G9).
 

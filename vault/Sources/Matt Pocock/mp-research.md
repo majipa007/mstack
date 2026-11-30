@@ -64,7 +64,7 @@ Model-invoked: "Use when the user wants a topic researched, docs or API facts ga
 
 **Placement rule:** doc citations go in the PR or commit (via [[mstack-commit]]), not in code comments. pstack `how` / `why` stay as optional extras.
 
-**Compliance note (InCorp_SG):** research that sends repo code or customer data to an external service is third-party sharing under PDPA and needs compliance review; no customer PII in research files (use placeholders).
+**Compliance note (org policy):** research that sends repo code or customer data to an external service is third-party sharing under PDPA and needs compliance review; no customer PII in research files (use placeholders).
 
 **Pipeline role:** [[mstack-start]] offers "Research (background)" as an optional early checkbox when the task depends on an external API or framework version; [[mstack-decision-map]] uses it for research tickets.
 

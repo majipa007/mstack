@@ -49,7 +49,7 @@ Read by path from `/poteto-mode` when the operator grants an autopilot run over 
 |---|---|
 | Verification separation at fleet scale | Too dense to audit for a personal pack (synthesis §4.2 Drop) |
 | Countersign rule for anything that loosens a gate | Cursor cloud agents, Origin CLI, `/loop 1h`, `ketchup`, `cursor-team-kit` |
-| Side-effect audit instead of trusting status text | Autonomous merges and force-pushes conflict with InCorp_SG human review |
+| Side-effect audit instead of trusting status text | Autonomous merges and force-pushes conflict with org human-review policy |
 | | Very high token cost |
 
 ## Convergence

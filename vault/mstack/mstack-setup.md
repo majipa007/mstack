@@ -17,7 +17,7 @@ updated: 26/11/2026
 
 > One-time per-repo (and per-user) setup: write the L0 block and a pointer block in place, record the task target, glossary path and verify command, and offer to generate a `verify-<app>` skill.
 
-**Human review:** writing `~/.claude/CLAUDE.md`, `settings.json`, `.claude/rules/` or any hook changes harness config (InCorp_SG). Setup proposes each write and waits.
+**Human review:** writing `~/.claude/CLAUDE.md`, `settings.json`, `.claude/rules/` or any hook changes harness config (org policy). Setup proposes each write and waits.
 
 ## Purpose
 

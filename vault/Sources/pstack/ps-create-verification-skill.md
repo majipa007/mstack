@@ -55,7 +55,7 @@ A skill that writes another skill. It turns "prove it works on the real artefact
 
 **Decision: MUST. Becomes the "generate a verify skill" option of [[mstack-setup]] (L2).**
 
-- Into [[mstack-setup]]: the five-question repo interview, the six generated sections, the feature-map contract (four H2s), and the mandatory end-to-end proof run. Output path changes to `.claude/skills/verify-<app>/`. Helpers follow InCorp_SG underscore naming (`verify_launch.sh`, `verify_doctor.sh`).
+- Into [[mstack-setup]]: the five-question repo interview, the six generated sections, the feature-map contract (four H2s), and the mandatory end-to-end proof run. Output path changes to `.claude/skills/verify-<app>/`. Helpers follow org underscore naming (`verify_launch.sh`, `verify_doctor.sh`).
 - Into [[mstack-ref-definition-of-done]]: the proof standards (real user path, action plus resulting state, side effects verified, observe what a dry-run actually skips).
 - Into [[mstack-principle-prove-it-works]]: "a check never executed is a draft" and "never weaken the journey to make it pass".
 - Initiator: when a project has a `verify-*` skill, every flow ends with a pre-ticked "drive the changed feature with verify-<app>" step; when it has none, the initiator offers "/mstack-setup verify" once.

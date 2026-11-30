@@ -64,7 +64,7 @@ What goes where:
 - Idempotent whole-file write plus a `# mstack-version: N` marker line → [[mstack-setup]] (it writes the L0 block, tracker pointer, glossary path and verify command).
 - Steps 7-8 "offer once to generate a verification skill" → [[mstack-setup]] (offers a `verify-<app>` skill, per `00-SYNTHESIS.md` §8.4).
 - Model role table, budget ladder, Gemini/Fable migration rules → [[Dropped]].
-- Note for InCorp_SG: [[mstack-setup]] writes to `~/.claude/CLAUDE.md` or settings, which changes harness config. Human review required before it runs.
+- Note for org policy: [[mstack-setup]] writes to `~/.claude/CLAUDE.md` or settings, which changes harness config. Human review required before it runs.
 
 ## Related
 

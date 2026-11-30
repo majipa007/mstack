@@ -56,7 +56,7 @@ What goes where:
 - **Scope → map → author → verify-statically procedure and `template.sh` library** → support file used by [[mstack-release-check]] and [[mstack-setup]] when a step needs a human.
 - **"Pause only for irreversible actions" / `confirm` before irreversible** → consistent with the pause list in [[mstack-always-on]].
 - **Gaps:** PowerShell variant, Azure Key Vault / Entra app-registration helpers, Azure DevOps variable groups, and IaC (Bicep/Terraform) instead of click-paths → [[Gaps]] (G2).
-- **InCorp_SG flag:** any wizard stage touching production credentials, API keys, CI secrets or live firewall/network rules must be **routed for human review before execution**; production values belong in Key Vault, not `.env`.
+- **Org flag:** any wizard stage touching production credentials, API keys, CI secrets or live firewall/network rules must be **routed for human review before execution**; production values belong in Key Vault, not `.env`.
 
 Pipeline role ([[mstack-start]]): when a planned step is "human-only" (dashboard, secret, cutover), the initiator proposes "generate wizard for steps N-M" as an optional checkbox instead of leaving instructions in chat.
 

@@ -62,7 +62,7 @@ Quotes:
 
 - Separate `/reflect` and `/correct` commands (05's three-command lineup): see Best base.
 - Editing skills without approval: [[ps-reflect]]'s "wait for approval" stays.
-- Auto-writing hooks from retro output: any hook edits harness config and needs human review (InCorp_SG). Stage 2 proposes, the user applies.
+- Auto-writing hooks from retro output: any hook edits harness config and needs human review (org policy). Stage 2 proposes, the user applies.
 
 ## Converges into
 

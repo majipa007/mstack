@@ -58,7 +58,7 @@ Copies a bundled bash script (`scripts/block-dangerous-git.sh`, 25 lines) into `
 | "Prove the guard bites" verification (blocked case exits 2, allowed case exits 0) | [[mstack-setup]] and [[mstack-principle-prove-it-works]] |
 | Irreversible git actions as pause points | [[mstack-always-on]] pause list |
 
-**InCorp_SG: needs human review before execution.** Installing a hook or editing `~/.claude/settings.json` changes harness permissions. The [[mstack-start]] must never add this as a pre-ticked step.
+**Org policy: needs human review before execution.** Installing a hook or editing `~/.claude/settings.json` changes harness permissions. The [[mstack-start]] must never add this as a pre-ticked step.
 
 ## Related
 

@@ -109,7 +109,7 @@ Open design questions live in [[mstack-start]] and [[Gaps]].
 
 Why it exists: "The operator's rules live in skills that only load from a slash command, so they reach another agent no other way." (`skills/poteto-mode/SKILL.md:20`)
 
-**Convergence:** MUST. Becomes [[mstack-ref-worker]], reworded for Claude Code, with the InCorp_SG stop list added (production credentials, API keys, live firewall/network rules, PDPA retention / cross-border / third-party sharing) and the "never ask" rule limited to execution, not planning. The kickoff pointer is the last line of [[mstack-always-on]].
+**Convergence:** MUST. Becomes [[mstack-ref-worker]], reworded for Claude Code, with the org stop list added (production credentials, API keys, live firewall/network rules, PDPA retention / cross-border / third-party sharing) and the "never ask" rule limited to execution, not planning. The kickoff pointer is the last line of [[mstack-always-on]].
 
 ## Agents
 
@@ -138,7 +138,7 @@ Why it exists: "The operator's rules live in skills that only load from a slash 
 - Two Cursor Automations for Slack issue reports: **triage** (classify, dedupe in the tracker, post one verdict with a `[benny:*]` marker) and **reproduce** (wait for a trusted verdict, reproduce twice through the real UI, verify existing fixes, open at most one draft PR).
 - Dormant by design: "they do not appear as slash skills." (`automations/benny/README.md:5`). Setup starts from `FOR_AGENTS.md`.
 - Strong ideas: fail closed everywhere ("Prefer no ticket over a guessed or duplicate ticket"), coordinator-only side effects, compensating actions, marker protocol between automations, "The exact discriminating symptom must appear twice through real UI interaction."
-- **PDPA flag (InCorp_SG):** these automations read Slack reports and attachments that can contain customer personal data and copy them into a tracker. Any port needs compliance review for retention, cross-border transfer and third-party sharing before use.
+- **PDPA flag (org policy):** these automations read Slack reports and attachments that can contain customer personal data and copy them into a tracker. Any port needs compliance review for retention, cross-border transfer and third-party sharing before use.
 - **Convergence:** DROP as-is (Cursor + Slack only, work in progress, about 12 required config choices). Repro rigour ideas feed [[mstack-flow-bug-fix]] and [[mstack-root-cause-analysis]]; the ops-automation gap (incident response) is in [[Gaps]]. Per-skill notes: [[ps-setup-benny]], [[ps-triage-issue-reports]], [[ps-reproduce-and-fix-issues]].
 
 ## Guide (`docs/guide/`)

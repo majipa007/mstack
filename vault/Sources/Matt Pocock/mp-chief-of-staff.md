@@ -63,7 +63,7 @@ Turns the main session into a coordinator. Subagents do the work; the main conte
 | Sampled retros, failures first; "every change to your setup starts as an offer" | [[mstack-lessons]] |
 | Dated, commit-pinned, superseding claims | [[Gaps]] (G3 durable cross-session memory); candidate rule for [[mstack-catch-up]] notes |
 
-InCorp_SG: a wiki that stores transcripts or customer data is personal-data retention. Flag for PDPA review; use placeholders for customer PII.
+Org policy: a wiki that stores transcripts or customer data is personal-data retention. Flag for PDPA review; use placeholders for customer PII.
 
 ## Related
 

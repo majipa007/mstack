@@ -52,7 +52,7 @@ Quotes:
 | Element | Source | Lands in |
 |---|---|---|
 | Assumptions block at the top of the spec (stated, not a question round; grilling already ran) | [[ao-spec-driven-development]] | [[mstack-requirements]] template |
-| Three-tier Boundaries: Always / Ask first / Never. Seed "Ask first" with production credentials, API keys, live firewall/network rules, personal-data retention, cross-border transfer, third-party sharing (PDPA) | [[ao-spec-driven-development]] + InCorp_SG policy | [[mstack-requirements]] template |
+| Three-tier Boundaries: Always / Ask first / Never. Seed "Ask first" with production credentials, API keys, live firewall/network rules, personal-data retention, cross-border transfer, third-party sharing (PDPA) | [[ao-spec-driven-development]] + org policy | [[mstack-requirements]] template |
 | "Out of Scope (Deferred)" wording so ideas are parked, not lost | [[ao-spec-driven-development]] | [[mstack-requirements]] template |
 | Delta specs and version label for post-ship changes | [[ao-spec-driven-development]] | [[mstack-requirements]] "change a shipped spec" mode |
 | Reframe instructions as success criteria ("faster" becomes "LCP < 2.5s") | [[ao-spec-driven-development]] | [[mstack-requirements]] Success Criteria section |
@@ -69,7 +69,7 @@ Quotes:
 ## Converges into
 
 - [[mstack-requirements]] (L2, user-only): Matt base + Osmani grafts.
-- Boundary seeds also feed [[mstack-always-on]] (the InCorp_SG pause list) and [[mstack-ref-security]].
+- Boundary seeds also feed [[mstack-always-on]] (the org pause list) and [[mstack-ref-security]].
 - Gap: success criteria are never checked against production telemetry after ship. Logged in [[Gaps]] (G6).
 
 Initiator role ([[mstack-start]]): supplies the `- [ ] Write spec` step. Draft default: on for [[mstack-flow-feature]] when more than one or two files change; off for [[mstack-flow-bug-fix]]; the delta-spec mode is proposed when a spec for the area already exists.

@@ -54,7 +54,7 @@ Writes the handoff summary to the OS temp dir, then forks the work into a named 
 | Background launch command, mandatory `--name`, file-not-inline shell safety | [[mstack-handoff]] `--bg` branch |
 | "The summary becomes the agent's prompt" redaction rule | [[mstack-handoff]]; [[mstack-always-on]] redaction line |
 
-InCorp_SG: the seeded prompt must use placeholders for customer PII.
+Org policy: the seeded prompt must use placeholders for customer PII.
 
 ## Related
 

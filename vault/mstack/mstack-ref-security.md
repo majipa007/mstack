@@ -7,13 +7,13 @@ name: ref-security
 planned_path: references/security.md
 merged_from: ["[[ao-security-and-hardening]]", "[[ao-ref-security-checklist]]", "[[ao-agent-security-auditor]]"]
 cluster: "[[Cluster - Code Review]]"
-tags: [mstack, layer/L3, kind/reference, status/draft, incorp-sg]
+tags: [mstack, layer/L3, kind/reference, status/draft, org-policy]
 updated: 26/11/2026
 ---
 
 # reference: security
 
-> Osmani's security material (the best in any pack) plus an InCorp_SG overlay for Azure, Entra ID, Zero Trust and PDPA. Read by pointer, never model-invoked.
+> Osmani's security material (the best in any pack) plus an Org overlay for Azure, Entra ID, Zero Trust and PDPA. Read by pointer, never model-invoked.
 
 ## How it is reached
 
@@ -28,7 +28,7 @@ updated: 26/11/2026
 3. **Hardening controls:** injection and access control, auth and sessions, headers and CORS, input validation and uploads, SSRF, destructive operations on derived paths, rate limiting, secrets, supply chain (install-script gate), personal data, AI/LLM features (`:75-163`).
 4. Checklist and OWASP Top 10 (web and LLM) quick references in `references/security-checklist.md`.
 
-## InCorp_SG overlay (new)
+## Org overlay (new)
 
 | Area | Rule |
 |---|---|

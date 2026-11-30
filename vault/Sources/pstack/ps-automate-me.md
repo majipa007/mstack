@@ -60,7 +60,7 @@ Turns pstack's single-router pattern (`poteto-mode`) into something each user ow
 - Into [[mstack-start]]: the checkbox interaction. Claude Code's `AskUserQuestion` (multi-select) replaces Cursor `AskQuestion`: present the proposed steps pre-ticked, 4-6 options per question, one free-form "anything to add?" at the end, never 20 questions. Also "update, don't restart": an edited pipeline for a task type is saved and offered next time.
 - Into [[mstack-setup]]: an optional "learn my defaults" step that mines this workspace's history to pre-tick steps per task type (bug fix, feature, perf). Keep the ≥2-slice rule and "only non-default rules become sections".
 - Into [[mstack-lessons]]: repeated edits the user makes to proposed pipelines are retro input (promote to the flow default).
-- **PDPA / InCorp_SG flag:** transcript mining reads chat history that may hold customer personal data. Keep it opt-in, workspace-scoped, redact PII ([Customer Name], [NRIC]), never send excerpts to non-Claude models, and get compliance review before enabling (synthesis Q16). Writing a global mode file or `~/.claude/CLAUDE.md` is harness config: human review.
+- **PDPA / Org flag:** transcript mining reads chat history that may hold customer personal data. Keep it opt-in, workspace-scoped, redact PII ([Customer Name], [NRIC]), never send excerpts to non-Claude models, and get compliance review before enabling (synthesis Q16). Writing a global mode file or `~/.claude/CLAUDE.md` is harness config: human review.
 - Not kept: Cursor paths, `create-skill` dependency (use [[mstack-write-for-ai]] instead).
 
 ## Related

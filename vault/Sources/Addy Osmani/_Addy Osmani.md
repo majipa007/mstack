@@ -84,7 +84,7 @@ For mstack this means [[mstack-start]] must be the *only* router. It must not co
 - **Deliberately not wired by the Claude Code plugin:**
   > hosts that already route skills from their descriptions (Claude Code, Codex CLI) would run a second router on top of the native one (`hooks/session-start.sh:5-7`)
 - Repeated in `CONTRIBUTING.md:93`: "always-on injection would create two routers for the same task". Has a CI regression test (`hooks/session-start-test.sh`).
-- **mstack:** [[Dropped]]. No SessionStart router. If the initiator ever needs to run on every chat, that is a hook (harness config change, needs human review under InCorp_SG policy), and it must replace other routers, not add to them.
+- **mstack:** [[Dropped]]. No SessionStart router. If the initiator ever needs to run on every chat, that is a hook (harness config change, needs human review under org policy), and it must replace other routers, not add to them.
 
 Other hooks (read only, not run):
 

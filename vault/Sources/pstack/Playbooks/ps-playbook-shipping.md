@@ -58,7 +58,7 @@ Read by path from `/poteto-mode`: "Landing a green stack → the **Shipping** pl
 - Independent verifier and `PASS / PASS+NOTES / FAIL` vocabulary → [[mstack-release-check]] and [[mstack-ref-orchestration]].
 - Patch-id verdict reuse and "read the PR back" → [[mstack-release-check]].
 - Contiguous-run landing kept as an optional stacked-PR section only.
-- Merge, force-push and deploy always pause for the user ([[mstack-always-on]]); production deploys and anything touching production credentials need human review (InCorp_SG).
+- Merge, force-push and deploy always pause for the user ([[mstack-always-on]]); production deploys and anything touching production credentials need human review (org policy).
 
 ## As an mstack flow
 

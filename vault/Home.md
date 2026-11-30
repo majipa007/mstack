@@ -143,7 +143,7 @@ SORT layer ASC, file.name ASC
 - Filenames: `mp-` Matt Pocock, `ps-` pstack, `ao-` Addy Osmani, `mstack-` targets; `Cluster - <Name>` for clusters.
 - Frontmatter on every source note: `type`, `author`, `pack`, `phase`, `invocation`, `tier` (must / nice / drop), `cluster`, `converges_into`, `tags`.
 - Dates DD/MM/YYYY. Upstream text is quoted in short excerpts only, with its path.
-- InCorp_SG flags (PDPA, production credentials, live network rules) are called out in the notes where they apply.
+- Org flags (PDPA, production credentials, live network rules) are called out in the notes where they apply.
 
 ## Credits and licence
 

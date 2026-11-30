@@ -7,7 +7,7 @@ name: ref-idempotency
 planned_path: references/idempotency.md
 merged_from: ["[[ps-principle-make-operations-idempotent]]", "[[ao-api-and-interface-design]]"]
 cluster: "[[Cluster - Architecture]]"
-tags: [mstack, layer/L3, kind/reference, status/draft, incorp-sg]
+tags: [mstack, layer/L3, kind/reference, status/draft, org-policy]
 updated: 26/11/2026
 ---
 
@@ -26,7 +26,7 @@ updated: 26/11/2026
 3. **APIs:** accepting an `Idempotency-Key` is the contract; storing the key against the result is the implementation (`skills/api-and-interface-design/SKILL.md:156-158`). Reject a reused key with a different payload.
 4. **Queues and events:** design for at-least-once delivery with idempotent consumers; no broker gives exactly-once across a consumer crash.
 
-## InCorp_SG application (new)
+## Org application (new)
 
 | Context | Idempotent form |
 |---|---|

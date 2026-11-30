@@ -8,7 +8,7 @@ planned_path: flows/autonomous-run.md
 instantiated_by: "[[mstack-start]]"
 built_from: ["[[ps-playbook-autonomous-run]]", "[[ao-command-build]]", "[[ps-playbook-autopilot-full]]", "[[ps-playbook-autopilot-stack]]", "[[ps-ketchup]]", "[[ps-principle-never-block-on-the-human]]", "[[ao-doubt-driven-development]]", "[[mp-implement-spec]]"]
 cluster: "[[Cluster - Implementation]]"
-tags: [mstack, layer/L3, kind/flow, status/retired, incorp-sg]
+tags: [mstack, layer/L3, kind/flow, status/retired, org-policy]
 updated: 26/11/2026
 ---
 
@@ -40,7 +40,7 @@ Precondition: an approved spec or plan file at a known path. No plan → run the
 - [x] 6. Smallest change the evidence justifies; verify against the predicate; commit if it advanced (`git add <files>`, one commit per unit); discard what didn't help → [[mstack-build]] + [[mstack-test-first]] + [[mstack-principle-sequence-verifiable-units]] · **gate:** unit green before the next
 - [x] 7. Checkpoint row per iteration: what changed, did the predicate move → trail format from [[mstack-figure-it-out]] · **gate:** row written
 - [x] 8. Mid-run discoveries that support the goal (flaky check, broken tool, related bug) are yours; fix them in their own PR, then return to the predicate → [[mstack-always-on]] · **gate:** side fix isolated
-- [x] 9. **(locked)** Pause list: stop and report before anything `git revert` cannot undo, deploys, data deletion, force-push, external messages, and InCorp_SG items (production credentials, API keys, live firewall/network rules, personal-data retention, cross-border transfer, third-party sharing) → [[mstack-ref-worker]] · **gate:** no such action taken unattended
+- [x] 9. **(locked)** Pause list: stop and report before anything `git revert` cannot undo, deploys, data deletion, force-push, external messages, and org-policy items (production credentials, API keys, live firewall/network rules, personal-data retention, cross-border transfer, third-party sharing) → [[mstack-ref-worker]] · **gate:** no such action taken unattended
 - [ ] 10. High-risk task (auth, payments, destructive migration): doubt pass and sign-off → [[mstack-review]] (doubt step) · **gate:** sign-off recorded
 - [x] 11. A plateau is not a stop; pivot. Never relax the predicate → [[mstack-quality-bar]] · **gate:** predicate text unchanged since step 2
 

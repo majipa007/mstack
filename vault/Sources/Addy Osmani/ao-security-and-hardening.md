@@ -67,7 +67,7 @@ Model-invoked from a wide description: input handlers, auth, sessions, OWASP che
 | Privacy minimisation, retention, DPAs | [[mstack-ref-security]] PDPA section, extended by the PDPA gate in [[Gaps]] (G5) |
 | Install-script matrix, Express/helmet code dumps | [[Dropped]] inline; link to official docs instead |
 
-**InCorp_SG overlay to add (new authoring):** Entra ID and managed identity over stored secrets, Key Vault, least-privilege RBAC, Zero Trust defaults, and a PDPA gate for retention, cross-border transfer and third-party sharing (flag for compliance review). Production credentials, API keys and live firewall rules always pause for human review.
+**Org overlay to add (new authoring):** Entra ID and managed identity over stored secrets, Key Vault, least-privilege RBAC, Zero Trust defaults, and a PDPA gate for retention, cross-border transfer and third-party sharing (flag for compliance review). Production credentials, API keys and live firewall rules always pause for human review.
 
 **Initiator step:** [[mstack-start]] pre-ticks a "security pass (built-in `security-review` + [[mstack-ref-security]])" step in [[mstack-flow-feature]] when the classified task touches auth, input, secrets, data storage or personal data.
 

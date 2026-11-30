@@ -62,7 +62,7 @@ A glossary (with `_Avoid_` aliases) plus a design method for unattended agent pi
 | "Question every task" (trigger, reads/writes, next, human re-entry, dedupe) | [[mstack-start]]: a check each proposed pipeline step should pass (what starts it, what it produces, what follows, where the user re-enters) |
 | Dated-survey format for vendor references | mstack reference-writing convention ([[mstack-write-for-ai]]) |
 
-**InCorp_SG: needs human review before execution.** A factory design touches CI secrets and production credentials. IaC and Azure DevOps coverage is gap G2 in [[Gaps]].
+**Org policy: needs human review before execution.** A factory design touches CI secrets and production credentials. IaC and Azure DevOps coverage is gap G2 in [[Gaps]].
 
 ## Related
 

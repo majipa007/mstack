@@ -58,7 +58,7 @@ Reverses grilling. When the knowledge sits with a third party (stakeholder, clie
 | Optional pipeline step "Stakeholder questionnaire" | [[mstack-start]] can offer it as an unticked step in [[mstack-flow-feature]] when the grilling round surfaces an external dependency |
 | Missing merge-back step | New: [[mstack-requirements]] reads a returned questionnaire as input. Logged in [[Gaps]] |
 
-InCorp_SG note: a questionnaire sent outside the organisation may carry project or customer data. Use placeholders for customer PII and flag third-party sharing for PDPA review.
+Org note: a questionnaire sent outside the organisation may carry project or customer data. Use placeholders for customer PII and flag third-party sharing for PDPA review.
 
 ## Related
 

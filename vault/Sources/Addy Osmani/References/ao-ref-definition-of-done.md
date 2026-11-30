@@ -61,7 +61,7 @@ By reference from `planning-and-task-breakdown`, `incremental-implementation` an
 | Standing checklist (trimmed) | [[mstack-ref-definition-of-done]]; Correctness section mirrors [[mstack-principle-prove-it-works]] |
 | Per task / feature / release application | Mapped to [[mstack-build]] (per ticket), [[mstack-flow-feature]] (per feature), [[mstack-release-check]] (per release) |
 | "Human approved before merge or deploy" | [[mstack-always-on]] pause list |
-| Ship-readiness security line | Extended with the InCorp_SG PDPA check ([[Gaps]] G5) |
+| Ship-readiness security line | Extended with the PDPA check ([[Gaps]] G5) |
 
 **Initiator step:** every flow [[mstack-start]] proposes ends with a fixed "DoD check" step. It is shown checked and greyed: the user can see it but should not remove it without saying why.
 

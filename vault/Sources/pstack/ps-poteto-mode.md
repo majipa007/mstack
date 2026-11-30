@@ -70,7 +70,7 @@ Why: poteto-mode already does "classify the task, pick a step list, put steps in
 | Playbook matching + "copy steps into the todo list" | [[mstack-start]]: classify the task, pick a flow, render its steps as checkboxes, let the user add/remove, then write the confirmed steps to the plan file and mirror them into the session todo list |
 | Playbook list (22 files) | [[mstack-flow-feature]], [[mstack-flow-bug-fix]], [[mstack-flow-hillclimb]], [[mstack-flow-autonomous-run]], [[mstack-flow-pause-safely]], [[mstack-flow-multi-phase-plan]], [[mstack-flow-visual-parity]]; the rest go to L1/L2 skills or [[Dropped]] (see each `ps-playbook-*` note) |
 | "No playbook fits → figure-it-out" | [[mstack-start]] fallback: draft a custom flow, routed to [[mstack-figure-it-out]] for large or unattended work |
-| Non-negotiables: restate goal, prototype instead of asking, evidence labels, autonomy and pause list, "No is an acceptable answer" | [[mstack-always-on]] (widened pause list for InCorp_SG) |
+| Non-negotiables: restate goal, prototype instead of asking, evidence labels, autonomy and pause list, "No is an acceptable answer" | [[mstack-always-on]] (widened pause list for org policy) |
 | Principles index (when-it-applies lines + leaf files) | [[mstack-always-on]] index pointing at L3 principle files such as [[mstack-principle-prove-it-works]] |
 | Cite the principle that changed a decision | [[mstack-always-on]] (one-clause light form) |
 | `worker.md` kickoff line | [[mstack-ref-worker]] |

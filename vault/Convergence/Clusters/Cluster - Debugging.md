@@ -81,7 +81,7 @@ Initiator role ([[mstack-start]]): this is the cluster the user's example names 
 | Deterministic, local repro | diagnose loop → failing test ([[mstack-test-first]]) → fix → [[mstack-review]] → [[mstack-commit]] |
 | Flaky / timing | diagnose loop with repro-rate goal + non-repro tree → fix → repeat-run proof |
 | Performance regression | [[mstack-kpi]] first (baseline) → diagnose → fix → re-measure |
-| Live / production only | runtime-forensics reference, cited diagnosis before any fix; pause on production credentials (InCorp_SG) |
+| Live / production only | runtime-forensics reference, cited diagnosis before any fix; pause on production credentials (org policy) |
 | Already failed twice | attack-the-premise step inserted before the next fix |
 
 ## Open questions

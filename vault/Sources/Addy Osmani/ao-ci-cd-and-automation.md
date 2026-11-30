@@ -60,7 +60,7 @@ Model-invoked: "Use when setting up or modifying build and deployment pipelines.
 | No production secrets in CI; env-passed inputs | [[mstack-ref-security]] CI section |
 | Feed CI failures back to the agent (automate with `gh run view --log-failed`) | [[mstack-release-check]] post-push loop |
 | Templates, Build Cop, Dependabot YAML, rollout percentages | [[Dropped]] |
-| Azure DevOps Pipelines, Bicep/Terraform, OIDC / workload identity federation, pinned actions | [[Gaps]] (G2, new authoring; prefer IaC per InCorp_SG) |
+| Azure DevOps Pipelines, Bicep/Terraform, OIDC / workload identity federation, pinned actions | [[Gaps]] (G2, new authoring; prefer IaC per org policy) |
 
 Any change to live pipelines, service connections or CI secrets touches production credentials: human review before execution.
 

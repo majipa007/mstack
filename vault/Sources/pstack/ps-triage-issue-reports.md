@@ -61,7 +61,7 @@ Reads one Slack report in full (including attachments), traces a likely cause be
 - The triage shape (classify, dedupe, ask one focused question when unclear) is already covered by [[mp-triage]] feeding [[mstack-task-list]].
 - The classify-first step is the same move [[mstack-start]] makes for every task (bug vs feature vs perf decides the flow); no text is grafted.
 - Fail-closed gates and compensating actions are kept as ideas for any future ops automation in [[Gaps]].
-- InCorp_SG flag: ingesting Slack reports into a tracker is third-party data sharing; use [Customer Name] style placeholders and route any retention or cross-border transfer through PDPA compliance review.
+- Org flag: ingesting Slack reports into a tracker is third-party data sharing; use [Customer Name] style placeholders and route any retention or cross-border transfer through PDPA compliance review.
 
 ## Related
 

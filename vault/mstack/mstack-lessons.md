@@ -46,7 +46,7 @@ How mstack stays small: recurring corrections move out of L0 prose into structur
 4. For each accepted lesson pick the highest level that works: architecture > types > lint whose error names the fix > test > docs.
 5. Prove each new check fails on a real past mistake and passes on clean code.
 6. Update the rule-to-enforcer table; remove the matching L0 or CLAUDE.md prose if structure now covers it.
-7. New hooks or settings changes: **human review (InCorp_SG)**.
+7. New hooks or settings changes: **human review (org policy)**.
 
 ## Open questions
 

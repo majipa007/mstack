@@ -59,7 +59,7 @@ User-driven. Spawned by `/ship` ([[ao-command-ship]]) in parallel with [[ao-agen
 | PoC for Critical/High; exploitable over theoretical | [[mstack-release-check]] security leaf brief + [[mstack-review]] run-proof rule |
 | Never disable controls as a fix | [[mstack-ref-security]] Never tier |
 | Severity table | [[mstack-release-check]] merge (Critical = NO-GO) |
-| InCorp_SG overlay (Entra ID, managed identity, Key Vault, PDPA) | [[mstack-ref-security]] (new authoring) |
+| Org overlay (Entra ID, managed identity, Key Vault, PDPA) | [[mstack-ref-security]] (new authoring) |
 
 A PoC must never be run against production systems or real customer data; findings that involve production credentials or live firewall rules go to human review.
 

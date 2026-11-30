@@ -59,7 +59,7 @@ Model-invoked on high stakes: production auth, security logic, migrations, irrev
 What goes where:
 - **Withhold the claim; artefact + contract only; contract-misread-first reconcile; doubt-theater flag; 3-cycle cap then decompose** → [[mstack-review]] Correctness axis (with pstack `interrogate` run-proof and the AO mutation probe).
 - **Orchestration doctrine** (user is the orchestrator, personas don't call personas, depth ≤ 1, parallel fan-out = several Agent calls in one turn) → [[mstack-ref-orchestration]].
-- **"Can't undo with `git revert`" → doubt before proceeding** → [[mstack-flow-autonomous-run]] stop list, alongside the InCorp_SG pause list.
+- **"Can't undo with `git revert`" → doubt before proceeding** → [[mstack-flow-autonomous-run]] stop list, alongside the org pause list.
 - **Cross-model second opinion** → opt-in only, never asked every cycle. Sending code to a non-Claude vendor is **third-party sharing: flag for PDPA / compliance review** (synthesis Q9).
 - **Gap:** no in-flight (pre-commit, per-decision) doubt step survives as its own trigger; it now lives only at review time and in autonomous runs. Noted in [[Gaps]].
 

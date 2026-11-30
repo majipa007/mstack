@@ -18,7 +18,7 @@ Evidence: analysis/06 §5.1-5.2 (live harness, CLI 2.1.332). Built-in skills sit
 | Job | Built-in | Source items it replaces | What mstack still ships |
 |---|---|---|---|
 | Cleanup / simplification pass | `/simplify` | [[ao-code-simplification]], [[ao-command-code-simplify]] | Principle files callers point it at: [[mstack-principle-minimize-reader-load]], [[mstack-principle-subtract-first]]. Osmani's "don't remove comments you don't understand" kept for normal work. |
-| Security pass on pending changes | `security-review` | The trigger moment of [[ao-security-and-hardening]] | The content as [[mstack-ref-security]] (with the InCorp_SG overlay), read by [[mstack-review]] and [[mstack-release-check]] |
+| Security pass on pending changes | `security-review` | The trigger moment of [[ao-security-and-hardening]] | The content as [[mstack-ref-security]] (with the Org overlay), read by [[mstack-review]] and [[mstack-release-check]] |
 
 Both are called as steps from flows (e.g. step 17 of [[mstack-flow-feature]], the security route of [[mstack-flow-bug-fix]]) and from [[mstack-release-check]].
 
@@ -41,7 +41,7 @@ Both are called as steps from flows (e.g. step 17 of [[mstack-flow-feature]], th
 
 ## Housekeeping
 
-- Uninstall the installed `mattpocock-skills` 1.3.1 plugin when mstack goes in, or 11 disciplines exist twice (analysis/06 §5.2). **This changes harness config: human review needed (InCorp_SG).**
+- Uninstall the installed `mattpocock-skills` 1.3.1 plugin when mstack goes in, or 11 disciplines exist twice (analysis/06 §5.2). **This changes harness config: human review needed (org policy).**
 - Fires / stays-quiet eval pairs run on 2.1.332 **with these built-ins present** as competitors.
 
 ## Related

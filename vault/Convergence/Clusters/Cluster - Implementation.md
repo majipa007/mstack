@@ -74,7 +74,7 @@ Not one skill (resolution C4 in analysis/06). One user-only [[mstack-build]] whe
 - Review-before-commit order from [[mp-implement]]: produces an empty review diff.
 - Fenced breakage as a default ([[ps-principle-outcome-oriented-execution]]): conflicts with Osmani's Rule 2 "Keep It Compilable". Default to Osmani; allow breakage only inside expand-contract, which already promises green only at the integrate ticket.
 - Hard-coded model slugs in [[ps-playbook-feature]] (for example a default feature model): vendor churn; see [[Dropped]].
-- Pure never-block autonomy during planning ([[ps-principle-never-block-on-the-human]]): resolved by phase. Planning asks, execution proceeds on reversible work, requirement ambiguity stops, and the InCorp_SG list always pauses (production credentials, API keys, live firewall/network rules, PDPA data handling).
+- Pure never-block autonomy during planning ([[ps-principle-never-block-on-the-human]]): resolved by phase. Planning asks, execution proceeds on reversible work, requirement ambiguity stops, and the org stop list always pauses (production credentials, API keys, live firewall/network rules, PDPA data handling).
 
 ## Converges into
 

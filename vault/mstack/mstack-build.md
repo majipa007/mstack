@@ -49,7 +49,7 @@ Matt's `implement` is 17 lines and reviews before committing, so the review diff
 4. Out-of-scope findings go to a NOTICED BUT NOT TOUCHING list.
 5. Whole-spec mode: work the frontier, one worktree and one fresh subagent per ticket (brief starts with [[mstack-ref-worker]]), merger subagent integrates.
 6. After all slices: [[mstack-review]] over the commit range; fix findings **before** the final commit.
-7. Stop and ask on: a test that cannot pass, spec ambiguity, anything irreversible, or the InCorp_SG pause list.
+7. Stop and ask on: a test that cannot pass, spec ambiguity, anything irreversible, or the org pause list.
 8. Prove it on the real artefact; hand over to [[mstack-commit]].
 
 Fenced breakage (pstack's outcome-oriented execution) is allowed only inside an expand-contract ticket sequence.

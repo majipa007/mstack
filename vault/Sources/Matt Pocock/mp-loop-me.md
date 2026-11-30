@@ -57,7 +57,7 @@ Vocabulary: **Trigger** (event or schedule), **Checkpoint** (human-in-the-loop p
 | Part | Goes into |
 |---|---|
 | Workflow = editable spec of a recurring path; "mandate nothing structural" | [[mstack-start]]: a flow ([[mstack-flow-feature]], [[mstack-flow-bug-fix]]) is a default list of steps, and no step is mandatory unless the task shows it is. The checkbox proposal is how the user removes steps |
-| **Checkpoint**, **Push right**, **Brief** | [[mstack-start]]: one checkpoint up front (confirm the pipeline), then proceed on reversible work; later checkpoints only at irreversible or InCorp_SG pause points ([[mstack-always-on]]); each checkpoint shows a brief, not raw output |
+| **Checkpoint**, **Push right**, **Brief** | [[mstack-start]]: one checkpoint up front (confirm the pipeline), then proceed on reversible work; later checkpoints only at irreversible or org policy pause points ([[mstack-always-on]]); each checkpoint shows a brief, not raw output |
 | "Done when an implementer could build it without asking a single question" | [[mstack-requirements]] completion criterion |
 | Trigger / checkpoint vocabulary shared with `software-factory` | [[mstack-flow-autonomous-run]] glossary |
 

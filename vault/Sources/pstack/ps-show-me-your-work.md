@@ -59,7 +59,7 @@ Keeps one canonical decision trail (`ts phase decision why evidence result`) so 
 
 - Into [[mstack-flow-autonomous-run]]: the TSV format, evidence-as-pointer, append-only and `start`-row rules, and the end-of-run transcript audit. The initiator ticks "keep a decision log" by default only when it classifies a task as long or unattended.
 - Into [[mstack-flow-hillclimb]]: one row per attempt (keep or revert) as the hillclimb ledger, merged with Osmani's keep/revert ledger.
-- Into [[mstack-ref-orchestration]]: the "Attention" section, but the reviewer is a **fresh-context Claude subagent**. Cross-vendor review is third-party sharing and needs InCorp_SG PDPA / compliance review before it is enabled (synthesis Q9).
+- Into [[mstack-ref-orchestration]]: the "Attention" section, but the reviewer is a **fresh-context Claude subagent**. Cross-vendor review is third-party sharing and needs org policy PDPA / compliance review before it is enabled (synthesis Q9).
 - Transcript reading stays workspace-scoped with customer PII redacted ([Customer Name], [NRIC]).
 - Not kept: Cursor `agent-transcripts/` paths, bash-only helper (rewrite as `log_decision.sh` if needed).
 

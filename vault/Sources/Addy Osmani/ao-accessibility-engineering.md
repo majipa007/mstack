@@ -50,7 +50,7 @@ Model-invoked for auditing: "Use when auditing a page or component for accessibi
 
 ## Convergence
 
-**Decision: NICE, optional web bundle (user-only), pending open question Q8.** No canonical mstack target owns accessibility; the closest is [[mstack-release-check]], which can offer an a11y audit step for web projects only. Skip by default unless InCorp_SG work builds UIs.
+**Decision: NICE, optional web bundle (user-only), pending open question Q8.** No canonical mstack target owns accessibility; the closest is [[mstack-release-check]], which can offer an a11y audit step for web projects only. Skip by default unless org policy work builds UIs.
 
 | Part | Goes into |
 |---|---|
